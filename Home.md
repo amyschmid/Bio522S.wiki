@@ -23,7 +23,7 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 
 ## Topics and discussion notes
 
-Discussion questions will be collected from students and posted prior to each class. My notes on the discussion will be posted after class on the Topic pages, links below:
+Discussion questions will be collected from students prior to each class. My notes on the discussion will be posted after class on the Topic pages, links below:
 
 * [[Topic 01: Definition of Life]]
 * [[Topic 02: The early Earth]]
