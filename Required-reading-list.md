@@ -4,64 +4,64 @@
      * [Koshland 2002. "The seven pillars of life." Science Vol 295, pg. 2215-16](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Koshland_2002.pdf)
      * [Sagan, C. 2010. "Definitions of life". In The Nature of Life, ed. M.A. Bedau and C.E. Cleland. pg. 303-306. Cambridge University Press, Boston, MA.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sagan_chapter.pdf)
 
-* Sept 6. The early Earth.
+* Sept 4. The early Earth.
      * [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
      * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
 
-* Sept 13. No class.
-
-* Sept 20. Prebiotic chemistry: Experimental synthesis.
+* Sept 11. Prebiotic chemistry: Experimental synthesis.
      * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
      * [Hazen. 2005. Genesis. Chapter 2. Joseph Henry Press, Washington, DC.]()
 
-* Sept 27. Prebiotic chemistry: Metabolism first hypothesis.
+* Sept 18. Prebiotic chemistry: Metabolism first hypothesis.
      * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
      * [Lane and Martin, 2012. The origin of membrane bioenergetics. Cell, 151:1406-1416.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/The%20Origin%20of%20Membrane%20Bioenergetics.pdf)
      * [Lane online lecture](https://www.youtube.com/watch?v=gb7pZyks_HEhttps://www.youtube.com/watch?v=gb7pZyks_HE) 
 
-* Oct 4. RNA world and protocells.
+* Sept 25. RNA world and protocells.
      * [Prywes et al., 2016. Nonenzymatic copying of RNA templates containing all four letters is catalyzed by activated oligonucleotides. Elife, 5:e17756.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Prywes_Szostak_elife-17756-v2.pdf)
      * [Mansey et al., 2008. Template-directed synthesis of a genetic polymer in a model protocell. Nature, 454:122-126](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mansy_nature07018.pdf)
      * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
      * [Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf)
 
-* Oct 11. LUCA.
+* Oct 2. LUCA.
      * [Weiss et al., 2016a. The physiology and habitat of the last universal common ancestor. Nature Micro, 1. DOI:10.1038/NMICROBIOL.201.116.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/phys_LUCA_martin_nmicrobiol2016116.pdf)
      * [Martin et al., 2016. Physiology, phylogeny, and LUCA. Microbial Cell, 13(12):582-586.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/martin_microbialcell.pdf)
      * [Gogarten and Deamer, 2016. Is LUCA a thermophilic progenote? Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.229](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gogarten_Deamer_progenoteargument_nmicrobiol2016229.pdf)
      * [Weiss et al., 2016b. Reply to ``Is LUCA a thermophilic progenote?'' Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.230.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sousa_Martin_progenote_argument_nmicrobiol2016230.pdf)
 
-* Oct 18. The great oxygenation event.
+* Oct 9. The great oxygenation event.
      * [Zerkle et al., 2017. Onset of the aerobic nitrogen cycle during the Great Oxidation Event. Nature, 542:465-467.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/oxygenation_nature20826.pdf)
 
-* Oct 25. Discovery of the _Archaea_
+* Oct 16. Discovery of the Archaea
      * [Woese and Fox, 1977. Phylogenetic structure of the prokaryotic domain: The primary
 kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/WoeseFox1977.pdf)
      * [Woese et al., 1990. Towards a natural system of organisms: Proposal for the domains Archaea, Bacteria, and Eucarya. PNAS, 87:4576-4579.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/PNAS-1990-Woese-4576-9.pdf)
      * [Woese, 1987. Bacterial Evolution. Microbiological Reviews, 51(2):221-271.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Microbiol.%20Rev.-1987-Woese-221-71.pdf)
 
-* Nov 1. Rooting the tree of life.
+* Oct 23. Rooting the tree of life.
      * [Raymann et al., 2015. The two-domain tree of life is linked to a new root for the _Archaea_. PNAS, 112(21):6670-6675.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gribaldo_twodomaintree.pdf)
      * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
      * [Williams et al., 2013. An archaeal origin of eukaryotes supports only two primary domains of life. Nature, 504:2312-236.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/williams-2-domaintree.pdf)
 
-* Nov 8. Universal molecular characters?  The example of transcription.
+* Oct 30. Universal molecular characters?  The example of transcription.
      * [Smollett et al., 2017. A global analysis of transcription reveals two modes of Spt4/5 recruitment to archaeal RNA polymerase. Nature Microbiol. 2, 17021.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Smollett_2017_nmicrobiol201721.pdf)
      * [Werner and Grohmann, 2011. Evolution of multisubunit RNA polymerases in the three domains of life. Nature Reviews Microbiol, 9:85-98.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Werner_MMBR_RNAP_conservationnrmicro2507.pdf)
 
-* Nov 15. Eukaryogenesis.
+* Nov 6. Eukaryogenesis.
      * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
      * [Gray, 2017. Lynn Margulis and the endosymbiont hypothesis: 50 years later. Mol Biol Cell, 28:1285-1287.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mol.%20Biol.%20Cell-2017-Gray-1285-7.pdf)
      * [Poole and Gibraldo, 2014. Eukaryotic Origins: How and when was the mitochondrion acquired? Cold Spring Harbor Perspectives in Biology, 6(12):a015990](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Poole_Gibraldo_Cold%20Spring%20Harb%20Perspect%20Biol-2014-Poole-.pdf)
 
-* Nov 22. Thanksgiving Break
-
-* Nov 29. Extremophiles.
+* Nov 13. Extremophiles.
      * [Kashefi and Lovely, 2003. Extending the Upper Temperature Limit for Life. Science, 301:934.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kasehfi_strain121_934.full.pdf) 
      * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
      
-* Dec 6. Astrobiology.    
+* Nov 20. Astrobiology.    
      * [Vreeland et al., 2007. Isolation of Live Cretaceous (121–112 Million Years Old) Halophilic Archaea from Primary Salt Crystals. Geomicrobiology Journal, 24:275–282.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/isolation%20of%20125%20mya%20Archaea-20070401.pdf)
      * [Goordial et al., 2016. Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica. ISME J, 10, 1613–1624.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Goordial_ismej2015239a.pdf)
      * [Webb and DiRuggiero, 2013. Radiation Resistance in Extremophiles: Fending Off Multiple Attacks. In Polyextremophiles. Ed, Seckbach, Oren, Stan-Lotter. Springer Press, London.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Polyextremophiles_ebook.pdf)
      * [PBS NOVA: ``Finding life beyond Earth.''](http://www.pbs.org/video/2157407032/)
+
+* Nov 27. Thanksgiving
+
+* Dec 4. 
