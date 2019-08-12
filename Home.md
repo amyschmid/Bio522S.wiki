@@ -19,7 +19,7 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 * [Paper Grading rubric]()
 * Draft papers **due at 5:30 pm Wed Oct 2** by email to the instructor and your peer review partner.
 * Peer reviews of your partner's paper is **due at 5:30 pm Wed Oct 16** by email to your partner. 
-* Final papers are **due at 5pm on the last day of class**.
+* Final papers are **due at 5pm on the last day of class (Dec 4)**.
 
 ## Topics and discussion notes
 
