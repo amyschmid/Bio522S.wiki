@@ -1,5 +1,5 @@
 # Rubric categories 
-     * 20 points per category
+* 20 points per category
 ## Uses discussion time wisely and creatively
 ## Even coverage of material in the required papers
 ## Engages all students in discussion
