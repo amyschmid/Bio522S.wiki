@@ -7,7 +7,8 @@
 * Sept 4. Signs of life: from the early Earth to the first biosignatures
      * Primary: 
           * [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
-          * [Abromov & Mojzsis 2009](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Abrimov2009LHB_habitability.pdf)
+          * [Abromov & Mojzsis, 2009. Microbial habitability of the Hadean Earth during the
+late heavy bombardment. Nature, 459:419-422](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Abrimov2009LHB_habitability.pdf)
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
           * [Oparin 1924. "The Origin of Life", pg. x-y](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/AI-Oparin-1924The-Origin-of-Life.pdf)
