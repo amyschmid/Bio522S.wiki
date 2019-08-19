@@ -7,7 +7,7 @@
 * Sept 4. The early Earth.
      * Primary: 
           * [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
-          * [Abromov 2009](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/early_earth/LHB%20habitability.pdf)
+          * [Abromov & Mojzsis 2009](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/early_earth/LHB%20habitability.pdf)
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
           * [Oparin 1924. "The Origin of Life", pg. x-y]()
