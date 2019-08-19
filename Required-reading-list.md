@@ -10,7 +10,7 @@
           * [Abromov & Mojzsis 2009](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/early_earth/LHB%20habitability.pdf)
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
-          * [Oparin 1924. "The Origin of Life", pg. x-y]()
+          * [Oparin 1924. "The Origin of Life", pg. x-y](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/AI-Oparin-1924The-Origin-of-Life.pdf)
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
      * Primary: [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
