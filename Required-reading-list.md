@@ -11,8 +11,8 @@
           * [Oparin 1924. "The Origin of Life", pg. x-y]()
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
-     * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
-     * [Hazen. 2005. Genesis. Chapter 2. Joseph Henry Press, Washington, DC.]()
+     * Primary: [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
+     * Review: [Hazen. 2005. Genesis. Chapter 2. Joseph Henry Press, Washington, DC.]()
 
 * Sept 18. Prebiotic chemistry: Metabolism first hypothesis.
      * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
