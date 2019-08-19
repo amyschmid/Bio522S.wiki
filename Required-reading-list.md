@@ -4,7 +4,7 @@
      * [Koshland 2002. "The seven pillars of life." Science Vol 295, pg. 2215-16](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Koshland_2002.pdf)
      * [Sagan, C. 2010. "Definitions of life". In The Nature of Life, ed. M.A. Bedau and C.E. Cleland. pg. 303-306. Cambridge University Press, Boston, MA.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sagan_chapter.pdf)
 
-* Sept 4. The early Earth.
+* Sept 4. Signs of life: from the early Earth to the first biosignatures
      * Primary: 
           * [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
           * [Abromov & Mojzsis 2009](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/early_earth/LHB%20habitability.pdf)
