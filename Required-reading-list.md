@@ -14,8 +14,11 @@ late heavy bombardment. Nature, 459:419-422](https://github.com/amyschmid/Fall20
           * [Oparin 1924. "The Origin of Life", translation by Anne Synge, pg. x-y](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/AI-Oparin-1924The-Origin-of-Life.pdf)
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
-     * Primary: [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
-     * Review: [Hazen. 2005. Genesis. Chapter 2. Joseph Henry Press, Washington, DC.]()
+     * Primary: 
+        * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
+     * Review: 
+        * [Hazen. 2005. Genesis. Chapter 2. Joseph Henry Press, Washington, DC.]()
+        * [PBS NOVA: "Origins: how life began"](https://www.youtube.com/watch?v=NJQ4r81DZtY)
 
 * Sept 18. Prebiotic chemistry: Metabolism first hypothesis.
      * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
