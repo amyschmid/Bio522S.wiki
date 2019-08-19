@@ -37,24 +37,34 @@ triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2
           * [Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf)
 
 * Oct 2. LUCA.
-     * [Weiss et al., 2016a. The physiology and habitat of the last universal common ancestor. Nature Micro, 1. DOI:10.1038/NMICROBIOL.201.116.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/phys_LUCA_martin_nmicrobiol2016116.pdf)
-     * [Martin et al., 2016. Physiology, phylogeny, and LUCA. Microbial Cell, 13(12):582-586.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/martin_microbialcell.pdf)
-     * [Gogarten and Deamer, 2016. Is LUCA a thermophilic progenote? Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.229](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gogarten_Deamer_progenoteargument_nmicrobiol2016229.pdf)
-     * [Weiss et al., 2016b. Reply to ``Is LUCA a thermophilic progenote?'' Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.230.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sousa_Martin_progenote_argument_nmicrobiol2016230.pdf)
+     * Primary:
+          * [Weiss et al., 2016a. The physiology and habitat of the last universal common ancestor. Nature Micro, 1. DOI:10.1038/NMICROBIOL.201.116.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/phys_LUCA_martin_nmicrobiol2016116.pdf)
+          * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
+     * Review:
+         * [Martin et al., 2016. Physiology, phylogeny, and LUCA. Microbial Cell, 13(12):582-586.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/martin_microbialcell.pdf)
+         * [Gogarten and Deamer, 2016. Is LUCA a thermophilic progenote? Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.229](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gogarten_Deamer_progenoteargument_nmicrobiol2016229.pdf)
+         * [Weiss et al., 2016b. Reply to ``Is LUCA a thermophilic progenote?'' Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.230.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sousa_Martin_progenote_argument_nmicrobiol2016230.pdf)
 
 * Oct 9. The great oxygenation event.
-     * [Zerkle et al., 2017. Onset of the aerobic nitrogen cycle during the Great Oxidation Event. Nature, 542:465-467.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/oxygenation_nature20826.pdf)
+     * Primary:
+          * [Zerkle et al., 2017. Onset of the aerobic nitrogen cycle during the Great Oxidation Event. Nature, 542:465-467.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/oxygenation_nature20826.pdf)
+     * Review:
+          * Nick Lane __Oxgyen__. Oxford University Press, Inc. New York. Chapters 2 and 3. 
 
 * Oct 16. Discovery of the Archaea
-     * [Woese and Fox, 1977. Phylogenetic structure of the prokaryotic domain: The primary
+     * Primary:
+          * [Woese and Fox, 1977. Phylogenetic structure of the prokaryotic domain: The primary
 kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/WoeseFox1977.pdf)
-     * [Woese et al., 1990. Towards a natural system of organisms: Proposal for the domains Archaea, Bacteria, and Eucarya. PNAS, 87:4576-4579.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/PNAS-1990-Woese-4576-9.pdf)
-     * [Woese, 1987. Bacterial Evolution. Microbiological Reviews, 51(2):221-271.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Microbiol.%20Rev.-1987-Woese-221-71.pdf)
+          * [Woese et al., 1990. Towards a natural system of organisms: Proposal for the domains Archaea, Bacteria, and Eucarya. PNAS, 87:4576-4579.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/PNAS-1990-Woese-4576-9.pdf)
+     * Review:
+          * [Woese, 1987. Bacterial Evolution. Microbiological Reviews, 51(2):221-271.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Microbiol.%20Rev.-1987-Woese-221-71.pdf)
 
 * Oct 23. Rooting the tree of life.
-     * [Raymann et al., 2015. The two-domain tree of life is linked to a new root for the _Archaea_. PNAS, 112(21):6670-6675.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gribaldo_twodomaintree.pdf)
-     * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
-     * [Williams et al., 2013. An archaeal origin of eukaryotes supports only two primary domains of life. Nature, 504:2312-236.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/williams-2-domaintree.pdf)
+     * Primary:
+          * [Raymann et al., 2015. The two-domain tree of life is linked to a new root for the _Archaea_. PNAS, 112(21):6670-6675.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gribaldo_twodomaintree.pdf)
+     * Review:
+          * [Castelle and Banfield, 2018. Major New Microbial Groups Expand Diversity
+and Alter our Understanding of the Tree of Life. Cell, 172:1181-1197]()
 
 * Oct 30. Universal molecular characters?  The example of transcription.
      * [Smollett et al., 2017. A global analysis of transcription reveals two modes of Spt4/5 recruitment to archaeal RNA polymerase. Nature Microbiol. 2, 17021.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Smollett_2017_nmicrobiol201721.pdf)
