@@ -5,8 +5,10 @@
      * [Sagan, C. 2010. "Definitions of life". In The Nature of Life, ed. M.A. Bedau and C.E. Cleland. pg. 303-306. Cambridge University Press, Boston, MA.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sagan_chapter.pdf)
 
 * Sept 4. The early Earth.
-     * [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
-     * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
+     * Primary: [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
+     * Review: 
+          * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
+          * [Oparin 1924. "The Origin of Life", pg. x-y]()
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
      * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
