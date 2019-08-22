@@ -12,7 +12,7 @@ late heavy bombardment. Nature, 459:419-422](https://github.com/amyschmid/Fall20
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
           * [Oparin 1924. "The Origin of Life", translation by Anne Synge, pg. x-y](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/AI-Oparin-1924The-Origin-of-Life.pdf)
-          <Harold. 2014. __In Search of Cell History__. University of Chicago Press, Chicago. Pg. 145-153.>
+          
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
      * Primary: 
