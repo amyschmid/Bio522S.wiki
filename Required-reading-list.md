@@ -12,15 +12,18 @@ late heavy bombardment. Nature, 459:419-422](https://github.com/amyschmid/Fall20
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
           * [Oparin 1924. "The Origin of Life", translation by Anne Synge, pg. x-y](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/AI-Oparin-1924The-Origin-of-Life.pdf)
+          * [Harold. 2014. __In Search of Cell History__. University of Chicago Press, Chicago. Pg. 145-153.]
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
      * Primary: 
         * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
      * Review: 
-        * [Hazen. 2005. Genesis. Chapter 2. Joseph Henry Press, Washington, DC.]()
+        * Hazen. 2005. __Genesis__. Chapter 2. Joseph Henry Press, Washington, DC. (Printout will be provided)
         * [PBS NOVA: "Origins: how life began"](https://www.youtube.com/watch?v=NJQ4r81DZtY)
 
 * Sept 18. Prebiotic chemistry: Homochirality
+     * Primary:
+     * Review:
 
 * Sept 25. Metabolism first hypothesis.
      * Primary:
@@ -67,6 +70,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
      * Review:
           * [Castelle and Banfield, 2018. Major New Microbial Groups Expand Diversity
 and Alter our Understanding of the Tree of Life. Cell, 172:1181-1197](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Castelle-Banfield-2018-ToLperspective.pdf)
+          * [Williams et al., 2013. An archaeal origin of eukaryotes supports only two primary domains of life.] Nature, 504:2312-236.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/williams-2-domaintree.pdf)
 
 * Nov 6. Eukaryogenesis.
      * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
