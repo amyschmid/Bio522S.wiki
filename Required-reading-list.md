@@ -23,7 +23,7 @@
 * Sept 18. Prebiotic chemistry: Homochirality
      * Primary: 
         * [Hazen et al., 2001. Selective adsorption of L- and D-amino acids on calcite: Implications for biochemical homochirality. PNAS. 90(10):5487-5490](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Hazen-2001-chiralselection.pdf)
-        * [Engel et al., 1997. Isotopic evidence for extraterrestrial nonracemic amino acids in the Murchison meteorite. Nature 389:265-268.]()
+        * [Engel et al., 1997. Isotopic evidence for extraterrestrial nonracemic amino acids in the Murchison meteorite. Nature 389:265-268.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Engel-1997-murchison.pdf)
      * Review:
         * [Hazen __Genesis__ pg. 167-174]()
         * [Clark 1999. American Scientist. 87(4):]()
