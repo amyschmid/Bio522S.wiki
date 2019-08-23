@@ -26,7 +26,7 @@
         * [Engel et al., 1997. Isotopic evidence for extraterrestrial nonracemic amino acids in the Murchison meteorite. Nature 389:265-268.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Engel-1997-murchison.pdf)
      * Review:
         * [Hazen __Genesis__ pg. 167-174]()
-        * [Clark 1999. American Scientist. 87(4):]()
+        * [Clark 1999. American Scientist. 87(4):](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Polarized_starlight_and_the_ha.pdf)
 * Sept 25. Metabolism first hypothesis.
      * Primary:
           * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
