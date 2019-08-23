@@ -84,7 +84,7 @@ and Alter our Understanding of the Tree of Life. Cell, 172:1181-1197](https://gi
      * Review:
 
 * Nov 20. Extremophiles.
-     * []() 
+     * [Takai et al., 2008. Cell proliferation at 122C and isotopically heavy CH4 production by a hyperthermophilic methanogen under high-pressure cultivation](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Takai-2008-Mkandleri122.pdf) 
      * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
 
 * Nov 27. Thanksgiving break
