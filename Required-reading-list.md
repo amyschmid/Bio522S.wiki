@@ -7,24 +7,26 @@
 * Sept 4. Signs of life: from the early Earth to the first biosignatures
      * Primary: 
           * [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
-          <!* [Abromov & Mojzsis, 2009. Microbial habitability of the Hadean Earth during the
-late heavy bombardment. Nature, 459:419-422](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Abrimov2009LHB_habitability.pdf)>
+          
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
-          * [Oparin 1924. "The Origin of Life", translation by Anne Synge, pg. x-y](https://github.com/amyschmid/Fall2019-Bio522S/blob/master/AI-Oparin-1924The-Origin-of-Life.pdf)
+          * [Oparin 1924. "The Origin of Life", translation by Anne Synge](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/AI-Oparin-1924The-Origin-of-Life.pdf)
           
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
      * Primary: 
         * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
      * Review: 
-        * Hazen. 2005. __Genesis__. Chapter 2. Joseph Henry Press, Washington, DC. (Printout will be provided)
+        * [Hazen. 2005. __Genesis__. Chapter 2. Joseph Henry Press, Washington, DC.]()
         * [PBS NOVA: "Origins: how life began"](https://www.youtube.com/watch?v=NJQ4r81DZtY)
 
 * Sept 18. Prebiotic chemistry: Homochirality
-     * Primary:
+     * Primary: 
+        * [Hazen et al., 2001. Selective adsorption of L- and D-amino acids on calcite: Implications for biochemical homochirality. PNAS. 90(10):5487-5490]()
+        * [Engel et al., 1997. Isotopic evidence for extraterrestrial nonracemic amino acids in the Murchison meteorite. Nature 389:265-268.]()
      * Review:
-
+        * [Hazen __Genesis__ pg. 167-174]()
+        * [Clark 1999. American Scientist. 87(4):]()
 * Sept 25. Metabolism first hypothesis.
      * Primary:
           * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
