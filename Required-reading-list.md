@@ -72,7 +72,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
      * Review:
           * [Castelle and Banfield, 2018. Major New Microbial Groups Expand Diversity
 and Alter our Understanding of the Tree of Life. Cell, 172:1181-1197](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Castelle-Banfield-2018-ToLperspective.pdf)
-          * [Williams et al., 2013. An archaeal origin of eukaryotes supports only two primary domains of life.] Nature, 504:2312-236.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/williams-2-domaintree.pdf)
+          * [Williams et al., 2013. An archaeal origin of eukaryotes supports only two primary domains of life. Nature, 504:2312-236.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/williams-2-domaintree.pdf)
 
 * Nov 6. Eukaryogenesis.
      * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
