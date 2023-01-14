@@ -1,4 +1,4 @@
-## Bio 590S, Fall 2017: Origins of Cellular Life
+## Bio 522S, Spring 2023: Origins of Cellular Life
 
 The aim of this course is to investigate, explore, and evaluate the evidence for the origin of life on earth and the possibility of life on other planets.  Students will read primary literature, understand and discuss competing hypotheses in the field, and write a final review paper on the state-of-the-art evidence for how life began and evolved.
 
@@ -10,16 +10,16 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 
 * Each student will serve as discussion leader once during the semester.
 * All students are expected to read and submit 3-4 discussion questions regarding the required readings prior to the class period.
-* Skype chats with experts from the field will occupy ~30 mins of discussion time on a few days during the semester.
+* Zoom chats with experts from the field will occupy ~30 mins of discussion time on a few days during the semester.
 * [[Discussion leader grading rubric]]
 
 ## Papers
 
 * Final review papers will be written in the format of short reviews in journals such as Trends in Genetics. Follow the guidelines on the [Instructions for Authors](http://www.cell.com/trends/genetics/authors) page on the "Reviews & Opinions" tab. Please follow the instructions for "Reviews". 
 * [Paper Grading rubric]()
-* Draft papers **due at 3:05 pm Wed Oct 2** by email to the instructor and your peer review partner.
-* Peer reviews of your partner's paper is **due at 3:05 pm Wed Oct 16** by email to your partner. 
-* Final papers are **due at 3:05pm on the last day of class (Dec 4)**.
+* Draft papers **due at 11:59 pm Wed February 22** by email to the instructor.
+* Peer review of randomly assigned anonymous partner's paper is **due at 3:05 pm Wed March 8** by email to your partner. 
+* Final papers are **due at 11:59 pm on the last day of class (April 26)**.
 
 ## Topics and discussion notes
 
