@@ -1,40 +1,33 @@
 # These papers are required reading prior to each topic course period.
 
-* August 28. Defining life
+* January 18. Defining life
      * [Koshland 2002. "The seven pillars of life." Science Vol 295, pg. 2215-16](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Koshland_2002.pdf)
      * [Sagan, C. 2010. "Definitions of life". In The Nature of Life, ed. M.A. Bedau and C.E. Cleland. pg. 303-306. Cambridge University Press, Boston, MA.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sagan_chapter.pdf)
 
-* Sept 4. Signs of life: from the early Earth to the first biosignatures
+* January 25. Signs of life: from the early Earth to the first biosignatures _short virtual discussion 5:30-6pm_
      * Primary: 
           * [Oparin 1924. "The Origin of Life", translation by Anne Synge](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/AI-Oparin-1924The-Origin-of-Life.pdf)
-          
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
           * [Young Sun, Early Earth and the Origins of Life. Springer Press. Edited by M. Gargaud, H. Martin, P. López-García, T. Montmerle, and R. Pascal. Chapter 2](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2011-Lopez-Garcia-book-chapter2.pdf)
           * [Young Sun, Early Earth, Chapter 3](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2011-Lopez-Garcia-book-chapter3.pdf)
           
 
-* Sept 11. Prebiotic chemistry: Experimental synthesis.
+* February 1 . Prebiotic chemistry: Experimental synthesis.
      * Primary: 
         * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
      * Review: 
         * [Hazen. 2005. __Genesis__. Chapter 2. Joseph Henry Press, Washington, DC.]()
         * [PBS NOVA: "Origins: how life began"](https://www.youtube.com/watch?v=NJQ4r81DZtY)
 
-* Sept 18. Prebiotic chemistry: Homochirality
+* February 8. Prebiotic chemistry: Homochirality
      * Primary: 
         * [Hazen et al., 2001. Selective adsorption of L- and D-amino acids on calcite: Implications for biochemical homochirality. PNAS. 90(10):5487-5490](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Hazen-2001-chiralselection.pdf)
         * [Engel et al., 1997. Isotopic evidence for extraterrestrial nonracemic amino acids in the Murchison meteorite. Nature 389:265-268.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Engel-1997-murchison.pdf)
      * Review:
         * [Blackmond. 2019. The origin of homochirality. Cold Spring Harbor Perspectives in Biology. 11:a032540]()
-* Sept 25. Metabolism first hypothesis.
-     * Primary:
-          * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
-     * Review:
-          * [Lane and Martin, 2012. The origin of membrane bioenergetics. Cell, 151:1406-1416.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/The%20Origin%20of%20Membrane%20Bioenergetics.pdf)
-          * [Lane online lecture](https://www.youtube.com/watch?v=gb7pZyks_HEhttps://www.youtube.com/watch?v=gb7pZyks_HE) 
 
-* October 2. RNA world and protocells.
+* February 15. RNA world and protocells.
      * Primary:
           * [Attwater et al., 2018. Ribozyme-catalysed RNA synthesis using
 triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Attwater-2018-RNAsynth.pdf)
@@ -42,6 +35,17 @@ triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2
           * [Mansey et al., 2008. Template-directed synthesis of a genetic polymer in a model protocell. Nature, 454:122-126](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mansy_nature07018.pdf)
           * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
           * [Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf)
+
+* February 22. Metabolism first hypothesis. _Virtual class_
+     * Primary:
+          * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
+     * Review:
+          * [Lane and Martin, 2012. The origin of membrane bioenergetics. Cell, 151:1406-1416.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/The%20Origin%20of%20Membrane%20Bioenergetics.pdf)
+          * [Lane online lecture](https://www.youtube.com/watch?v=gb7pZyks_HEhttps://www.youtube.com/watch?v=gb7pZyks_HE) 
+
+
+
+
 
 * Oct 9. LUCA.
      * Primary:
