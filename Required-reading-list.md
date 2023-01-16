@@ -28,7 +28,7 @@
         * [Engel et al., 1997. Isotopic evidence for extraterrestrial nonracemic amino acids in the Murchison meteorite. Nature 389:265-268.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Engel-1997-murchison.pdf)
      * Review:
         * [Blackmond. 2019. The origin of homochirality. Cold Spring Harbor Perspectives in Biology. 11:a032540]()
-        * [Hazen, Robert. 2005. Genesis: The Scientific Quest For Life's Origin. Chapter 13](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/HazenGenesisCh3.pdf)
+        * [Hazen, Robert. 2005. Genesis: The Scientific Quest For Life's Origin. Chapter 13, pg 167-174.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/HazenGenesisCh3.pdf)
 
 * February 15. RNA world and protocells.
      * Primary:
