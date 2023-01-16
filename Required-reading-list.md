@@ -45,11 +45,7 @@ _Virtual class_
           * [Lane and Martin, 2012. The origin of membrane bioenergetics. Cell, 151:1406-1416.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/The%20Origin%20of%20Membrane%20Bioenergetics.pdf)
           * [Lane online lecture](https://www.youtube.com/watch?v=gb7pZyks_HEhttps://www.youtube.com/watch?v=gb7pZyks_HE) 
 
-
-
-
-
-* Oct 9. LUCA.
+* March 1. LUCA.
      * Primary:
           * [Weiss et al., 2016a. The physiology and habitat of the last universal common ancestor. Nature Micro, 1. DOI:10.1038/NMICROBIOL.201.116.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/phys_LUCA_martin_nmicrobiol2016116.pdf)
           * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
@@ -58,13 +54,15 @@ _Virtual class_
          * [Gogarten and Deamer, 2016. Is LUCA a thermophilic progenote? Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.229](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gogarten_Deamer_progenoteargument_nmicrobiol2016229.pdf)
          * [Weiss et al., 2016b. Reply to ``Is LUCA a thermophilic progenote?'' Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.230.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sousa_Martin_progenote_argument_nmicrobiol2016230.pdf)
 
-* Oct 16. Atmospheric oxygenation.
+* March 8. Atmospheric oxygenation.
      * Primary:
           * [Zerkle et al., 2017. Onset of the aerobic nitrogen cycle during the Great Oxidation Event. Nature, 542:465-467.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/oxygenation_nature20826.pdf)
      * Review:
           * Nick Lane __Oxgyen__. Oxford University Press, Inc. New York. Chapters 2 and 3. 
 
-* Oct 23. Discovery of the Archaea
+* _March 15. Spring break. No class_
+
+* March 22. Discovery of the Archaea
      * Primary:
           * [Woese and Fox, 1977. Phylogenetic structure of the prokaryotic domain: The primary
 kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/WoeseFox1977.pdf)
@@ -72,7 +70,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
      * Review:
           * [Woese, 1987. Bacterial Evolution. Microbiological Reviews, 51(2):221-271.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Microbiol.%20Rev.-1987-Woese-221-71.pdf)
 
-* Oct 30. Rooting the tree of life.
+* March 29. Rooting the tree of life.
      * Primary:
           * [Raymann et al., 2015. The two-domain tree of life is linked to a new root for the _Archaea_. PNAS, 112(21):6670-6675.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gribaldo_twodomaintree.pdf)
      * Review:
@@ -80,23 +78,21 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 and Alter our Understanding of the Tree of Life. Cell, 172:1181-1197](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Castelle-Banfield-2018-ToLperspective.pdf)
           * [Williams et al., 2013. An archaeal origin of eukaryotes supports only two primary domains of life. Nature, 504:2312-236.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/williams-2-domaintree.pdf)
 
-* Nov 6. Eukaryogenesis.
+* April 5. Eukaryogenesis.
      * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
      * [Gray, 2017. Lynn Margulis and the endosymbiont hypothesis: 50 years later. Mol Biol Cell, 28:1285-1287.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mol.%20Biol.%20Cell-2017-Gray-1285-7.pdf)
      * [Poole and Gibraldo, 2014. Eukaryotic Origins: How and when was the mitochondrion acquired? Cold Spring Harbor Perspectives in Biology, 6(12):a015990](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Poole_Gibraldo_Cold%20Spring%20Harb%20Perspect%20Biol-2014-Poole-.pdf)
 
-* Nov 13. The problem of the "lipid divide".
+* April 12. The problem of the "lipid divide".
      * Primary:
 
      * Review:
 
-* Nov 20. Extremophiles.
+* April 19. Extremophiles.
      * [Takai et al., 2008. Cell proliferation at 122C and isotopically heavy CH4 production by a hyperthermophilic methanogen under high-pressure cultivation](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Takai-2008-Mkandleri122.pdf) 
      * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
 
-* Nov 27. Thanksgiving break
-
-* Dec 4. 
+* April 26. 
 Astrobiology.    
      * [Vreeland et al., 2007. Isolation of Live Cretaceous (121–112 Million Years Old) Halophilic Archaea from Primary Salt Crystals. Geomicrobiology Journal, 24:275–282.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/isolation%20of%20125%20mya%20Archaea-20070401.pdf)
      * [Goordial et al., 2016. Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica. ISME J, 10, 1613–1624.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Goordial_ismej2015239a.pdf)
