@@ -10,8 +10,8 @@
           
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
-          * [Young Sun, Early Earth and the Origins of Life. Springer Press. Edited by M. Gargaud, H. Martin, P. López-García, T. Montmerle, and R. Pascal. Chapter 2]()
-          * [Young Sun, Early Earth, Chapter 3] ()
+          * [Young Sun, Early Earth and the Origins of Life. Springer Press. Edited by M. Gargaud, H. Martin, P. López-García, T. Montmerle, and R. Pascal. Chapter 2](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2011-Lopez-Garcia-book-chapter2.pdf)
+          * [Young Sun, Early Earth, Chapter 3](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2011-Lopez-Garcia-book-chapter3.pdf)
           
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
