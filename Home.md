@@ -5,6 +5,7 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 * [Syllabus]() (updated _today_)
 * [[Required reading list]]
 * [[Supplemental reading list]]
+* [Zoom link for virtual class sessions on 1/25 and 2/22](https://duke.zoom.us/j/98285117534?pwd=UXVxaWtzQit5YmRIa2xkYU5JS2IvQT09)
 
 ## Discussion sessions
 
