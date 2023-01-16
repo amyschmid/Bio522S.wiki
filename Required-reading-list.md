@@ -18,7 +18,8 @@
      * Primary: 
         * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
      * Review: 
-        * [Hazen. 2005. __Genesis__. Chapter 2. Joseph Henry Press, Washington, DC.]()
+        * [Lane: The Vital Question. Energy, Evolution and the Origins of Complex Life. Norton Press. 2015. Chapter 3 pg 89-103.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/LaneVitalQ-ch3.pdf)
+        * [Harold: In Search of Cell History. Chapter . pg. 164-175.]()
         * [PBS NOVA: "Origins: how life began"](https://www.youtube.com/watch?v=NJQ4r81DZtY)
 
 * February 8. Prebiotic chemistry: Homochirality
