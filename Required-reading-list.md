@@ -6,11 +6,12 @@
 
 * Sept 4. Signs of life: from the early Earth to the first biosignatures
      * Primary: 
-          * [Dodd et al., 2017. Evidence for early life in Earth’s oldest hydrothermal vent precipitates. Nature, 543:60-65.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Dodd_nature21377.pdf)
+          * [Oparin 1924. "The Origin of Life", translation by Anne Synge](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/AI-Oparin-1924The-Origin-of-Life.pdf)
           
      * Review: 
           * [PBS NOVA: "Origins: Earth is Born"](https://youtu.be/qZpcq9laBj4)
-          * [Oparin 1924. "The Origin of Life", translation by Anne Synge](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/AI-Oparin-1924The-Origin-of-Life.pdf)
+          * [Young Sun, Early Earth and the Origins of Life. Springer Press. Edited by M. Gargaud, H. Martin, P. López-García, T. Montmerle, and R. Pascal. Chapter 2]()
+          * [Young Sun, Early Earth, Chapter 3] ()
           
 
 * Sept 11. Prebiotic chemistry: Experimental synthesis.
