@@ -26,7 +26,16 @@
 * Seclusion and specificity - induced fit mechanism is a good example of this. What about life in deep sea vents? They may not have changed over the time since life's origin. But then again, there is some variability in deep sea vents.
 * Is there an organism that can regenerate itself without making ancestors. What about artifical cell-bots?
 * Biocomputers - AI - would that be alive? fits all pillars.
-* What about a computer - 
+* What about a computer? 
 
 ### Group 3, Sagan paper
+* 5 different definitions, each has exceptions and nuances.
+    * genetic: natural selection lends itself well to definitions, but in order to define natural selection, need to define life first. A circular argument. Neural nets also exhibit natural selection. Same with software hardware iterations.
+    * physiological - a system that can eat, grow, move, metabolize, make waste. counterexample = car. 
+    * metabolic - bounded system. does not alter its surroundings. but what about plants? flames as an exceptions.
+    * thermodynamic - local entropy.
+    * biochemical - can carry out chemical reactions. but what about viruses? (but these rely on something else to keep going).
+    * no iron-clad definitions. 
+    * "living" could include all these definitions. Also rules can have exceptions.
+
 ### Group 4, Sagan paper
