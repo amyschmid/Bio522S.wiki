@@ -23,7 +23,10 @@
 ### Group 2, Koshland paper
 * Improvisation - long-term maneuverability of the species / group through mutation and selection
 * Adaptability - short-term adaptability of the organism. Exception - perhaps an organism that lives in a very specific, invariant environment? 
-* Seclusion and specificity - induced fit mechanism is a good example of this. What about life in deep sea vents? They may not have changed over the time since life's origin. 
+* Seclusion and specificity - induced fit mechanism is a good example of this. What about life in deep sea vents? They may not have changed over the time since life's origin. But then again, there is some variability in deep sea vents.
+* Is there an organism that can regenerate itself without making ancestors. What about artifical cell-bots?
+* Biocomputers - AI - would that be alive? fits all pillars.
+* What about a computer - 
 
 ### Group 3, Sagan paper
 ### Group 4, Sagan paper
