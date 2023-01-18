@@ -21,5 +21,9 @@
 * Viruses were thought of as a potential exception, but only a counterexample if one is is convinced that viruses are alive. 
 * Some exceptions - adaptability perhaps not necessary if an organism's life span is so fast that improvisation is enough for the survival of its kind.
 ### Group 2, Koshland paper
+* Improvisation - long-term maneuverability of the species / group through mutation and selection
+* Adaptability - short-term adaptability of the organism. Exception - perhaps an organism that lives in a very specific, invariant environment? 
+* Seclusion and specificity - induced fit mechanism is a good example of this. What about life in deep sea vents? They may not have changed over the time since life's origin. 
+
 ### Group 3, Sagan paper
 ### Group 4, Sagan paper
