@@ -86,9 +86,12 @@ and Alter our Understanding of the Tree of Life. Cell, 172:1181-1197](https://gi
      * [Poole and Gibraldo, 2014. Eukaryotic Origins: How and when was the mitochondrion acquired? Cold Spring Harbor Perspectives in Biology, 6(12):a015990](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Poole_Gibraldo_Cold%20Spring%20Harb%20Perspect%20Biol-2014-Poole-.pdf)
 
 * April 12. The problem of the "lipid divide".
-     * Primary:
+     * Primary: 
+        * [Villanueva et al., 2016. Phylogenomic analysis of lipid biosynthetic genes of Archaea shed light on the ‘lipid divide’]()
+        * [Caforio et al., 2018.]()
 
      * Review:
+        * [Lombard et al., 2012]()
 
 * April 19. Extremophiles.
      * [Takai et al., 2008. Cell proliferation at 122C and isotopically heavy CH4 production by a hyperthermophilic methanogen under high-pressure cultivation](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Takai-2008-Mkandleri122.pdf) 
