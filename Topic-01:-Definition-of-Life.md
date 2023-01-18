@@ -18,6 +18,8 @@
 ### Group 1, Koshland paper
 * Group members agreed with the argument, well-explained logic. 
 * 7 pillars of life: PICERAS (program, improvisation, compartmentalization, energy, regeneration, adaptability, seclusion)
+* Viruses were thought of as a potential exception, but only a counterexample if one is is convinced that viruses are alive. 
+* Some exceptions - adaptability perhaps not necessary if an organism's life span is so fast that improvisation is enough for the survival of its kind.
 ### Group 2, Koshland paper
 ### Group 3, Sagan paper
 ### Group 4, Sagan paper
