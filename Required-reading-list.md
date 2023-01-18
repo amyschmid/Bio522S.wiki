@@ -88,7 +88,7 @@ and Alter our Understanding of the Tree of Life. Cell, 172:1181-1197](https://gi
 * April 12. The problem of the "lipid divide".
      * Primary: 
         * [Villanueva et al., 2016. Phylogenomic analysis of lipid biosynthetic genes of Archaea shed light on the ‘lipid divide’]()
-        * [Caforio et al., 2018.]()
+        * [Caforio et al., 2018.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Caforio-colihybrid-2018-PNAS.pdf)
 
      * Review:
         * [Lombard et al., 2012]()
