@@ -16,6 +16,8 @@
 
 ## Dr. Schmid's discussion notes
 ### Group 1, Koshland paper
+* Group members agreed with the argument, well-explained logic. 
+* 7 pillars of life: PICERAS (program, improvisation, compartmentalization, energy, regeneration, adaptability, seclusion)
 ### Group 2, Koshland paper
 ### Group 3, Sagan paper
 ### Group 4, Sagan paper
