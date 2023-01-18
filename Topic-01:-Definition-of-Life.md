@@ -15,3 +15,7 @@
 
 
 ## Dr. Schmid's discussion notes
+### Group 1, Koshland paper
+### Group 2, Koshland paper
+### Group 3, Sagan paper
+### Group 4, Sagan paper
