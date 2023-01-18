@@ -5,10 +5,9 @@
 #### 4:00-4:30 Syllabus and Expectations
 #### 4:30-4:45 Break
 #### 4:45-5:45 Jigsaw discussion.
-* Breakout session in three groups - each group focuses on one paper. Read the paper, discuss in your small group for 45 mins, then report back.
-* Group 1 presents on Koshland paper (5 mins)
-* Group 2 presents on Sagan paper (5 mins)
-* Group 3 presents on Mariscal paper (5 mins) _note that the Mariscal paper is longer than the others. Please focus on capturing the main messages of each section_
+* Breakout session in four groups - each group focuses on one of two papers. Read the paper, discuss in your small group for 45 mins, then report back.
+* Groups 1 and 2 present on Koshland paper (5 mins)
+* Groups 3 and 4 present on Sagan paper (5 mins)
 
 #### 5:45-6:00 Wrap up, get ready for next week
 
