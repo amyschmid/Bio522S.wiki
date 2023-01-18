@@ -37,6 +37,11 @@
     * biochemical - can carry out chemical reactions. but what about viruses? (but these rely on something else to keep going).
     * no iron-clad definitions. 
     * "living" could include all these definitions. Also rules can have exceptions.
+    * Life could be a collection of molecules. What about a synthetic cell made in the lab?
     * Life: "you know it when you see it"
 
 ### Group 4, Sagan paper
+* Paper started separate from the 5 definition. People can only conceive life from our own perspectives and perceptions. 
+* Thermodynamic is very intriguing. Biochemical systems existed before life, then gave rise to life and characterizes life. 
+* Thermodyanmic definition needs a boundary. What about water? it has an air-water interface. Local increase in order / entropy, but increase in entropy in area surrounding a cell. How will life develop as the entropy of the universe increases?
+* Genetic argument - AI, deep learning tech can also use natural selection. Group most convinced by this one. but also insufficient.
