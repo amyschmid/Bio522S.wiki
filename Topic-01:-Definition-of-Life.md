@@ -37,5 +37,6 @@
     * biochemical - can carry out chemical reactions. but what about viruses? (but these rely on something else to keep going).
     * no iron-clad definitions. 
     * "living" could include all these definitions. Also rules can have exceptions.
+    * Life: "you know it when you see it"
 
 ### Group 4, Sagan paper
