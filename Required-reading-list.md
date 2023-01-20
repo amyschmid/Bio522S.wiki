@@ -82,7 +82,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 
 * April 5. Eukaryogenesis.
    * Primary:
-      * [Spang et al., 2019. ]()
+      * [Imachi et al., 2020. Nature. 577:519-525.]()
       * [Rodrigues-Oliveria et al., 2022. ](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2022-Rodrigues-Oliveira.pdf)
    * Review:
      * [Poole and Gibraldo, 2014. Eukaryotic Origins: How and when was the mitochondrion acquired? Cold Spring Harbor Perspectives in Biology, 6(12):a015990](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Poole_Gibraldo_Cold%20Spring%20Harb%20Perspect%20Biol-2014-Poole-.pdf)
