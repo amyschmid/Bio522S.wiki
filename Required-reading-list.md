@@ -94,7 +94,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 
 * April 12. The problem of the "lipid divide".
      * Primary: 
-        * [Villanueva et al., 2016. Phylogenomic analysis of lipid biosynthetic genes of Archaea shed light on the ‘lipid divide’]()
+        * [Villanueva et al., 2017. Phylogenomic analysis of lipid biosynthetic genes of Archaea shed light on the ‘lipid divide’. Environmental Microbiology. 19(1):54-69]()
         * [Caforio et al., 2018.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Caforio-colihybrid-2018-PNAS.pdf)
 
      * Review:
