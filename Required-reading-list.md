@@ -43,6 +43,7 @@ triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2
 _Virtual class. 3:30-5:30pm_
      * Primary:
           * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
+          * [Herschy et al., 2014. An origin-of-life reactor to simulate alkaline hydrothermal vents. J Mol Evol. 79:213-227](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/origin%20of%20life%20reactor.pdf)
      * Review:
           * [Lane and Martin, 2012. The origin of membrane bioenergetics. Cell, 151:1406-1416.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/The%20Origin%20of%20Membrane%20Bioenergetics.pdf)
           * [Lane online lecture](https://www.youtube.com/watch?v=gb7pZyks_HEhttps://www.youtube.com/watch?v=gb7pZyks_HE) 
