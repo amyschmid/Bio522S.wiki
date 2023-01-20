@@ -81,10 +81,16 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
           * [Eme et al., 2017. Archaea and the origin of eukaryotes](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Eme-2017-nrmicro.2017.133.pdf)
 
 * April 5. Eukaryogenesis.
-     * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
-     * [Gray, 2017. Lynn Margulis and the endosymbiont hypothesis: 50 years later. Mol Biol Cell, 28:1285-1287.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mol.%20Biol.%20Cell-2017-Gray-1285-7.pdf)
+   * Primary:
+      * [Spang et al., 2019. ]()
+      * [Rodrigues-Oliveria et al., 2022. ]()
+   * Review:
      * [Poole and Gibraldo, 2014. Eukaryotic Origins: How and when was the mitochondrion acquired? Cold Spring Harbor Perspectives in Biology, 6(12):a015990](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Poole_Gibraldo_Cold%20Spring%20Harb%20Perspect%20Biol-2014-Poole-.pdf)
      * [Lopez-Garcia and Moiera, 2015. Open questions on the origin of eukaryotes. Trends in Ecology and Evolution. 30(11):697-708.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2015-Lopez-garcia-openQs-TrendsEcolEvol.pdf)
+
+     * Supplemental:
+        * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
+        * [Gray, 2017. Lynn Margulis and the endosymbiont hypothesis: 50 years later. Mol Biol Cell, 28:1285-1287.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mol.%20Biol.%20Cell-2017-Gray-1285-7.pdf)
 
 * April 12. The problem of the "lipid divide".
      * Primary: 
