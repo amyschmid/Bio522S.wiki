@@ -8,5 +8,11 @@ Zoom link:
  
 ## Discussion agenda
 ### 5:30-5:35 - Introductory presentation (Dr. Schmid, slides available [here]())
-### 5:35-5:45 - On your own - Just-in-time research: find papers to answer the big questions for today
-### 5:45-5:55 - Brief reports about what we found. (2-3 volunteers)
+### 5:35-5:50 - On your own - Just-in-time research: find papers to answer the big questions for today
+#### Jot down notes (there is no wrong answer!): 
+* What was your process (where did you look? what were your search terms?)
+* What papers / sites did you find? (copy URL, paper doi number)
+* If a paper - skim the abstract. Write down 2-3 words or sentences about what it told you.
+* Copy this info into an email and send to Amy. 
+### 5:50-5:55 - Brief oral reports about what we found. (1-2 volunteers)
+### 5:55-6:00 - Wrap up, reminders, get ready for next week.
