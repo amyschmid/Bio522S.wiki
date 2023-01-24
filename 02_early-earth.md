@@ -3,8 +3,8 @@ Zoom link:
 
 ## Big-picture questions
 * When did life on Earth begin? How do we know? How does this fit in to the timeline of the early Earth events?
-* Was there only one origin, or were there repeated, unsuccessful attempts at life's origin?
-* How do we evaluate the evidence for early life?
+* Was there truly only one origin of life, or were there repeated, unsuccessful attempts at life's origin?
+* What is the current state of knowledge in the origins field? What has been learned since Oparin wrote his paper in 1924?
  
 ## Discussion agenda
 ### 5:30-5:35 - Introductory presentation (Dr. Schmid, slides available [here]())
