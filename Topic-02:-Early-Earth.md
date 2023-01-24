@@ -12,7 +12,7 @@ Zoom link:
 #### Jot down notes (there is no wrong answer!): 
 * What was your process (where did you look? what were your search terms?)
 * What papers / sites did you find? (paper doi number)
-* If a paper - skim the abstract. Write down 2-3 words or sentences about what you learned from this resource.
+* If a paper - skim the abstract. Write down 2-3 words or sentences about what you learned from this resource. Think about why you are convinced, or why not.
 * Copy this info into an email and send to Prof Schmid (to include in "supplementary reading". 
 ### 5:50-5:55 - Brief oral reports about what we found. (1-2 volunteers)
 ### 5:55-6:00 - Wrap up, reminders, get ready for next week.
