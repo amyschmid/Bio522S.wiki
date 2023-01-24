@@ -3,7 +3,7 @@ Zoom link:
 
 ## Big-picture questions
 * When did life on Earth begin? How do we know? How does this fit in to the timeline of the early Earth events?
-* What conditions enabled or precluded the start of life?
+* Was there only one origin, or were there repeated, unsuccessful attempts at life's origin?
 * How do we evaluate the evidence for early life?
  
 ## Discussion agenda
