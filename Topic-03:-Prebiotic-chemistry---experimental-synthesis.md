@@ -11,7 +11,7 @@
 
 ## 3:50 - 4:50 - Research with a partner, then report back to the group. (take breaks when you need to)
 * Split into teams of 2-3, with each team researching to find papers reporting more modern versions and follow-ups of the Miller-Urey experiment. 
-* Answer the following discussion questions (start with supplementary papers, and work from there...):
+* Pick one of the following discussion questions (start with supplementary papers, and work from there...):
 
 1. How much energy from lightening was required for the Miller Urey experiment? Was the amount of lightening present on the early earth sufficient to drive amino acid synthesis?
 2. How did the conditions of the Miller Urey experiments differ from the currently understood atmospheric conditions of the early earth? 
