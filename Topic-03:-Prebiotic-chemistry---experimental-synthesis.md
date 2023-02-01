@@ -7,7 +7,7 @@
 * How did the chemical building blocks of life form? 
 * What is the theoretical construct(s) for how life progressed from its simplest chemical building blocks?
 
-## 3:30-3:50 - Short introductory presentation.
+## 3:30-3:50 - Short introductory presentation. [slides](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/ExperSynthIntroS23.pptx)
 
 ## 3:50 - 4:50 - Research with a partner, then report back to the group. (take breaks when you need to)
 * Split into teams of 2-3, with each team researching to find papers reporting more modern versions and follow-ups of the Miller-Urey experiment. 
