@@ -27,8 +27,10 @@
 * Q2: Are you convinced by Blank and Brownlee's panspermia experiments? Why or why not? What additional evidence is needed for panspermia and other surface origin ("primordial soup") hypotheses?
 
 ## 5:25 - 5:55 - Whole class discussion (Lane and Harold)
-* Q1: Both Lane and Harold present different scenarios for life's origins: Surface (clays or surface pools with UV or lightening) vs subsurface (hydrothermal vents), metabolism vs RNA - which is more convincing to you and why? What new information do you need to be convinced?
-* Q2: Short research on your own and report back: What role did catalysts (e.g. clays, metals) play in prebiotic synthesis? What role do these catalysts play in biochemical reactions today?
+* 1: Both Lane and Harold present different scenarios for life's origins: Surface (clays or surface pools with UV or lightening) vs subsurface (hydrothermal vents), metabolism vs RNA. Based on today's readings, which is more convincing to you and why? What new information do you need to be convinced?
+* 2: Short research on your own and report back: 
+     * What role did catalysts (e.g. clays, metals) play in prebiotic synthesis? What role do these catalysts play in biochemical reactions today?
+     * Both Harold and Lane mention that heredity in the RNA world requires a self-replicating RNA "ribozyme", but it has not yet been found. These readings were published in 2014 and 2015, respectively. Has a self-replicating RNA been discovered since then? (If short on time, we can also put a pin in this question and revisit during "RNA world" topic).
 
 ## 5:55 - 6:00 wrap up, preview for next class
 
