@@ -24,8 +24,7 @@
 
 ## 5:00 - 5:25 - Watch PBS NOVA "Origins: How life began" clips. Address the following questions (and others that come up) together: 
 * Q1: Harold seems to view panspermia as intellectually equivalent to the idea of intelligent design or genesis in the religious sense.  Is this view common among modern investigators of the origin of life?
-* Q2: What other mechanisms besides comet and meteor impacts could have catalyzed peptide bond formation?
-* Q3: Are you convinced by Blank and Brownlee's panspermia experiments? Why or why not?
+* Q2: Are you convinced by Blank and Brownlee's panspermia experiments? Why or why not? What additional evidence is needed for panspermia and other surface origin ("primordial soup") hypotheses?
 
 ## 5:25 - 5:55 - Whole class discussion (Lane and Harold)
 * Q1: Both Lane and Harold present different scenarios for life's origins: Surface (clays or surface pools with UV or lightening) vs subsurface (hydrothermal vents), metabolism vs RNA - which is more convincing to you and why? What new information do you need to be convinced?
