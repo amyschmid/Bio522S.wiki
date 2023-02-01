@@ -35,5 +35,8 @@
 ## 5:55 - 6:00 wrap up, preview for next class
 
 # Prof Schmid's notes
+## Miller-Urey experiment
+
+
 ## NOVA discussion
 ## Whole class discussion
