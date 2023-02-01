@@ -17,7 +17,7 @@
 1. How much energy from lightening was required for the Miller Urey experiment? Was the amount of lightening present on the early earth sufficient to drive amino acid synthesis?
 2. How did the conditions of the Miller Urey experiments differ from the currently understood atmospheric conditions of the early earth? 
 3. Have there been any more recent attempts to repeat the Miller experiment under more accurate atmospheric conditions? Under these conditions, has Miller's experiment been verified (or not)? 
-4. Miller’s paper discussed the production of several amino acid in the laboratory environment. What other types of amino acids, peptides, and/or lipid precursors have been produced in abiotic conditions in more recent experiments?
+4. Miller’s paper discussed the production of several amino acids in the laboratory environment. What other types of amino acids, peptides, and/or lipid precursors have been produced in abiotic conditions in more recent experiments?
 5. What was the reaction to the Miller paper in 1953? Was the scientific community generally supportive, or was it met with criticism and doubt? What about the broader public?
 
 ## 4:50-5:00 - break
