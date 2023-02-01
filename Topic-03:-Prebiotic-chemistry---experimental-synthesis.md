@@ -28,7 +28,7 @@
 
 ## 5:25 - 5:55 - Whole class discussion (Lane and Harold)
 * Q1: Both Lane and Harold present different scenarios for life's origins: Surface (clays or surface pools with UV or lightening) vs subsurface (hydrothermal vents), metabolism vs RNA - which is more convincing to you and why? What new information do you need to be convinced?
-* Q2: Both reviews for this week had philosophical discussions, with quotes by Heraclitus and Nietsche as well as broader themes in logical arguments.  How important is philosophy when considering the origin of life?
+* Q2: Short research: What role did catalysts (e.g. clays, metals) play in prebiotic synthesis? What role do these catalysts play in biochemical reactions today?
 
 ## 5:55 - 6:00 wrap up, preview for next class
 
