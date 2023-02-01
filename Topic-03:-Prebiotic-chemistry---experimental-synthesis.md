@@ -39,10 +39,15 @@
 Miller-Urey experiment.
  
 	1.	How much energy from lightening was required for the Miller Urey experiment? Was the amount of lightening present on the early earth sufficient to drive amino acid synthesis?
+
       * Computer simulation. Values from experiments. 0.25V / angstrom. Low discharge – proton disassociations. When upping the voltage, O-C-N backbones made (precursors to aa). 0.5V / angstrom – ammonia and carbon monoxide made formamide. Also made glycine. 
+
       * Overview – miller urey – tesla coil to power the system. Charged to 30,000 Volts. Miller used 60,000 volts maxed out. 
+
       * A typical lighting strike is ~300,000 V. but lose a lot of that energy to heat. 
+
       * One paper said lots of lightening present on early earth – volcanic eruptions lead to lots of lightning discharge. But UV light probably more likely tho. Miller thought that Lightning would take place closer to the earth. 
+
 	2.	How did the conditions of the Miller Urey experiments differ from the currently understood atmospheric conditions of the early earth?
     *  Atmosphere in Miller experiment is more reducing and more H2 rich. Much lower [CH4] and [H2] in early earth than what Miller thought. 
     * Iron was sequestered early on by precipitation into the core. So Fe couldn’t catalyze release of H2 into atm.
