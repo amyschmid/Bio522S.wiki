@@ -12,7 +12,7 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 * Each student will serve as discussion leader once during the semester.
 * All students are expected to read and submit 3-4 discussion questions regarding the required readings prior to the class period.
 * Zoom chats with experts from the field will occupy ~30 mins of discussion time on a few days during the semester.
-* [[Discussion leader grading rubric]]
+* [Discussion leader grading rubric](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Discussion-leader-grading-rubric)
 
 ## Papers
 
