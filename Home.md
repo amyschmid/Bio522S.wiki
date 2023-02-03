@@ -5,7 +5,7 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 * [Syllabus](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2023-01-31-Bio522-syllabus-rev.pdf) (updated 2023-01-31)
 * [[Required reading list]]
 * [[Supplemental reading list]]
-* [Zoom link for virtual class sessions on 1/25 and 2/22](https://duke.zoom.us/j/98285117534?pwd=UXVxaWtzQit5YmRIa2xkYU5JS2IvQT09)
+* [Zoom link for virtual class sessions on 1/25 and 2/22 and remote office hours](https://duke.zoom.us/j/98285117534?pwd=UXVxaWtzQit5YmRIa2xkYU5JS2IvQT09)
 
 ## Discussion sessions
 
