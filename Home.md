@@ -17,7 +17,7 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 ## Papers
 
 * Final review papers will be written in the format of short reviews in journals such as Trends in Genetics. Follow the guidelines on the [Instructions for Authors](http://www.cell.com/trends/genetics/authors) page on the "Reviews & Opinions" tab. Please follow the instructions for "Reviews". 
-* [Paper Grading rubric]()
+* [Paper Grading rubric](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2023-Bio522S-paper-rubric.pdf)
 * Draft papers **due at 11:59 pm Wed February 22** by email to the instructor.
 * Peer review of randomly assigned anonymous partner's paper is **due at 11:59 pm Wed March 8** by email to your partner. 
 * Final papers are **due at 11:59 pm on the last day of class (April 26)**.
