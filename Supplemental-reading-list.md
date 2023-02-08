@@ -10,7 +10,7 @@ The texts can provide context for discussion, and suggest additional papers if y
 
 * February 1. [Prebiotic chemistry: experimental synthesis](https://github.com/amyschmid/Fall2019-Bio522S/tree/master/experimental_synth)
 
-* February 8. [Prebiotic chemistry: homochirality]()
+* February 8. [Prebiotic chemistry: homochirality](https://github.com/amyschmid/Spring2023-Bio522S/tree/master/experimental_synth)
 
 * February 15. [Metabolism first hypothesis](https://github.com/amyschmid/Fall2019-Bio522S/tree/master/metabolism_first)
 
