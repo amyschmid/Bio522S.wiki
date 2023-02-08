@@ -23,3 +23,7 @@ Q4: Chicken or the egg. Did life come first, then homochirality, or the other wa
 ### 5:50-6:00 - Summary of class discussion; looking ahead for next class
 
 ## Prof Schmid's discussion notes
+### Q1
+### Q2
+### Q3
+### Q4
