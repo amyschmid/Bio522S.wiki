@@ -33,6 +33,7 @@ Q4: Chicken or the egg. Did life come first, then homochirality, or the other wa
 * 2020 paper: Franks autocatalysis. Mainly on monomers, but Classen proposed dimer autocatalysis (1) activation (D-L or L-D dimers); (2) L-D and D-L react together, changes chirality at one stereocenter; (3) depolymerization. Without a catalyst. Simulated trimers and pentamers and found a similar result (computationally). Robust to changing parameters.
 * Lots of hypotheses - CPL, SMSB (spontaneous mirror symmetry breaking), etc. An activation step is needed. SMSB - a weak asymmetric factor could lead to ee (as low as 1% starting advantage of one enantiomer over another). Circular polarized light - is a newer hypothesis. Polarized spins in electron fields also researched by many groups.
 * Another group: probed how asymmetry could be maintained on meteorites. Extarcted samples from environment with water and solvents: molecules in meteorite maintained symmetry. However, when put through hydrothermal vent conditions, enantiomeric excess was destroyed.
+* Quantum mechanics of Hydrogen spins within a chiral molecule interact with other protons within hydrogen bonds.
 
 
 ### Q3
