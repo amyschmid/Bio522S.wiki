@@ -16,7 +16,7 @@ The texts can provide context for discussion, and suggest additional papers if y
 
 * February 22. [RNA world](https://github.com/amyschmid/Fall2019-Bio522S/tree/master/RNA_world)
 
-* March 1. [LUCA]()
+* March 1. [LUCA](https://github.com/amyschmid/Spring2023-Bio522S/tree/master/LUCA)
 
 * March 8. [Atmospheric oxygenation](https://github.com/amyschmid/Fall2019-Bio522S/tree/master/GOE)
 
