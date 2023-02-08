@@ -29,8 +29,8 @@ Q4: Chicken or the egg. Did life come first, then homochirality, or the other wa
 *
 
 ### Q2
-*
-*
+* 2020 paper: Spontaneous mirror symmetry breaking (without catalysis) - could have been spontaneous - liquid state self-assembly. Advantages (1) no complex catalytic cycles (2) long-term stable (3) happens at the temp of hydrothermal vents. Therefore, symmetry breaking could have happened at the same time as RNA world. Used fluid dynamics of 
+* 2020 paper: Franks autocatalysis. Mainly on monomers, but Classen proposed dimer autocatalysis (1) activation (D-L or L-D dimers); (2) L-D and D-L react together, changes chirality at one stereocenter; (3) depolymerization. Without a catalyst. Simulated trimers and pentamers and found a similar result (computationally). Robust to changing parameters.
 *
 
 ### Q3
