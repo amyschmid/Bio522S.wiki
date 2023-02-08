@@ -4,7 +4,7 @@
 * What is the origin of enantiomeric excess of L-amino acids and D-ribose observed in extant proteins and nucleic acids, respectively?
 * Evaluate the evidence: What hypotheses of the origin of homochirality are most convincing to you and why?
 
-### 3:30-3:55 - Introductory presentation
+### 3:30-3:55 - Introductory presentation [slides](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2023-PrebioticChemistry-Intro.pptx)
 ### 4:00-4:50 - Small group breakout to answer research questions
 Q1: If the L/D excess came from meteorites, how did the excess get there in the first place? For example, Engel et al. note that circularly polarized light may selectively degrade D-enantiomeric amino acids - has this been confirmed by more recent studies? What other mechanisms might produce this excess?
 
