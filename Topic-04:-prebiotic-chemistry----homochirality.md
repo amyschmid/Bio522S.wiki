@@ -10,6 +10,8 @@ Q1: If the L/D excess came from meteorites, how did the excess get there in the 
 
 Q2: Location is everything: how would L-amino acids come to dominate if D- and L-facing crystals were equally available on early earth? 
 
+Q3: What other hypotheses have been posited regarding the origin of the initial imbalance of amino acid chirality and subsequent amplification?
+
 ### 4:50-5:00 - Break
 ### 5:00-5:20 - Group report of discussion results
 ### 5:20-5:45 - Strategy session with discussion partner
