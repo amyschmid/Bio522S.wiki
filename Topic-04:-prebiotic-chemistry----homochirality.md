@@ -6,6 +6,10 @@
 
 ### 3:30-3:55 - Introductory presentation
 ### 4:00-4:50 - Small group breakout to answer research questions
+Q1: If the L/D excess came from meteorites, how did the excess get there in the first place? Engel et al. note that circularly polarized light may selectively degrade D-enantiomeric amino acids - has this been confirmed by more recent studies?
+
+Q2: 
+
 ### 4:50-5:00 - Break
 ### 5:00-5:20 - Group report of discussion results
 ### 5:20-5:45 - Strategy session with discussion partner
