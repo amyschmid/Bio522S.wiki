@@ -31,7 +31,8 @@ Q4: Chicken or the egg. Did life come first, then homochirality, or the other wa
 ### Q2
 * 2020 paper: Spontaneous mirror symmetry breaking (without catalysis) - could have been spontaneous - liquid state self-assembly. Advantages (1) no complex catalytic cycles (2) long-term stable (3) happens at the temp of hydrothermal vents. Therefore, symmetry breaking could have happened at the same time as RNA world. Used fluid dynamics of 
 * 2020 paper: Franks autocatalysis. Mainly on monomers, but Classen proposed dimer autocatalysis (1) activation (D-L or L-D dimers); (2) L-D and D-L react together, changes chirality at one stereocenter; (3) depolymerization. Without a catalyst. Simulated trimers and pentamers and found a similar result (computationally). Robust to changing parameters.
-*
+* Lots of hypotheses - CPL, SMSB (spontaneous mirror symmetry breaking), etc. An activation step is needed. SMSB - a weak asymmetric factor could lead to ee (as low as 1% starting advantage of one enantiomer over another). Circular polarized light - is a newer hypothesis. Polarized spins in electron fields also researched by many groups.
+
 
 ### Q3
 * Different types of minerals can adsorb amino acids and force homochirality. These include calcite (subsurface and surface), olivine (mantle), feldspar & quartz (crust). Most studies use quartz. 1970's study: Quartz prefers to adsorb alanine. recent studies: asymmetric adsorption on bentonite and calinite (present on early earth). 
@@ -40,6 +41,7 @@ Q4: Chicken or the egg. Did life come first, then homochirality, or the other wa
 * Review: "possible chemical and physical scenarios toward biological homochirality". Whole section about surface adsorption to chiral surfaces. Two main arguments: (1) do amino acids adsorb to crystals preferentially? (2) If they do adsorb, there needs to be an unequal distribution of a certain handedness of crystal surfaces.
 * Recent computational quantum mechanical theory: probed adsorption to quartz - computed differences for selectivity is "modest at best" and strongly depends on surfaces and the amino acid in question. D- and L-quartz are equally distributed on modern Earth. Calcite (most abundant marine mineral): may have played an important role, but computational approaches suggest only a slight contribution to chiral selection. Clays: serpentinite and merillinite were common on early earth - but computational studies say these minerals give questionable results (lots of experimental error or contamination)
 * One paper argues that polymer formation may have forced chiral selection.
+* Selection of aa chirality - can be caused by collapse of a neutron star. changes spins of electrons and protons of atoms in aa's. Selective destruction of D-enantiomers, leading to L- excess. 
 
 ### Q4 - chicken or the egg - which came first - life or homochirality?
 * homochirality is important for life b/c the machinery is specific for L- or D-enantiomers. Some studies have synthesized D-amino acid based proteins. Caveat: slower rates (perhaps b/c chemical synthesis of D-amino acids may not have been 100% yield). 
