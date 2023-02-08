@@ -14,6 +14,9 @@ Q3: How do the Hazen et al. 2001 results compare with other, more recent, studie
 
 Q4: Hazen et al. also mention other chirally selective minerals, including gypsum, barite, apatite. Which were the most abundant on the early earth? Where were they located? What are the implications of these abundances and locations influence the surface vs subsurface origin hypotheses? 
 
+
+
+
 ### 4:50-5:00 - Break
 ### 5:00-5:20 - Group report of discussion results
 ### 5:20-5:45 - Strategy session with discussion partner
