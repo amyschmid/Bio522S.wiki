@@ -34,11 +34,12 @@ Q4: Chicken or the egg. Did life come first, then homochirality, or the other wa
 *
 
 ### Q3
-*
-*
-*
+* Different types of minerals can adsorb amino acids and force homochirality. These include calcite (subsurface and surface), olivine (mantle), feldspar & quartz (crust). Most studies use quartz. 1970's study: Quartz prefers to adsorb alanine. recent studies: asymmetric adsorption on bentonite and calinite (present on early earth). 
+* Gypsum can also lead to autocatalysis of chiral molecules. Interesting because gypsum is achiral, so adsorption + autocatalysis can amplify chirality.
+* Copper can control chirality when the magnetic field is rotating.
+* Review: "possible chemical and physical scenarios toward biological homochirality". Whole section about surface adsorption to chiral surfaces. Two main arguments: (1) do amino acids adsorb to crystals preferentially? (2) If they do adsorb, there needs to be an unequal distribution of a certain handedness of crystal surfaces.
 
-### Q4
-*
-*
-*
+### Q4 - chicken or the egg - which came first - life or homochirality?
+* homochirality is important for life b/c the machinery is specific for L- or D-enantiomers. Some studies have synthesized D-amino acid based proteins. Caveat: slower rates (perhaps b/c chemical synthesis of D-amino acids may not have been 100% yield). 
+* Was L-form present in excess at the start? In a textbook: D-enantiomers degrade at faster rates than L. L-amino acids - more to begin with perhaps from meterorites. still need an amplification mechanism to make L-amino acids dominate.
+
