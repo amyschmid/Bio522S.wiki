@@ -8,9 +8,11 @@
 ### 4:00-4:50 - Small group breakout to answer research questions
 Q1: If the L/D excess came from meteorites, how did the excess get there in the first place? Engel et al. note that circularly polarized light may selectively degrade D-enantiomeric amino acids - has this been confirmed by more recent studies?  
 
-Q2: What other hypotheses have been posited regarding the origin of the initial imbalance of amino acid chirality and subsequent amplification?
+Q2: In addition to those mentioned in Blackmond 2019, what other hypotheses have been posited regarding the origin of the initial imbalance of amino acid chirality and subsequent amplification?
 
-Q3: How do the Hazen et al. 2001 results compare with other, more recent, studies about chiral selectivity by adsorption on crystals (e.g. those referenced in Blackmond and later)? Hazen et al. also mention other chirally selective minerals, including gypsum, barite, apatite. Which were the most abundant on the early earth? Where were they located? What are the implications of these abundances and locations influence the surface vs subsurface origin hypotheses? 
+Q3: How do the Hazen et al. 2001 results compare with other, more recent, studies about chiral selectivity by adsorption on crystals (e.g. those referenced in Blackmond and later)? 
+
+Q4: Hazen et al. also mention other chirally selective minerals, including gypsum, barite, apatite. Which were the most abundant on the early earth? Where were they located? What are the implications of these abundances and locations influence the surface vs subsurface origin hypotheses? 
 
 ### 4:50-5:00 - Break
 ### 5:00-5:20 - Group report of discussion results
