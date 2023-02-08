@@ -26,7 +26,7 @@ The texts can provide context for discussion, and suggest additional papers if y
 
 * March 29. [Rooting the tree of life](https://github.com/amyschmid/Fall2019-Bio522S/tree/master/Rooting_tree)
 
-* April 5. [Eukaryogenesis]() 
+* April 5. [Eukaryogenesis](https://github.com/amyschmid/Spring2023-Bio522S/tree/master/eukaryo) 
 
 * April 12. [The "lipid divide"]()
 
