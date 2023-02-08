@@ -6,7 +6,7 @@
 
 ### 3:30-3:55 - Introductory presentation
 ### 4:00-4:50 - Small group breakout to answer research questions
-Q1: If the L/D excess came from meteorites, how did the excess get there in the first place? Engel et al. note that circularly polarized light may selectively degrade D-enantiomeric amino acids - has this been confirmed by more recent studies?  
+Q1: If the L/D excess came from meteorites, how did the excess get there in the first place? For example, Engel et al. note that circularly polarized light may selectively degrade D-enantiomeric amino acids - has this been confirmed by more recent studies? What other mechanisms might produce this excess?
 
 Q2: In addition to those mentioned in Blackmond 2019, what other hypotheses have been posited regarding the origin of the initial imbalance of amino acid chirality and subsequent amplification? Out of all those discussed in the papers and the new ones found, which hypothesis or hypotheses seem(s) the most convincing and why?
 
