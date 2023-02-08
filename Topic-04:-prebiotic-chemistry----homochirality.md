@@ -12,6 +12,8 @@ Q2: In addition to those mentioned in Blackmond 2019, what other hypotheses have
 
 Q3: How do the Hazen et al. 2001 results compare with other, more recent, studies about chiral selectivity by adsorption on crystals (e.g. those referenced in Blackmond and later)? For example, Hazen et al. also mention other chirally selective minerals, including gypsum, barite, apatite. Which were the most abundant on the early earth? Where were they located? What are the implications of these abundances and locations influence the surface vs subsurface origin hypotheses? 
 
+Q4: Chicken or the egg. Did life come first, then homochirality, or the other way around? What evidence from experiments and theory support each side of this debate?
+
 
 
 
