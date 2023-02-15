@@ -4,10 +4,10 @@
 
 
 ## Agenda
-### 3:30 - 4:00 Introductory presentation and open discussion
+### 3:30 - 3:45 Introductory presentation and open discussion
 * [slides]()
 
-### 4:00 - 4:50 Research in two groups and preparation of "TED" style talk: big picture questions
+### 3:45 - 4:50 Research in two groups and preparation of "TED" style talk: big picture questions
 ### 4:50 - 5:00 Break
 ### 5:00 - 5:20 "TED" talk group 1
 #### Group 1 themes to weave together - choose 2-3
