@@ -33,3 +33,7 @@
 ### 5:50 - wrap up and look ahead to next week
 
 ## Discussion notes
+### Group 1: clarifying information about RNA world
+* Competing hypotheses that argue against RNA world?
+     * Co-evolution theory - ribonucleopeptide world - mixture would enable an easier transition toward a world where both RNA and protein co-exist as separate molecules. Homogenous RNA would have been "irreversible" and therefore makes it difficult to envision how only RNA gave rise to protein and DNA. TNA may have seeded codons. covalently linked peptides and RNA.
+     * What do critics and advocates have to say about RNA world? First problem: RNA is complex to have to originated prior to other molecules. Pyrimidines may have been synthesized by prebiotic synthesis. Metabolism first supports this part of RNA world - in vents pyrimidines may have been synthesized. 2'5'-linkage and 3'5' linkage may have co-existed. Another issue: RNA is unstable (RNA denatured). How did RNA persist in hydrothermal vents? May have evolved instead in an icy landscape. Another issue: Need a long replicase ~200nt long - too long to have been made by prebiotic synthesize. But more modern ribozymes synthesized were only ~5nt (in vitro or in vivo?). In support: cofactor catalysts could have been used by ribozymes.
