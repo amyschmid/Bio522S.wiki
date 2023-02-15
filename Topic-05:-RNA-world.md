@@ -41,3 +41,6 @@
      * Has anyone yet discovered a fully self-replicating ribozyme? Ribozymes needed to be folded to replicate, therefore can't replicate. But Attwater et al., 2018 can replcate part of itself by stringing together triplet nucleotides.
      * 9 natural ribozymes. Nurospora - self-cleaving ribozyme. Can also ligate RNA strands together. RNA was likely present in LUCA because found in most basal organisms in tree of life including Archaea, viruses, etc. 
      * What is the "ideal" self-replicating ribozyme? What is needed to fill the gaps in RNA world? Past studies require "curation" of oligonucleotides prior to incorporation into growing strand - not realistic. Template and product should be separated by means other than thermal or chemical denaturation to be realistic. 
+     * Self-replicating ligase ribozyme (2002). Can make an exact copy of itself and can also ligate A+B-->T such that A+B+T is different than A or B reactants, allowing for darwinian evolution. 
+     * 2014- optimized self-replicating ribozyme. Obtained by directed evolution - improved efficiency of the ribozyme down to 5'. 
+     * Joyce et al., - 2020 - An RNA polymerase ribozyme that synthesizes its own ancestor. generates 3 RNA fragments to spontaneosly ligate. Fidelity of RNA synthesis is low. More complex templates don't work. 
