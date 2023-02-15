@@ -44,3 +44,9 @@
      * Self-replicating ligase ribozyme (2002). Can make an exact copy of itself and can also ligate A+B-->T such that A+B+T is different than A or B reactants, allowing for darwinian evolution. 
      * 2014- optimized self-replicating ribozyme. Obtained by directed evolution - improved efficiency of the ribozyme down to 5'. 
      * Joyce et al., - 2020 - An RNA polymerase ribozyme that synthesizes its own ancestor. generates 3 RNA fragments to spontaneosly ligate. Fidelity of RNA synthesis is low. More complex templates don't work. 
+
+### Group 2: alternative theories to RNA world
+ * Where did the RNA world go? How did it get outcompeted?
+     * RNA is a versatile molecule, making it a likely candidate for the start of life. Information carrier (codons) and catalyst (ribozymes). 
+     * Proteins were improved catalytic agents because (a) peptide bonds are kinetically favorable vs phosphodiester bonds. (b) More options than RNA or DNA (more variety in amino acids). DNA is an improved info carrier vs RNA. dNTPs are more stable, phosphodiester bonds in DNA are more stable than those of RNA. Can also be easily repaired. Can get 6 reading frames for proteins rather than only 3 in RNA (better information storage). 
+ * Was it possible that DNA came first?
