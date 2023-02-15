@@ -54,3 +54,4 @@
     
  * Was it possible that DNA came first?
      * Poole et al., 2014. DNA may have come early on in RNA world. DERA (deoxyriboaldolase) - chemical synthesis: glyceraldehyde-3-P and acetaldehyde condensed to form dNTP.
+     * Possiblility of DNA in LUCA - clamp loader protein is present in all life - DNA replication may have been present very early on.
