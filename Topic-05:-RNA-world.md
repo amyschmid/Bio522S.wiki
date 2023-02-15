@@ -25,7 +25,7 @@
      * What other types of self-replicating molecules have been studied (inorganic, etc)?
      * Is it possible that DNA came first? Have other groups studied this? 
      * What other mechanisms have been proposed (if any) for resolving the "structure vs replication" paradox of ribozyme self-replication?
-     * What happened to RNA world? How did it get outcompeted? When did it disappear and why?
+     * What happened to RNA world? How did it get outcompeted? When did it disappear and why (or maybe it didn't disappear completely...)?
      * What theories have been proposed for how and when RNA crossed the "Darwinian threshold" to start evolving via natural selection?
 
 ### 5:45-5:50 - Q&A
