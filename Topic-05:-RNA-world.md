@@ -1,5 +1,5 @@
 ## Big picture questions 
-* Why RNA as the first genetic material? What properties make it a good candidate?
+* What are the requirements for an RNA world? What are the proposed mechanisms?
 * What properties of protocells and lipid vesicles make the RNA world hypothesis viable for origins of life?
 
 
