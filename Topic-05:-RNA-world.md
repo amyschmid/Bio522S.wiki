@@ -16,6 +16,7 @@
      * Are there other newly discovered, naturally occurring ribozymes? How might these inform RNA world hypothesis?
      * What are the most pressing questions related to RNA world? What information do researchers think is required to make this theory more convincing?
      * Has anyone yet discovered a fully self-replicating ribozyme?
+      
 
 ### 5:20-5:25 - Q&A
 ### 5:25-5:45 - "TED" talk group 2 
