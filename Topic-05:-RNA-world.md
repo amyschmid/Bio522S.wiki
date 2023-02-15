@@ -21,6 +21,7 @@
 ### 5:25-5:45 - "TED" talk group 2 themes - choose 2-3.
 
 * Alternative theories
+     * Mansey et al mention that there are "
      * What other types of self-replicating molecules have been studied (inorganic, etc)?
      * Is it possible that DNA came first? Have other groups studied this? 
      * What happened to RNA world? How did it get outcompeted? When did it disappear and why?
