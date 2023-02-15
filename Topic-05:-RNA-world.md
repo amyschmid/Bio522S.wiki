@@ -14,18 +14,18 @@
 * Additional information and clarification on known mechanisms that weren't covered in the required readings
      * What is the mechanism of "gene-hopping" for self-splicing introns as described in the Gilbert paper?
      * Are there other newly discovered, naturally occurring ribozymes? How might these inform RNA world hypothesis?
-     * What other mechanisms have been proposed (if any) for resolving the "structure vs replication" paradox of ribozyme self-replication?
+     * What are the most pressing questions related to RNA world? What information do researchers think is required to make this theory more convincing?
      * Has anyone yet discovered a fully self-replicating ribozyme?
 
 ### 5:20-5:25 - Q&A
 ### 5:25-5:45 - "TED" talk group 2 
 #### Group 2 themes - choose 2-3.
 * Alternative theories
-     * What are the most pressing questions related to RNA world? What information do researchers think is required to make this theory more convincing?
      * What other types of self-replicating molecules have been studied (inorganic, etc)?
      * Is it possible that DNA came first? Have other groups studied this? 
+     * What other mechanisms have been proposed (if any) for resolving the "structure vs replication" paradox of ribozyme self-replication?
      * What happened to RNA world? How did it get outcompeted? When did it disappear and why?
-     * How and when did RNA cross the "Darwinian threshold" and start evolving via natural selection?
+     * What theories have been proposed for how and when RNA crossed the "Darwinian threshold" to start evolving via natural selection?
 
 ### 5:45-5:50 - Q&A
 ### 5:50 - wrap up and look ahead to next week
