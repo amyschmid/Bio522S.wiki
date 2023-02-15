@@ -10,8 +10,19 @@
 ### 4:00 - 4:50 Research in two groups and preparation of "TED" style talk: big picture questions
 ### 4:50 - 5:00 Break
 ### 5:00 - 5:20 "TED" talk group 1
+#### Group 1 themes to weave together
+* Alternative theories
+     * What other types of self-replicating molecules have been studied (inorganic, etc)?
+     * What if DNA came first? Have other groups studied this? 
+     * What happened to RNA world? How did it get outcompeted? When did it dissappear and why?
+
 ### 5:20-5:25 - Q&A
-### 5:25-5:45 - "TED" talk group 2
+### 5:25-5:45 - "TED" talk group 2 themes
+* Additional information and clarification on known mechanisms that weren't covered in the required readings
+     * What is the mechanism of "gene-hopping" for self-splicing introns as described in the Gilbert paper?
+     * Are there other newly discovered, naturally occurring ribozymes? How might these inform RNA world hypothesis?
+     * What other mechanisms have been proposed (if any) for resolving the "structure vs replication" paradox of ribozyme self-replication?
+     * Has anyone yet discovered a fully self-replicating ribozyme?
 ### 5:45-5:50 - Q&A
 ### 5:50 - wrap up and look ahead to next week
 
