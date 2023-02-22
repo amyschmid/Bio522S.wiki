@@ -9,6 +9,7 @@
 * Has the proof of concept experiment replicating hydrothermal vents been replicated yet? If so, what was the result and how does it refute or support the Metabolism First hypothesis?
 * Is natural selection possible (and plausible) for prebiotic metabolic processes? If so, what mechanisms would allow the progression from early metabolic systems to reproduction and genetics?
 * How common are alkaline hydrothermal vents in the ocean (are there other "Lost Cities"? How do these pinnacle structures form? 
+* How did the first cells (with "leaky" membranes) leave the vent if they were dependent on vent-derived energy for reproduction and evolution?
 
 ### 3:30-4:00 - Zoom with Dr. Nick Lane
 ### 4:00-4:30 - Breakout groups - choose one question from above to follow up on in greater detail.
