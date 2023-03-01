@@ -61,7 +61,7 @@ _Virtual class. 3:30-5:30pm_
      * Primary:
           * [Zerkle et al., 2017. Onset of the aerobic nitrogen cycle during the Great Oxidation Event. Nature, 542:465-467.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/oxygenation_nature20826.pdf)
      * Review:
-          * Nick Lane __Oxgyen__. Oxford University Press, Inc. New York. Chapters 2 and 3. (ebook available through Duke Library ProQuest)
+          * Nick Lane __Oxgyen__. Oxford University Press, Inc. New York. Chapters 2 and 3. (ebook available through Duke Library ProQuest. PDFs available upon request from prof (can't upload due to copyright))
 
 * _March 15. Spring break. No class_
 
