@@ -6,7 +6,7 @@
 
 
 ## Agenda
-* 3:30 - 3:50 - Introductory presentation ([slides here]())
+* 3:30 - 3:50 - Introductory presentation ([slides here](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/LUCA_%20The%20Last%20Universal%20Common%20Ancestor.pptx))
 * 3:50 - 4:40 - Research individually, choose one of the three questions above.
      * 30 minutes for research
      * 10 minutes to present results to the group (one volunteer representing each question, with additions and comments from the rest of the group)
