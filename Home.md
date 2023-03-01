@@ -29,7 +29,7 @@ Discussion questions will be collected from students prior to each class. My not
 * [[Topic 01: Definition of Life]]
 * [Topic 02: The early Earth](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-02:-Early-Earth)
 * [Topic 03: Prebiotic chemistry: experimental synthesis](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-03:-Prebiotic-chemistry---experimental-synthesis)
-* [Topic 04: Prebiotic chemistry: homochirality]()
+* [Topic 04: Prebiotic chemistry: homochirality](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-04:-prebiotic-chemistry----homochirality)
 * [Topic 05: RNA world and protocells](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-05:-RNA-world)
 * [Topic 06: Metabolism first hypothesis](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-06:-Metabolism-first-hypothesis)
 * [Topic 07: LUCA](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-07:-LUCA)
