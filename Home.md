@@ -31,7 +31,7 @@ Discussion questions will be collected from students prior to each class. My not
 * [Topic 03: Prebiotic chemistry: experimental synthesis](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-03:-Prebiotic-chemistry---experimental-synthesis)
 * [[Topic 04: Prebiotic chemistry: homochirality]]()
 * [[Topic 05: RNA world and protocells]](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-05:-RNA-world)
-* [[Topic 06: Metabolism first hypothesis]]()
+* [[Topic 06: Metabolism first hypothesis]](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-06:-Metabolism-first-hypothesis)
 * [[Topic 06: LUCA]]()
 * [[Topic 07: Great Oxygenation Event]]
 * [[Topic 08: Discovery of the Archaea]]
