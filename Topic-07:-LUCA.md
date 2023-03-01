@@ -1,0 +1,22 @@
+## Big picture questions
+* 
+* 
+* 
+
+## Agenda
+* 3:30 - 3:50 - Introductory presentation ([slides here]())
+* 3:50 - 4:40 - Research individually, choose one of the three questions above.
+     * 30 minutes for research
+     * 10 minutes to present results to the group (one volunteer representing each question, with additions and comments from the rest of the group)
+* 4:40 - 4:50 - Break
+* 4:50 - 5:55 - Mini-debate on the question "was LUCA a thermophile?"
+     * 30 minutes for research 
+     * 30-ish minutes for debate
+        * 4 minutes each for opening statements
+        * 10 minutes for research and discussion of rebuttal arguments
+        * 2 minutes each for rebuttal
+        * 10 more minutes for research to prepare closing arguments
+        * 2 minutes each for closing arguments
+* 5:55 - 6:00 - Closing thoughts and preparing for next week
+
+## Discussion notes
