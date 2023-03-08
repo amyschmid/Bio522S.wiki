@@ -28,6 +28,29 @@
 
 ## Discussion notes
 ### Introductory presentation
+* PSI and PSII evolved from anoxygenic photosynthesis
+* GOE - 2.4 BYA - oxygen built up in the atmosphere
+* When did the GOE occur relative to oxygenic photosynthesis evolution
+     * Two different schools of thought - one is that OP happened at same time as GOE, other that OP evolved before GOE. 
+     * Icy world (snowball earth) and glacial 
+     * BIF - before GOE, mostly water oceans on Earth - oceans green because of iron in water. Oxygen interacted with iron in water to turn ocean read and precipitated the iron from ocean (oxygen from OP overwhelmed this oxygen "sink).
+* Aerobic nitrogen cycle
+     * Only could happen in presence of OP.
+     * Contriubted to the change in the atmosphere. (N2 fixation). 
+     * Nitrogen cycle provided positive feedabck loop with oxygen, contributed to exponential rise in oxygen. Cycle that consumes and releases oxygen alternately. 
+* 3.5 BYA - evolution of cyano. Did it contribute directly to GOE, or was it just a part of the process?
+* Cyano are the only phylum that has PSI and PSII. PNSB has PSI and PSII but they don't do photosynthesis 
+* Three classes of theories of OP evolution
+     * Fusion - 2 anoxic bacteria that do anoxygenic photosynthesis
+     * Export - cyano gained from another organism.
+     * Selective loss
+      * Aerobic respiration in cyano evolved independently of oxygenic photosynthesis.
+	* Crown group of oxyphotobacteria evolved 2 BYA after GOE. Don't know what the old cyanos did, but these crown group is extant.
+* Implications for astrobiology - (a little off topic and tangent, although interesting) <- got them off time).
+     * Oxygen as a biosignature? Maybe not - oxygen can be produced by intrastellar radiation by splitting of water (false positive). Or false negative - low-level oxygen that's not detectable
+     * Peak photon flux as a biosignature - what is the amount of light needed to excite light harvesting complex? 600-680nm for plants. Cyanos are most efficient at 10-50% of that. Does life have narrow range of peak photon flux?
+     * HCN based life without oxygen? Can make biochemistry from this in chemical theory. 
+
 ### In-class reserach
 ### Debate
 ### closing - addressing additional questions
