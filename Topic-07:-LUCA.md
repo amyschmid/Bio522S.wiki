@@ -59,3 +59,38 @@
 	* 	5 different CO2 fixation pathways. Denitrifying methanotrophy may be more ancient esp in archaea (ANME). Fossils of filaments of 3.42BYA - with Ni in them. If these are archaeal fossils, makes sense that they would have ANME, since one enzyme uses Ni as a catalyst.
 * Methanogenesis - comparative genomics of archaea - absence of many classical pathways 
 
+### DEBATE
+#### OPENING
+##### THERMOPHILE
+* Kinetics - inorganically catalyzed reactions were primordial, so high temp can speed up the reactions. Also need for certain gases and metal ions points to hydrothermal vents.
+* Combination of fossil and molecular clock analysis. LUCA ~3.9BYA. This is during the time of LHB. Harsh surface environment. Kinases = thermal stability related to host organisms' temp. lowest temp for thermal stability = 94C. 
+* Aa freq analysis = can reconstitute in vitro through cloning. Characterized = most thermally stable. Also thermophily index. Can calculate thermal stability - all these enzymes are placed within hyperthermophilic group. 
+* Geochemical data fits with thermophile LUCA without modern enzymes, would need high temp.
+ 
+##### NOT THERMOPHILE
+* Genetic seqs - reconstructed tree of life. Deepest branches of tree = moderate to low temps. Pathway analysis - thermophiles have evolved special enzymes.  Simple genomes of LUCA conflicts with larger genomes of thermophiles. 
+* RG. Absent from mesophiles. Not monophyletic in constrast to species tree. 
+     * In contrast to ancient proteins that do reproduce the tree of life. 
+* “LUCA was thermophilic" is different argument that "life started in a vent" = vents are short-lived (~10,000 years). That's not long enough for life to evolve and leave the vent. 
+ 
+ 
+#### REBUTTAL
+##### THERMOPHILE
+* Size of genome - thermophiles have larger genomes - but this does not directly correlate with evolutionary history. Largest genome is a flowering plant, but not as complex as a human. 
+* RG - one experiment showed can survive up to 90C so could do without RG. Or that RG was lost after environment changed. RG: topo and helicase. Two genes found conserved in  cells. RG may have gotten split into topo and helicase in modern organisms.
+ 
+##### NOT THERMOPHILE
+* No evidence so far that inorganic membranes have been seen in lost city. No lipid bilayer, can't leave the vent. 
+* RG = archaeal version could have had been acquired by LGT from bacteria. 
+ 
+ 
+#### CLOSING
+##### THERMOPHILE
+* Fossil evidence / molec clock - envir conditions were harsh and hot
+* Favorable kinetics of reactions in hot conditions
+* Ancestral proteins - thermally stable. Operated best at high temps. 
+* Philosophy and logic - makes sense for LUCA to be thermophilic - from hot to cool to hot is less parsimonious. 
+##### NOT THERMOPHILE
+* Genomes - early RNA world - labile at high temp. 
+* RG - was LGT'd. computational conflict about which direction but still wasn't present at LUCA
+* High temp - special enzymes and pathways allow them to function but not necessary at high temp. also no heat shock proteins.
