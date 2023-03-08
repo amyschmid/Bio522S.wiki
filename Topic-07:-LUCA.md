@@ -44,3 +44,18 @@
 		     * But luca probably had a leaky membrane? Luca probably didn't have a phospholipid bilayer (high H+ permeability)
  
 
+### Report back from in-class research
+#### Q1 - LGT
+* Difficult to differentiate between gene loss and LGT. One study accounted for LGT - bipartion spectra - only 6% of transfers. Best methods take into acct pre-existing trees. So tough for LUCA b/c don't know what that looks like. 
+* Transfer can occur across and within domains. Hard especially within domains and sister leaves. Good methods = models that compute trees. Which models?
+* Codon or nt composition bias can help differentate LGT or loss. Statistically over length of gene should be about the same as genome. If not, evidence for more recent transfer. 
+* Also operational genes (performing a function) are more likely to transfer successfully than informational genes (e.g. transcription and translation) <- many moving parts that need to work together. Enzymes more likely to be functional if transferred alone. 
+* Some plants are allopolyploid (reverse branching or "reticulate evolution"). Or tight symbiosis could be leading to new species - also e.g. mitochondria. Calls into question the "species" concept.
+ 
+#### Q2 - What do early bacteria and archaea tell us about metabolism of luca.
+* What are "early bacteria and archaea" anyway? E.g. DPANN hard to place on tree
+* Supp reading on rTCA and WL. 
+* Is there something older than WL? Thiesters as energy currencies instead of ATP. In labs, researchers have made thioester-based metabolism. Can be incorported with acetyl-phosphate. 
+	* 	5 different CO2 fixation pathways. Denitrifying methanotrophy may be more ancient esp in archaea (ANME). Fossils of filaments of 3.42BYA - with Ni in them. If these are archaeal fossils, makes sense that they would have ANME, since one enzyme uses Ni as a catalyst.
+* Methanogenesis - comparative genomics of archaea - absence of many classical pathways 
+
