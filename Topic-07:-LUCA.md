@@ -23,7 +23,7 @@
 
 ## Discussion notes
 ### Intro presentation
-#### Intro presentation
+
 		* LGT makes it difficult to infer LUCA with phylogenetics
 		* Two vs three domain
 		* Weiss - may have overlooked some genes (ruled out due to strict LGT - false negatives). 
