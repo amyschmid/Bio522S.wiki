@@ -25,3 +25,9 @@
 * Does the great oxygenation event give us any insights into how life might be formed on other planets in the presence or absence of oxygen?
 
 * Would eukaryogenesis still be able to take place without the “snowball earth” phase or was this the only way for a surplus of nutrients to be released that promoted oxygenation? Could slower erosion of rocks over time lead to oxygenation as well? 
+
+## Discussion notes
+### Introductory presentation
+### In-class reserach
+### Debate
+### closing - addressing additional questions
