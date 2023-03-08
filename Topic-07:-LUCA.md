@@ -23,24 +23,24 @@
 
 ## Discussion notes
 ### Intro presentation
-Intro presentation - OUTSTANDING WORK
-	•	LGT makes it difficult to infer LUCA with phylogenetics
-	•	Two vs three domain
-	•	Weiss - may have overlooked some genes (ruled out due to strict LGT - false negatives). 
-	◦	How do we combine methods to overcome problems with phylogenomics.
-	◦	Trans-disciplinary approach is needed. Need statistically produced trees, geochem data, protein structural data, etc
-	•	LUCA was an autotroph?
-	◦	CO dehydrogenase - used in WL pathway for fixing carbon. Adams states that it was present in bacteria and archaea and may have existed in LUCA. Found in Asgards. But that doesn't mean that it was functional in LUCA, could have also been used to break down larger molecules in heterotrophs.
-	•	WL pathway
-	◦	CO2 fixation using folate and coA.
-	◦	rTCA cycle. Could have existed in prebiotic conditions, using Fe. Can be used in extreme heat (like hydrothermal vents). Special enzymes needed -are these universal? No, and that is exactly the problem with rTCA as ancestral - but Sumi et al found that CS can be reversible - and kinetic simulations show that primitive metabooilsm may have relied on redundant rTCA (with CS, not ATP-dependent ICL) / WL pathway
-	•	"luca was half alive?"
-	◦	Reliance on geochem environment
-	◦	Using Na+ / H+ gradient in a vent
-	◦	Presence of genes. Kind of a circular argument that luca had genes if you can only use genes to determine what luca was like…?
-	◦	Does metabolism need to be entirely contained within a cell to be considered alive?
-	•	LUCA's anatomy? 
-	◦	Asgard: vesicles and cytoskeletons.
-	◦	But luca probably had a leaky membrane? Luca probably didn't have a phospholipid bilayer (high H+ permeability)
+Intro presentation
+		* LGT makes it difficult to infer LUCA with phylogenetics
+		* Two vs three domain
+		* Weiss - may have overlooked some genes (ruled out due to strict LGT - false negatives). 
+		* How do we combine methods to overcome problems with phylogenomics.
+		* Trans-disciplinary approach is needed. Need statistically produced trees, geochem data, protein structural data, etc
+		* LUCA was an autotroph?
+		      * CO dehydrogenase - used in WL pathway for fixing carbon. Adams states that it was present in bacteria and archaea and may have existed in LUCA. Found in Asgards. But that doesn't mean that it was functional in LUCA, could have also been used to break down larger molecules in heterotrophs.
+		* WL pathway
+		     * CO2 fixation using folate and coA.
+		     * rTCA cycle. Could have existed in prebiotic conditions, using Fe. Can be used in extreme heat (like hydrothermal vents). Special enzymes needed -are these universal? No, and that is exactly the problem with rTCA as ancestral - but Sumi et al found that CS can be reversible - and kinetic simulations show that primitive metabooilsm may have relied on redundant rTCA (with CS, not ATP-dependent ICL) / WL pathway
+		* "luca was half alive?"
+		     * Reliance on geochem environment
+		     * Using Na+ / H+ gradient in a vent
+		     * Presence of genes. Kind of a circular argument that luca had genes if you can only use genes to determine what luca was like…?
+		     * Does metabolism need to be entirely contained within a cell to be considered alive?
+		* LUCA's anatomy? 
+		     * Asgard: vesicles and cytoskeletons.
+		     * But luca probably had a leaky membrane? Luca probably didn't have a phospholipid bilayer (high H+ permeability)
  
 
