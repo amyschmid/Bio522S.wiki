@@ -1,7 +1,7 @@
 ## Big questions
 
 ## Discussion agenda
-* 3:30-3:50- Presentation (20 minutes, [slides](https://docs.google.com/presentation/d/1wAfcx4b3jr67nXCBpXW4aD3mC4wRRzlg8l9gCQOjbOw/edit#slide=id.p)
+* 3:30-3:50- Presentation (20 minutes, [slides](https://docs.google.com/presentation/d/1wAfcx4b3jr67nXCBpXW4aD3mC4wRRzlg8l9gCQOjbOw/edit#slide=id.p))
 
 * 3:50-4:30- Group Research and Writing on Board (40 minutes)
 
