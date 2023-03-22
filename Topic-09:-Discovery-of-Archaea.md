@@ -1,4 +1,7 @@
 ## Big questions
+* How were archaea discovered?
+* What are the major lineages of the Archaea domain and what are their attributes?
+* What are the various tree-building methods and what are their pros and cons?
 
 ## Discussion agenda
 * 3:30-3:50- Presentation (20 minutes, [slides](https://docs.google.com/presentation/d/1wAfcx4b3jr67nXCBpXW4aD3mC4wRRzlg8l9gCQOjbOw/edit#slide=id.p))
