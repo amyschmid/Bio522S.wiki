@@ -10,7 +10,7 @@
 #### 4:15-4:45 - Follow-up research and Q&A following conversation with Dr. Eme ([slides here]())
 #### 4:45-4:55 - Break
 #### 4:55 - 5:30 - Research: 2 vs 3 domains?
- * What were the major arguments against 2 domains in 2017 when Loki was discovered? How has the debate changed with more research?
+ * What were the major arguments against 2 domains in 2017 when Lokiarchaea were discovered? How has the debate changed with more research?
  * 
 #### 5:30 - 5:50 - report back
 #### 5:50 - 6:00 - Summarize, closing
