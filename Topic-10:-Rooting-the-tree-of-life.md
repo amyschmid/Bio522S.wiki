@@ -16,7 +16,7 @@
 
 #### 5:10-5:15 - wrap up and prepare for next time.
 
-## Some common questions from the class
+## Discussion questions from the class
  * What were the major arguments against 2 domains in 2015 when Lokiarchaea were discovered? How has the debate changed with more research and discovery of more lineages of the Asgard superphylum? Are there researchers who still oppose the 2 domain tree? If so, why?
  * Have any more eukaryoytic-like archaea (like the asgard archaea) been discovered in recent years/since the publication of the Eme 2017 paper? What impact have such discoveries had on the resolution of the phylogenetic origin of eukaryotes?
  * LGT can really confuse tree-building. What are methods to deal with LGT when building the universal tree of life?
