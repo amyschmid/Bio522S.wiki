@@ -9,7 +9,7 @@
 #### 3:30-4:15 - Zoom with Dr. Laura Eme
 #### 4:15-5:10 - Individual follow-up research after conversation with Dr. Eme 
  * Choose a question following the conversation (could be one that came up during the zoom call, a discussion question that you had beforehand that still wasn't answered, one listed below, etc) (5 mins).
- * Share your question with the class (5 min). 
+ * Share your question with the class. Option to team up with others who had the same question (5 min). 
  * Conduct research on your question, finding a few primary literature sources or review articles (30 mins).
  * Report back (15 mins). 
  * Email your sources to Prof Schmid.
