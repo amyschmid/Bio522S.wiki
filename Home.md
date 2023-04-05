@@ -36,8 +36,7 @@ Discussion questions will be collected from students prior to each class. My not
 * [[Topic 08: Great Oxygenation Event]]
 * [Topic 09: Discovery of the Archaea](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-09:-Discovery-of-Archaea)
 * [[Topic 10: Rooting the tree of life]]
-* [[Topic 11: Universal molecular characters: transcription]]
-* [[Topic 12: Eukaryogenesis]]
-* [[Topic 13: Extremophiles]]
-* [[Topic 14: Astrobiology]]
+* [[Topic 11: Eukaryogenesis]]
+* [[Topic 12: Extremophiles]]
+* [[Topic 13: Astrobiology]]
 
