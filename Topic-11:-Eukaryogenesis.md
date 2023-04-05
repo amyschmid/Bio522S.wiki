@@ -23,13 +23,13 @@
      * With oxic (redox) gradient required - because archaeal host ancestor of eukaryotes was thought to be facultative aerobe. 
      * As oxygen increased in the environment, the bacterial ancestor of the mitochondrion was needed for dealing with oxygen and making use of its highly oxidative properties.
      * Therefore GOE helps to date the timing of eukaryogenesis (~1.5-2.0 BYA)
-	◦	The benthic mat environment for eukaryogenesis is consistent with the H2S syntrophic hypothesis / model with 3 partners (sulfur reducing bacteria, methanogenic archaeon, alphaproteobacteria) - a redox gradient environment would naturally support this type of multiple-partner syntrophy.
-	•	Complexity of the origin of plastids vs mito?
-	◦	There are diverse mito types as well, but 
-	◦	The plastid that led to the photosynthetic eukaryotes - rare event that happened once. But other types of photosynthesis happened, e.g. a heterotrophic protist engulfed a green alga or red alga - this endowed the heterotroph with photosynthetic capability. This happened at least 3 times in evolution, maybe more. 
-	•	Mito late or early?
-	◦	This debate was predicated on the idea that archaea could not phagocytose, therefore needed to invoke a later mito acquisition. Since planctomycete bacteria have since been shown to be capabile of phagocytosis, and Asgard archaea, this no longer seems to be an issue. 
-	◦	However, it does have implications for the change in lipid types.
+     * The benthic mat environment for eukaryogenesis is consistent with the H2S syntrophic hypothesis / model with 3 partners (sulfur reducing bacteria, methanogenic archaeon, alphaproteobacteria) - a redox gradient environment would naturally support this type of multiple-partner syntrophy.
+* Complexity of the origin of plastids vs mito?
+     * There are diverse mito types as well, but 
+     * The plastid that led to the photosynthetic eukaryotes - rare event that happened once. But other types of photosynthesis happened, e.g. a heterotrophic protist engulfed a green alga or red alga - this endowed the heterotroph with photosynthetic capability. This happened at least 3 times in evolution, maybe more. 
+* Mito late or early?
+     * This debate was predicated on the idea that archaea could not phagocytose, therefore needed to invoke a later mito acquisition. Since planctomycete bacteria have since been shown to be capabile of phagocytosis, and Asgard archaea, this no longer seems to be an issue. 
+     * However, it does have implications for the change in lipid types.
  
 Intro presentation
 Slides at https://docs.google.com/presentation/d/1pvZVBK1COoBjUPP1SaKp3VAe_gYszXM0_H58-L84vmA/edit#slide=id.g209c81ac6df_0_5
