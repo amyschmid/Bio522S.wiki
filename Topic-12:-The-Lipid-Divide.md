@@ -23,4 +23,8 @@
 #### 4:20-4:40 Introductory presentation ([slides here](https://docs.google.com/presentation/d/1j1UPsvUDis0nWj_zpRS5pEFJ9kO08lZNRQss-U04lG8/edit#slide=id.g22d5511ec56_0_54))
 #### 4:40-4:50 Break
 #### 4:50-5:30 Research in groups - pros and cons of four theories for resolving the "lipid divide"
+ * LUCA was acellular, and archaeal and bacterial lipids evolved independently
+ * Chimeric lipids
+ * Asgard archaea maintained the ability to synthesize both types of lipids
+ * SH model for eukaryogenesis (from Dr. Lopez Garcia) - there is no lipid divide.
 #### 5:30-5:50 Report back to the group.
