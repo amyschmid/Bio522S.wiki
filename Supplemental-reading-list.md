@@ -28,7 +28,7 @@ The texts can provide context for discussion, and suggest additional papers if y
 
 * April 5. [Eukaryogenesis](https://github.com/amyschmid/Spring2023-Bio522S/tree/master/eukaryo) 
 
-* April 12. [The "lipid divide"]()
+* April 12. [The "lipid divide"](https://github.com/amyschmid/Spring2023-Bio522S/tree/master/lipid_divide)
 
 * April 19. [Extremophiles](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Polyextremophiles_ebook.pdf)
 
