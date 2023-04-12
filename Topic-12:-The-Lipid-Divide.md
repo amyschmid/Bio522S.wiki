@@ -15,8 +15,12 @@
 
 * How has the field developed since your 2020 paper revealed the potential for mixed membranes in the FCB superphylum? Have other mixed membranes been identified?
 
-#### 4:15-4:20 Quick reflections as a group on the conversation with Dr. Villanueva. What was surprising to you? What was convincing? What is still unresolved for you? Jot down some brief notes for yourself, or feel free to share with the class.
+#### 4:15-4:20 Quick reflections as a group on the conversation with Dr. Villanueva. 
+ * What was surprising to you? 
+ * What was convincing? 
+ * What is still unresolved for you? 
+ * Jot down some brief notes for yourself, or feel free to share with the class.
 #### 4:20-4:40 Introductory presentation ([slides here](https://docs.google.com/presentation/d/1j1UPsvUDis0nWj_zpRS5pEFJ9kO08lZNRQss-U04lG8/edit#slide=id.g22d5511ec56_0_54))
 #### 4:40-4:50 Break
 #### 4:50-5:30 Research in groups - pros and cons of four theories for resolving the "lipid divide"
-#### 5:30-5:50 Report back to the gropu.
+#### 5:30-5:50 Report back to the group.
