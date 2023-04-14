@@ -2,7 +2,7 @@
 
 The aim of this course is to investigate, explore, and evaluate the evidence for the origin of life on earth and the possibility of life on other planets.  Students will read primary literature, understand and discuss competing hypotheses in the field, and write a final review paper on the state-of-the-art evidence for how life began and evolved.
 
-* [Syllabus](https://github.com/amyschmid/Spring2023-Bio522S/blob/master/2023-02-17-bio522S-syllabus-rev.pdf) (updated 2023-02-17)
+* [Syllabus](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2023-04-12-Bio522S-syllabus-rev.pdf) (updated 2023-04-14)
 * [[Required reading list]]
 * [[Supplemental reading list]]
 * [Zoom link for virtual class sessions on 1/25 and 2/22 and remote office hours](https://duke.zoom.us/j/98285117534?pwd=UXVxaWtzQit5YmRIa2xkYU5JS2IvQT09)
