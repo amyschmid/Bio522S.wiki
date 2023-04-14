@@ -39,5 +39,5 @@ Discussion questions will be collected from students prior to each class. My not
 * [[Topic 11: Eukaryogenesis]]
 * [[Topic 12: The Lipid Divide]]
 * [[Topic 13: Extremophiles]]
-* [[Topic 14: Astrobiology]]
+
 
