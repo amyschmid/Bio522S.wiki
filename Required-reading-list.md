@@ -105,10 +105,3 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
      * [Takai et al., 2008. Cell proliferation at 122C and isotopically heavy CH4 production by a hyperthermophilic methanogen under high-pressure cultivation](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Takai-2008-Mkandleri122.pdf) 
      * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
      * [Schmid et al., 2020. Cell Snapshot: Extremophiles](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2020-Schmid-Cell-snapshot.pdf)
-
-* April 26. 
-Astrobiology.    
-     * [Vreeland et al., 2007. Isolation of Live Cretaceous (121–112 Million Years Old) Halophilic Archaea from Primary Salt Crystals. Geomicrobiology Journal, 24:275–282.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/isolation%20of%20125%20mya%20Archaea-20070401.pdf)
-     * [Goordial et al., 2016. Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica. ISME J, 10, 1613–1624.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Goordial_ismej2015239a.pdf)
-     * [Webb and DiRuggiero, 2013. Radiation Resistance in Extremophiles: Fending Off Multiple Attacks. In Polyextremophiles. Ed, Seckbach, Oren, Stan-Lotter. Springer Press, London.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Polyextremophiles_ebook.pdf)
-     * [PBS NOVA: ``Finding life beyond Earth.''](http://www.pbs.org/video/2157407032/)
