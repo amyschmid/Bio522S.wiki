@@ -20,15 +20,15 @@
      * Review: 
         * [Lane, Nick. The Vital Question. Energy, Evolution and the Origins of Complex Life. Norton Press. 2015. Chapter 3 pg 89-103.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/LaneVitalQ-ch3.pdf)
         * [Harold, Franklin. In Search of Cell History. University of Chicago Press. Chapter 10. pg. 164-175.](https://github.com/amyschmid/Spring2023-Bio522S/blob/master/HaroldCellHistoryCh10.pdf)
-        * [PBS NOVA: "Origins: how life began"](https://www.youtube.com/watch?v=eCQi1wwDVkM)
+        
 
-* February 8. Prebiotic chemistry: Homochirality
+[//]: # "* February 8. Prebiotic chemistry: Homochirality
      * Primary: 
         * [Hazen et al., 2001. Selective adsorption of L- and D-amino acids on calcite: Implications for biochemical homochirality. PNAS. 90(10):5487-5490](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Hazen-2001-chiralselection.pdf)
         * [Engel et al., 1997. Isotopic evidence for extraterrestrial nonracemic amino acids in the Murchison meteorite. Nature 389:265-268.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Engel-1997-murchison.pdf)
      * Review:
         * [Blackmond. 2019. The origin of homochirality. Cold Spring Harbor Perspectives in Biology. 11:a032540](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2019-blackmond-homochirality.pdf)
-        * [Hazen, Robert. 2005. Genesis: The Scientific Quest For Life's Origin. Chapter 13, pg 167-174.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/HazenGenesisCh13.pdf)
+        * [Hazen, Robert. 2005. Genesis: The Scientific Quest For Life's Origin. Chapter 13, pg 167-174.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/HazenGenesisCh13.pdf)"
 
 * February 15. RNA world and protocells.
      * Primary:
