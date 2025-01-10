@@ -13,4 +13,4 @@
 
 #### 5:15-5:30 Wrap up, get ready for next week
 
-## Prof Schmid's discussion notes.
+### Prof Schmid's discussion notes.
