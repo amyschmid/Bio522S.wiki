@@ -1,7 +1,7 @@
 # These papers are required reading prior to each topic course period.
 
 * January 15. Defining life
-     * [Koshland 2002. "The seven pillars of life." Science Vol 295, pg. 2215-16](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Koshland_2002.pdf)
+     * [Koshland 2002. "The seven pillars of life." Science Vol 295, pg. 2215-16](https://github.com/amyschmid/Fall2019-Bio522S/raw/blob/Koshland_2002.pdf)
      * [Sagan, C. 2010. "Definitions of life". In The Nature of Life, ed. M.A. Bedau and C.E. Cleland. pg. 303-306. Cambridge University Press, Boston, MA.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sagan_chapter.pdf)
 
 * January 22. Signs of life: from the early Earth to the first biosignatures.
