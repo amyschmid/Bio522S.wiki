@@ -1,4 +1,6 @@
-[//]: #"## Discussion Agenda
+[//]: #
+
+"## Discussion Agenda
 
 ## Big picture questions:
 * What is the origin of enantiomeric excess of L-amino acids and D-ribose observed in extant proteins and nucleic acids, respectively?
