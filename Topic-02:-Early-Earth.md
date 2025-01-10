@@ -15,5 +15,5 @@ Zoom link:
 * If a paper - skim the abstract. Write down 2-3 words or sentences about what you learned from this resource. Think about why you are convinced, or why not.
 * Copy this info into an email now and send to Prof Schmid (to include in "supplementary reading"). This will be very rough draft, no worries about that.
 ### 4:30-4:40 Break
-### 4:40-5:15 - Brief oral reports about what we found. (1-2 volunteers)
+### 4:40-5:15 - Brief oral reports about what we found.
 ### 5:15-5:30 - Wrap up, reminders, get ready for next week.
