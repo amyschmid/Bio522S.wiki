@@ -1,4 +1,4 @@
-## Discussion Agenda
+[//]: #"## Discussion Agenda
 
 ## Big picture questions:
 * What is the origin of enantiomeric excess of L-amino acids and D-ribose observed in extant proteins and nucleic acids, respectively?
@@ -47,5 +47,5 @@ Q4: Chicken or the egg. Did life come first, then homochirality, or the other wa
 
 ### Q4 - chicken or the egg - which came first - life or homochirality?
 * homochirality is important for life b/c the machinery is specific for L- or D-enantiomers. Some studies have synthesized D-amino acid based proteins. Caveat: slower rates (perhaps b/c chemical synthesis of D-amino acids may not have been 100% yield). 
-* Was L-form present in excess at the start? In a textbook: D-enantiomers degrade at faster rates than L. L-amino acids - more to begin with perhaps from meterorites. still need an amplification mechanism to make L-amino acids dominate.
+* Was L-form present in excess at the start? In a textbook: D-enantiomers degrade at faster rates than L. L-amino acids - more to begin with perhaps from meterorites. still need an amplification mechanism to make L-amino acids dominate."
 
