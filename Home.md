@@ -33,7 +33,7 @@ Discussion questions will be collected from students prior to each class. My not
 * [[Topic 05: Metabolism first hypothesis]]
 * [[Topic 06: LUCA]]
 * [[Topic 07: Great Oxygenation Event]]
-* [Topic 08: Discovery of the Archaea]]
+* [[Topic 08: Discovery of the Archaea]]
 * [[Topic 09: Rooting the tree of life]]
 * [[Topic 10: Eukaryogenesis]]
 * [[Topic 11: The Lipid Divide]]
