@@ -27,13 +27,13 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 Discussion questions will be collected from students prior to each class. My notes on the discussion will be posted after class on the Topic pages, links below:
 
 * [[Topic 01: Definition of Life]]
-* [Topic 02: The early Earth]]
+* [[Topic 02: The early Earth]]
 * [[Topic 03: Prebiotic chemistry]]
-* [Topic 04: RNA world and protocells](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-05:-RNA-world)
-* [Topic 05: Metabolism first hypothesis](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-06:-Metabolism-first-hypothesis)
-* [Topic 06: LUCA](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-07:-LUCA)
+* [Topic 04: RNA world and protocells]]
+* [Topic 05: Metabolism first hypothesis]]
+* [Topic 06: LUCA]]
 * [[Topic 07: Great Oxygenation Event]]
-* [Topic 08: Discovery of the Archaea](https://github.com/amyschmid/Spring2023-Bio522S/wiki/Topic-09:-Discovery-of-Archaea)
+* [Topic 08: Discovery of the Archaea]]
 * [[Topic 09: Rooting the tree of life]]
 * [[Topic 10: Eukaryogenesis]]
 * [[Topic 11: The Lipid Divide]]
