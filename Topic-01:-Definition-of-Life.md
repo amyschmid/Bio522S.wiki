@@ -9,7 +9,8 @@
 
 #### 4:45-4:55 Break
 
-#### 4:55-5:15 - buffer time. If we have time, let's take a brief look at the abstracts of the supplementary papers for this week and see what different perspectives they offer on the definition of life.
+#### 4:55-5:15 - buffer time. 
+If we have time, let's take a brief look at the abstracts of the supplementary papers for this week and see what different perspectives they offer on the definition of life.
 
 #### 5:15-5:30 Wrap up, get ready for next week
 
