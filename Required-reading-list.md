@@ -30,7 +30,7 @@
         * [Blackmond. 2019. The origin of homochirality. Cold Spring Harbor Perspectives in Biology. 11:a032540](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2019-blackmond-homochirality.pdf)
         * [Hazen, Robert. 2005. Genesis: The Scientific Quest For Life's Origin. Chapter 13, pg 167-174.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/HazenGenesisCh13.pdf)"
 
-* February 5. No class. Prof Schmid out in the field.
+* _February 5. No class. Prof Schmid out in the field._
 
 * February 12. RNA world and protocells.
      * Primary:
