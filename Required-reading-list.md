@@ -108,6 +108,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
      * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
      * [Schmid et al., 2020. Cell Snapshot: Extremophiles](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2020-Schmid-Cell-snapshot.pdf)
 
-* April 23. Astrobiology.
-     *
-     *
+* April 23. Astrobiology.  
+     * [Vreeland et al., 2000. Isolation of a 250 million-year-old halotolerant bacterium from a primary salt crystal. Nature 407:897-900](https://gitlab.oit.duke.edu/as305/Fall2019-Bio522S/raw/master/Vreeland_2000_nature_bacillus.pdf)
+     * [Goordial et al., 2016. Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica. ISME J, 10, 1613–1624.](https://gitlab.oit.duke.edu/as305/Fall2019-Bio522S/raw/master/Goordial_ismej2015239a.pdf)
+     * [Webb and DiRuggiero, 2013. Radiation Resistance in Extremophiles: Fending Off Multiple Attacks. In Polyextremophiles. Ed, Seckbach, Oren, Stan-Lotter. Springer Press, London.](https://gitlab.oit.duke.edu/as305/Fall2019-Bio522S/raw/master/Polyextremophiles_ebook.pdf)
