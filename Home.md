@@ -1,11 +1,11 @@
-## Bio 522S, Spring 2023: Origins of Cellular Life
+## Bio 522S, Spring 2025: Origins of Cellular Life
 
 The aim of this course is to investigate, explore, and evaluate the evidence for the origin of life on earth and the possibility of life on other planets.  Students will read primary literature, understand and discuss competing hypotheses in the field, and write a final review paper on the state-of-the-art evidence for how life began and evolved.
 
-* [Syllabus](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2023-04-12-Bio522S-syllabus-rev.pdf) (updated 2023-04-14)
+* [Syllabus]() (updated 2025-01-10)
 * [[Required reading list]]
 * [[Supplemental reading list]]
-* [Zoom link for virtual class sessions on 1/25 and 2/22 and remote office hours](https://duke.zoom.us/j/98285117534?pwd=UXVxaWtzQit5YmRIa2xkYU5JS2IvQT09)
+* [Zoom link for remote office hours]()
 
 ## Discussion sessions
 
