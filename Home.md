@@ -24,20 +24,6 @@ The aim of this course is to investigate, explore, and evaluate the evidence for
 
 ## Topics and discussion notes
 
-Discussion questions will be collected from students prior to each class. My notes on the discussion will be posted after class on the Topic pages, links below:
-
-* [[Topic 01: Definition of Life]]
-* [[Topic 02: The early Earth]]
-* [[Topic 03: Prebiotic chemistry]]
-* [[Topic 04: RNA world and protocells]]
-* [[Topic 05: Metabolism first hypothesis]]
-* [[Topic 06: LUCA]]
-* [[Topic 07: Great Oxygenation Event]]
-* [[Topic 08: Discovery of the Archaea]]
-* [[Topic 09: Rooting the tree of life]]
-* [[Topic 10: Eukaryogenesis]]
-* [[Topic 11: The Lipid Divide]]
-* [[Topic 12: Extremophiles]]
-* [[Topic 13: Astrobiology]]
+Discussion questions will be collected from students prior to each class. My notes on the discussion will be posted after class on the Topic pages in the links for each class in the wiki sidebar menu.
 
 
