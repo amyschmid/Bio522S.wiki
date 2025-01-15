@@ -4,7 +4,7 @@ The texts can provide context for discussion, and suggest additional papers if y
 * January 18. Definition of life.
      * [Mariscal and Doolittle, 2018](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2018-Mariscal-Doolittle_Article_LifeAndLifeOnlyARadicalAlterna.pdf)
      * [Johnson et al., 2018](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2018-Johnson-chemometrics.pdf)
-     * [Sojo et al., 2023]()
+     * [Sojo et al., 2023](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-Sojo-catalysis-at-the-origin-of-life-chemrxiv.pdf)
      * [Machalian, 2022](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2022-michaelean-thermodynamic-origin.pdf)
 * January 25. Signs of life: From the early Earth to first biosignatures
      * [Popular press about the Dodd article](https://www.sciencedaily.com/releases/2017/03/170301132012.htm)
