@@ -1,6 +1,6 @@
 ## Class Agenda
 ### Topic 1: Definition of life
- [click here for slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2023-01-17-def-life-slides.pptx)
+ [click here for slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-01-15-def-life-slides.pptx)
 #### 3:05-3:45 Introductions, Syllabus and Expectations
 * Name, major, main motivation for taking the class, fun fact
 #### 3:45-4:45 Jigsaw discussion: what criteria differentiates living from dead? What attributes do all living beings share? What does life require to persist?
