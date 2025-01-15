@@ -2,6 +2,7 @@
 ### Topic 1: Definition of life
  [click here for slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2023-01-17-def-life-slides.pptx)
 #### 3:05-3:45 Introductions, Syllabus and Expectations
+* Name, major, main motivation for taking the class, fun fact
 #### 3:45-4:45 Jigsaw discussion: what criteria differentiates living from dead? What attributes do all living beings share? What does life require to persist?
 * Breakout session in four groups - each group focuses on one of two papers. Read the paper, discuss in your small group for 45 mins, then report back.
 * Groups 1 and 2 present on Koshland paper (5 mins)
