@@ -25,4 +25,9 @@ If we have time, let's take a brief look at the abstracts of the supplementary p
      * mobility
      * replication on own (including genetic material)
      * cells / boundary around the living thing (compartment)
+
+* Wrapping up some main points
+     * Biologists disagree on the definition of life! No consensus has been reached, with each subfield of biology having its own definition for what life forms it studies.
+     * Definition of life often depends on one's own perspectives.
+     * Definitions that include thermodynamic and physical laws are good alternative to (somewhat cyclical) biological definitions.
   
