@@ -19,3 +19,10 @@ If we have time, let's take a brief look at the abstracts of the supplementary p
 #### 5:15-5:30 Wrap up, get ready for next week
 
 ### Prof Schmid's discussion notes.
+* Discussion on whether a virus is alive raised some criteria for living beings:
+     * metabolism - living autonomously
+     * evolution
+     * mobility
+     * replication on own (including genetic material)
+     * cells / boundary around the living thing (compartment)
+  
