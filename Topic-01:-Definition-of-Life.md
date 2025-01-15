@@ -4,9 +4,12 @@
 #### 3:05-3:45 Introductions, Syllabus and Expectations
 * Name, major, main motivation for taking the class, fun fact
 #### 3:45-4:45 Jigsaw discussion: what criteria differentiates living from dead? What attributes do all living beings share? What does life require to persist?
-* Breakout session in four groups - each group focuses on one of two papers. Read the paper, discuss in your small group for 45 mins, then report back.
-* Groups 1 and 2 present on Koshland paper (5 mins)
-* Groups 3 and 4 present on Sagan paper (5 mins)
+* Breakout session in four groups - each group focuses on one of two papers (45 mins). 
+  ** Read the paper, evaluate whether you are convinced by its definition. Why or why not?
+  ** In your group, come up with your own set of criteria that define life.
+  ** Toward the end 45 mins, write on the board 3-5 statements that your group agrees on (and/or which characteristics your group does not agree on) are shared characteristics of living beings.
+* Regroup: Groups 1 and 2 describe their characteristics, and their evaluation of the Koshland paper (5 mins)
+* Regroup: Groups 3 and 4 describe their characteristics, and their evaluation of the Sagan paper (5 mins)
 
 #### 4:45-4:55 Break
 
