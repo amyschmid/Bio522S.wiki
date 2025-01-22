@@ -6,6 +6,7 @@
 * How likely was life on Earth? According to Oparin, the origin of life seems very complex. What do recent theoretical studies say about life's likelihood? Is it likely to emerge from non-life elsewhere? Is there any consensus in the literature?
 * What features of water make it so conducive to life? What is the consensus for where it originated? What other solvent(s) could support life and why? What other extraterrestrial planetary bodies have this solvent?
 * What do more modern versions (since Oparin's time) of the theory of panspermia claim about the origins of the earth, chemicals for life, and life itself? What evidence supports these claims? Are you convinced? If not, can you design an experiment that would make the claims more convincing?
+* The process of science: Entrenchment, opposition, and false dichotomy seems to have gotten in the way of resolving the dispute over spontaneous generation. What behaviors can be taught or cultivated to assist in collaborating across disparate fields (which is necessary for studying the origin of life)? How do scientists today resolve disputes?
 
 ## Discussion agenda
 ### 3:05-3:45 - Introductory presentation (slides available [here]())
