@@ -9,7 +9,7 @@
 * The process of science: Entrenchment, opposition, and false dichotomy seem to have gotten in the way of resolving the dispute over spontaneous generation. What behaviors can be taught or cultivated to assist in collaborating across disparate fields (which is necessary for studying the origin of life)? How do scientists today resolve disputes?
 
 ## Discussion agenda
-### 3:05-3:45 - Introductory presentation (slides available [here]())
+### 3:05-3:45 - Introductory presentation (slides available [here](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-earlyearth_intro.pptx))
 ### 3:45-4:30 - Just-in-time research with a partner: look at supplementary reading list and look in PubMed / online for peer reviewed primary research papers to answer the big questions for today
 #### Jot down notes (there is no wrong answer!): 
 * What was your process (where did you look? what were your search terms?)
