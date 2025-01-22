@@ -10,7 +10,7 @@ Zoom link: https://duke.zoom.us/j/98765331248?pwd=0zKEquHzxPpGthOuo2JG26XgaxbsGf
 
 ## Discussion agenda
 ### 3:05-3:45 - Announcements, Introductory presentation (slides available [here](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-earlyearth_intro.pptx))
-### 3:45 - 4:00 - Q&A
+### 3:45 - 4:05 - Q&A, short group sharing / discussion about your thoughts and impressions on the papers you read.
 ### asynchronous - Just-in-time research: look at supplementary reading list and look in PubMed / online for peer reviewed primary research papers to answer the big questions for today
 #### Jot down notes (there is no wrong answer!): 
 * What was your process (where did you look? what were your search terms?)
