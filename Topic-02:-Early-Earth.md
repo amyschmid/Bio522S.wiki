@@ -9,14 +9,13 @@
 * The process of science: Entrenchment, opposition, and false dichotomy seem to have gotten in the way of resolving the dispute over spontaneous generation. What behaviors can be taught or cultivated to assist in collaborating across disparate fields (which is necessary for studying the origin of life)? How do scientists today resolve disputes?
 
 ## Discussion agenda
-### 3:05-3:45 - Introductory presentation (slides available [here](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-earlyearth_intro.pptx))
-### 3:45-4:30 - Just-in-time research with a partner: look at supplementary reading list and look in PubMed / online for peer reviewed primary research papers to answer the big questions for today
+### 3:05-3:45 - Announcements, Introductory presentation (slides available [here](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-earlyearth_intro.pptx))
+### 3:45 - 4:00 - Q&A
+### asynchronous - Just-in-time research: look at supplementary reading list and look in PubMed / online for peer reviewed primary research papers to answer the big questions for today
 #### Jot down notes (there is no wrong answer!): 
 * What was your process (where did you look? what were your search terms?)
 * What papers / sites did you find? (paper doi number)
-* Read / skim the paper(s). Write down 2-3 words or sentences about what you learned from this resource. Think about why you are convinced, or why not.
-* Copy this info into an email now and send to Prof Schmid (to include in "supplementary reading"). This will be very rough draft, no worries about that.
-### 4:30-4:40 Break
-### 4:40-5:10 - Brief oral reports about what we found.
-### 5:10-5:30 - IF TIME - Choose one of your submitted discussion questions and try to use the literature to answer it. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information?
-### 5:30-5:35 - Wrap up, reminders, get ready for next week.
+* Briefly read the paper(s). Write a short paragraph about what you learned from these resources. Think about why you are convinced, or why not.
+* Copy your notes and short paragraph into an email by 6pm today and send to Prof Schmid (to include in "supplementary reading" to build the paper repository). That's ok if it's a rough draft. This paragraph in an email to me will make up your 10 participation points for today.
+
+### If you have time on your own - Choose one of your submitted discussion questions and try to use the literature to answer it. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 10 points participation extra credit if you send Prof Schmid an email with a short (3-5 sentence) synopsis of what you found.
