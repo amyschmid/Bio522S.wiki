@@ -16,6 +16,6 @@ Zoom link:
 * What was your process (where did you look? what were your search terms?)
 * What papers / sites did you find? (paper doi number)
 * Briefly read the paper(s). Write a short paragraph about what you learned from these resources. Think about why you are convinced, or why not.
-* Copy your notes and short paragraph into an email by 6pm today and send to Prof Schmid (to include in "supplementary reading" to build the paper repository). That's ok if it's a rough draft. This paragraph in an email to me will make up your 10 participation points for today.
+* Copy your notes and short paragraph into an email to Prof Schmid (to include in "supplementary reading" to build the paper repository). That's ok if it's a rough draft. This paragraph will afford you 5 points of extra credit for your participation score if you send it to Prof Schmid by 6pm tonight.
 
-### If you have time on your own - Choose one of your submitted discussion questions and try to use the literature to answer it. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 10 points participation extra credit if you send Prof Schmid an email with a short (3-5 sentence) synopsis of what you found.
+### If you have time on your own - Choose one of your submitted discussion questions and try to use the literature to answer it. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 5 points participation extra credit if you send Prof Schmid an email with a short (3-5 sentence) synopsis of what you found by 6pm tonight.
