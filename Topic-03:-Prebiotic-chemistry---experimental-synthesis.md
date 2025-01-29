@@ -8,9 +8,9 @@
 * How did the chemical building blocks of life form? 
 * What is the theoretical construct(s) for how life progressed from its simplest chemical building blocks?
 
-## 3:05-3:45 - Short introductory presentation. [slides]()
+## 3:05-3:35 - Short introductory presentation. [slides]()
 
-## 3:45 - 4:30 - Research with a partner, then report back to the group.
+## 3:35 - 4:20 - Research with a partner, then report back to the group.
 * Split into teams of 2, with each team researching to find (a) more modern versions and follow-ups of the Miller-Urey experiment; (b) answers to questions about the Hazen and Lane readings. 
 * Take breaks when you need to
 * Pick one of the following discussion questions from your classmates (start with the suggested supplementary papers, and work from there...):
@@ -21,14 +21,14 @@
 4. Lane contends that early life was wasteful with energy. What about today's life? Can they recycle nutrients or electrons ("syntrophy")? _Glass et al., 2023; Morris et al., 2013_
 5. There was no O2 in the early atmosphere. How did life survive? How does it survive today without oxygen? _Glass et al., 2023; Koshefi et al., 2001; Gwynne, 2013._
 
-## 4:30-4:40 - break
+## 4:20-4:30 - break
 
-## 4:40-5:10 - Report back.
+## 4:30-5:00 - Report back.
 
-## 5:10 - 5:30 - Whole class discussion (Lane and Harold)
+## 5:00 - 5:20 - Whole class discussion (Lane and Harold)
 * Both Lane and Harold present different scenarios for life's origins: Surface (clays or surface pools with UV or lightening) vs subsurface (hydrothermal vents), metabolism vs RNA. Based on today's readings, which is more convincing to you and why (or a combination of both)? What new information do you need to be convinced?
 
-## 5:30 - 5:35 wrap up, preview for next class
+## 5:20 - 5:35 wrap up, preview for next class
 
 
 # Prof Schmid's notes
