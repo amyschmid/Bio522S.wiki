@@ -15,7 +15,7 @@
 * Take breaks when you need to
 * Pick one of the following discussion questions from your classmates (start with the suggested supplementary papers, and work from there...):
 
-1. What is known now about the atmosphere of the early earth? How do scientists know? How does this atmosphere compare with the one Miller and Urey used in their experiment? _Trail et al., 2011; Chyba, 2005; _
+1. What is known now about the atmosphere of the early earth? How do scientists know? How does this atmosphere compare with the one Miller and Urey used in their experiment? _Trail et al., 2011; Chyba, 2005; Tian et al., 2005_
 2. What do we know today about energy sources on the early earth (lightening, UV, etc?)? Were they frequent and powerful enough to fuel the production of organic molecules like in the Miller-Urey experiment (a whole week of continuous lightening?)
 3. What molecules did the Miller-Urey experiment produce? How much? What were the chemical reactions? _Criado-Reyes et al., 2021; Parker et al., 2011_
 4. Lane contends that early life was wasteful with energy. What about today's life? Can they recycle nutrients or electrons ("syntrophy")? _Morris et al., 2013_
