@@ -19,7 +19,7 @@
 2. What do we know today about energy sources on the early earth (lightening, UV, etc?)? Were they frequent and powerful enough to fuel the production of organic molecules like in the Miller-Urey experiment (a whole week of continuous lightening?)
 3. What molecules did the Miller-Urey experiment produce? How much? What were the chemical reactions? _Criado-Reyes et al., 2021; Parker et al., 2011_
 4. Lane contends that early life was wasteful with energy. What about today's life? Can they recycle nutrients or electrons ("syntrophy")? _Morris et al., 2013_
-5. There was no O2 in the early atmosphere. How did life survive? How does it survive today without oxygen? _Glass et al., 2023; Koshefi et al., 2001; Gwyne, 2013._
+5. There was no O2 in the early atmosphere. How did life survive? How does it survive today without oxygen? _Glass et al., 2023; Koshefi et al., 2001; Gwynne, 2013._
 
 ## 4:30-4:40 - break
 
