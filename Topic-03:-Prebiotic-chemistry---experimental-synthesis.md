@@ -33,4 +33,9 @@
 
 # Prof Schmid's notes
 ## Research in pairs
+Q1
+Q2
+Q3
+Q4
+Q5
 ## Whole class discussion
