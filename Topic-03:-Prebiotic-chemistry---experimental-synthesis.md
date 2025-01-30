@@ -40,6 +40,6 @@
 
 * Q3. Archived original samples from the Miller-Urey experiment were analyzed by mass spectrometry and liquid chromatography (). They found 23 amino acids and 4 amine compounds, with an enrichment for glycine, alanine and homocysteine. Creyado-Reyes (2021) hypothesized that the borosilicate glass in the reaction vessel used for the Miller-Urey experiment could have contributed to the synthesis of organic molecules. They found that borosilicate containers promoted increased formation of amino acids and other prebiotic molecules compared to teflon control vessels. Because silica clay is common in the crust of earth, it could have contributed to prebiotic synthesis (or, alternatively, the borosilicate glass could have led to artefacts in the Miller-Urey experiment).
 
-* Q4
+* Q4. Life gradually evolved to conduct more efficient energy transfers over time. For example, the Q (quinone) pool may have changed its redox state as the anaerobic atmosphere changed upon oxygen buildup, allowing it to be used in funneling electrons to oxygen as a terminal electron acceptor. 
 Q5
 ## Whole class discussion
