@@ -34,10 +34,11 @@
 # Prof Schmid's notes
 (papers referenced below by author, date are provided in the supplementary reading list by date-author).
 ## Research in pairs
-* Q1. The early atmosphere was likely oxic, not reducing, rich in CO2 and SO2-. The evidence for this is in the oxidation state of chromium in ancient zircons from the late Hadeaeon era (Trail et al., 2011). The timing of the appearance of water and change in temperatures are inconsistent with a reducing atmosphere. A more recent paper suggested temporary reductions in the atmosphere by offgassing of H2 from volcanic activity and meteor bombardments (Zahnle et al., 2020). 
+* Q1. The early atmosphere was likely oxic, not reducing, rich in CO2 and SO2-. The evidence for this is in the oxidation state of chromium in ancient zircons from the late Hadeaeon era (Trail et al., 2011). The timing of the appearance of water and change in temperatures are inconsistent with a reducing atmosphere (Chyba 2011). A more recent paper suggested temporary reductions in the atmosphere by offgassing of H2 from volcanic activity and meteor bombardments (Zahnle et al., 2020). 
 
-* Q2.
-Q3
+* Q2. According to Lane (chapters from required reading for today), lightening was not frequent enough to provide energy for prebiotic chemical synthesis, and UV was too harmful to these newly formed molecules. Although HCN was present on early earth, it was too dilute on the surface to have made an effective contribution to prebiotic chemical synthesis. In contrast, Johnson (2008) suggests that lightening is more frequent and concentrated in volcanic eruptions. H2S, CH4, and increased local HCN concentrations could serve as precursors for prebiotic organic molecules. However, the success of this environment for generating organic molecules depends on a reducing atmosphere, which has been called into question (see Q1).
+
+* Q3. Archived original samples from the Miller-Urey experiment were analyzed by mass spectrometry and liquid chromatography (
 Q4
 Q5
 ## Whole class discussion
