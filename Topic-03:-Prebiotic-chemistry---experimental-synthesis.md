@@ -32,9 +32,11 @@
 
 
 # Prof Schmid's notes
+(papers referenced below by author, date are provided in the supplementary reading list by date-author).
 ## Research in pairs
-Q1
-Q2
+* Q1. The early atmosphere was likely oxic, not reducing, rich in CO2 and SO2-. The evidence for this is in the oxidation state of chromium in ancient zircons from the late Hadeaeon era (Trail et al., 2011). The timing of the appearance of water and change in temperatures are inconsistent with a reducing atmosphere. A more recent paper suggested temporary reductions in the atmosphere by offgassing of H2 from volcanic activity and meteor bombardments (Zahnle et al., 2020). 
+
+* Q2.
 Q3
 Q4
 Q5
