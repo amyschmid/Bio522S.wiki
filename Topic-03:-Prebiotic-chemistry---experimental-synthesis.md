@@ -38,7 +38,7 @@
 
 * Q2. According to Lane (chapters from required reading for today), lightening was not frequent enough to provide energy for prebiotic chemical synthesis, and UV was too harmful to these newly formed molecules. Although HCN was present on early earth, it was too dilute on the surface to have made an effective contribution to prebiotic chemical synthesis. In contrast, Johnson (2008) suggests that lightening is more frequent and concentrated in volcanic eruptions. H2S, CH4, and increased local HCN concentrations could serve as precursors for prebiotic organic molecules. However, the success of this environment for generating organic molecules depends on a reducing atmosphere, which has been called into question (see Q1).
 
-* Q3. Archived original samples from the Miller-Urey experiment were analyzed by mass spectrometry and liquid chromatography (
+* Q3. Archived original samples from the Miller-Urey experiment were analyzed by mass spectrometry and liquid chromatography (). They found 23 amino acids and 4 amine compounds, with an enrichment for glycine, alanine and homocysteine. Creyado-Reyes (2021) hypothesized that the borosilicate glass in the reaction vessel used for the Miller-Urey experiment could have contributed to the synthesis of organic molecules. They found that borosilicate containers promoted increased formation of amino acids and other prebiotic molecules compared to teflon control vessels.
 Q4
 Q5
 ## Whole class discussion
