@@ -23,9 +23,8 @@
 ### 4:55-5:15 - "TED" talk group 2 
 #### Group 2 themes - choose 2-3.
 * Alternative theories
-     *  What are the alternative theories outside of the RNA world?
+     * What are the alternative theories outside of the RNA world? What aspects do critics tend to challenge? How do RNA world proponents resopnd?
      * What theories exist for how DNA came about? Is it possible that DNA came first? Have other groups studied this?
-  
      * What other mechanisms have been proposed (if any) for resolving the "structure vs replication" paradox of ribozyme self-replication discussed in the Attwater et al paper?
      * What happened to RNA world? How did it get outcompeted? When did it disappear and why (or maybe it didn't disappear completely...)?
      * What theories have been proposed for how and when RNA crossed the "Darwinian threshold" to start evolving via natural selection?
