@@ -5,7 +5,7 @@
 
 ## Agenda
 ### 3:05 - 3:20 Introductory presentation and open discussion
-* [slides](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2023-02-15-RNA%20world%20and%20protocells_rev.pptx)
+* [slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-02-12-RNA%20world%20and%20protocells_rev.pptx)
 
 ### 3:20 - 4:20 Research in two groups and preparation of "TED" style talk: big picture questions
 ### 4:20 - 4:30 Break
