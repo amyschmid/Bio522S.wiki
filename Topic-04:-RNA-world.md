@@ -16,7 +16,7 @@
      * To what extent do the in vitro conditions used in the Attwater paper (and other RNA world ribozyme papers) reflect the early earth conditions? 
      * Related - could RNA world have been feasible in other planetary environments and solvents? If not, what are the implications for the generality of the RNA world for the origin of life writ large?
      * The Joyce paper discusses selection of ribonucleotides from the "prebiotic clutter". What more recent studies have investigated alternative information storage polymers (or hybrid polymers)? What is known about how these intermediates might have transitioned into RNA or other macromolecules?
-     * 
+     * How does the composition of proposed "protocells" in the Mansy et al paper relate to today's cells with phospholipid membranes? How do RNA world proponents think the lipids of these protocells transitioned into the phospholipids seen today?
       
 
 ### 4:50-4:55 - Q&A
