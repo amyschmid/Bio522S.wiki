@@ -11,20 +11,21 @@
 ### 4:20 - 4:30 Break
 ### 4:30 - 4:50 "TED" talk group 1
 #### Group 1 themes to weave together - choose 2-3
-* Additional information and clarification on known mechanisms that weren't covered in the required readings
-     * What is the mechanism of "gene-hopping" for self-splicing introns as described in the Gilbert paper?
-     * Are there other newly discovered, naturally occurring ribozymes? How might these inform RNA world hypothesis?
-     * What are the most pressing questions related to RNA world? What information do researchers think is required to make this theory more convincing?
-     * What are the competing hypotheses that argue against the RNA world?
-     * Has anyone yet discovered a fully self-replicating ribozyme?
+* Additional information and clarification about RNA world that weren't covered in the required readings
+     * What do proponents of RNA world hypothesize were the conditions (and where on the early earth) that favored the RNA world? Is this plausible given what is known about early earth conditions? 
+     * To what extent do the in vitro conditions used in the Attwater paper (and other RNA world ribozyme papers) reflect the early earth conditions? 
+     * Related - could RNA world have been feasible in other planetary environments and solvents? If not, what are the implications for the generality of the RNA world for the origin of life writ large?
+     * The Joyce paper discusses selection of ribonucleotides from the "prebiotic clutter". What more recent studies have investigated alternative information storage polymers (or hybrid polymers)? What is known about how these intermediates might have transitioned into RNA or other macromolecules?
+     * 
       
 
 ### 4:50-4:55 - Q&A
 ### 4:55-5:15 - "TED" talk group 2 
 #### Group 2 themes - choose 2-3.
 * Alternative theories
-     * What other types of self-replicating molecules have been studied (inorganic, etc)?
-     * Is it possible that DNA came first? Have other groups studied this? 
+     *  What are the alternative theories outside of the RNA world?
+     * What theories exist for how DNA came about? Is it possible that DNA came first? Have other groups studied this?
+  
      * What other mechanisms have been proposed (if any) for resolving the "structure vs replication" paradox of ribozyme self-replication discussed in the Attwater et al paper?
      * What happened to RNA world? How did it get outcompeted? When did it disappear and why (or maybe it didn't disappear completely...)?
      * What theories have been proposed for how and when RNA crossed the "Darwinian threshold" to start evolving via natural selection?
