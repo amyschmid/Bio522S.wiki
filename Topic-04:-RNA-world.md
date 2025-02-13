@@ -124,7 +124,7 @@ Alternative information storage / hybrid polymers
         
     -   TNA = threose nucleic acids. Simpler than RNA in terms of
         structure (4-C sugar). Easy to synthesize in the lab starting
-        with aminooxazoine + UV 🡺 TNA
+        with aminooxazoine + UV yields TNA
         
     -   Down side of TNA lacks 2' hydroxyl group like RNA so can't
         splice, isn't reactive. RNA is more powerful in reactions and
