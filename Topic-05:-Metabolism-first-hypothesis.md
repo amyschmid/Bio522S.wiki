@@ -1,11 +1,11 @@
-## On zoom today: 
+## On zoom today: https://duke.zoom.us/j/98765331248?pwd=0zKEquHzxPpGthOuo2JG26XgaxbsGf.1
 ## Big picture questions
 * What does the metabolism first hypothesis have to say about the origin of the first cells from simple organic building blocks?
 * How was a geothermal energy flow converted into biological energy and the first cells?
 
 ## Discussion agenda
 ### 3:05-3:15 - Reminders, clarifications about the draft due next week, Q&A
-### 3:15-3:40 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane
+### 3:15-3:40 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane. [link to slides]()
 ### 3:40-4:10 - Zoom with Dr. Nick Lane
 
 #### Questions for today from student submitted questions - to discuss with Dr. Lane
