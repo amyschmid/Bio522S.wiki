@@ -5,7 +5,29 @@
 ## Discussion agenda
 ### Questions for today
 
-* How did the first cells (with "leaky" membranes) leave the vent if they were dependent on vent-derived energy for reproduction and evolution?
+1.  *Simulated reactor experiments:*
+
+    a.  How would we know when we\'ve uncovered the origin of life in a
+        simulated vent? 
+
+    b.  What conditions need to be optimized to make the simulated vent
+        reactor more accurately mimic life's origin?
+
+    c.  Have any researcher been able to form RNA or DNA in lab-made
+        hydrothermal vents? If not, why not?
+
+2.  *From vent-dependence to first cells.*
+
+    a.  Why didn't vent dependence survive? In other words, why and how
+        did cells leave the vent? Or are there known vent-dependent
+        lifeforms today?
+
+    b.  What were the biggest obstacles for protocells to start using
+        their own gradients rather than relying on the energy gradients
+        supplied by hydrothermal vents?
+
+    c.  What other major energy sources in vents aside from chemiosmosis
+        contributed to the origin of cells? How?
 
 ### 3:40-4:10 - Zoom with Dr. Nick Lane
 ### 4:10-4:30 - Follow-up conversation, thoughts, and questions.
