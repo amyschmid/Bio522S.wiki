@@ -1,9 +1,14 @@
+## On zoom today: 
 ## Big picture questions
 * What does the metabolism first hypothesis have to say about the origin of the first cells from simple organic building blocks?
 * How was a geothermal energy flow converted into biological energy and the first cells?
 
 ## Discussion agenda
-### Questions for today
+### 3:05-3:15 - Reminders, clarifications about the draft due next week, Q&A
+### 3:15-3:40 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane
+### 3:40-4:10 - Zoom with Dr. Nick Lane
+
+#### Questions for today from student submitted questions - to discuss with Dr. Lane
 
 1.  *Simulated reactor experiments:*
 
@@ -29,7 +34,6 @@
     c.  What other major energy sources in vents aside from chemiosmosis
         contributed to the origin of cells? How?
 
-### 3:40-4:10 - Zoom with Dr. Nick Lane
 ### 4:10-4:30 - Follow-up conversation, thoughts, and questions.
 ### 4:30-4:35 - Reminders and getting ready for next week
 
