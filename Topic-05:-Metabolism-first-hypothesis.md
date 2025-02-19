@@ -5,7 +5,7 @@
 
 ## Discussion agenda
 ### 3:05-3:15 - Reminders, clarifications about the draft due next week, Q&A
-### 3:15-3:40 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane. [link to slides]()
+### 3:15-3:40 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane. [link to slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/metabolism_first/2025-Metabolism%20First%20-%20Wiki.pptx)
 ### 3:40-4:10 - Zoom with Dr. Nick Lane
 
 #### Questions for today from student submitted questions - to discuss with Dr. Lane
