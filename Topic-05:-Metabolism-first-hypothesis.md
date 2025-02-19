@@ -1,5 +1,5 @@
 ## Big picture questions
-* What does the metabolism first hypothesis have to say about the evolution of protocells from simple organic building blocks?
+* What does the metabolism first hypothesis have to say about the origin of the first cells from simple organic building blocks?
 * How was a geothermal energy flow converted into biological energy and the first cells?
 
 ## Discussion agenda
