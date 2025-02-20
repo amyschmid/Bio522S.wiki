@@ -8,18 +8,57 @@
 ### 3:15-3:40 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane. [link to slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/metabolism_first/2025-Metabolism%20First%20-%20Wiki.pptx)
 ### 3:40-4:10 - Zoom with Dr. Nick Lane
 
-#### Questions for today from student submitted questions - to discuss with Dr. Lane
+#### Questions for today from student submitted questions - with Dr. Lane's answers in italicized text.
 
 1.  *Simulated reactor experiments:*
 
     a.  How would we know when we\'ve uncovered the origin of life in a
         simulated vent? 
 
+        1.  *The simulation is vastly oversimplified relative to the
+            size, pressure, catalysts of the early earth. But
+            intellectual exercise is still worthwhile. Need to
+            polymerization of protein / translation and RNA /
+            transcription in short order. Need to start this with
+            catalysis.*
+
+        2.  *Need to build up the steps one by one. CO2 fixation of
+            ribosome won't happen any time soon.*
+
     b.  What conditions need to be optimized to make the simulated vent
         reactor more accurately mimic life's origin?
 
+        1.  *Doing different reactions with different conditions on
+            microfluidic chip -- trying to use CO2 to make formate,
+            acetate, amino acid synthesis (or start with formaldehyde.
+            Can make glycine, serine, cysteine).*
+
+        2.  *Can make uracil base starting with aspartate (PhD of a
+            student). Separate experiments, slow / time consuming.*
+
+        3.  *Math modeling -- what kind of conditions can we predict for
+            a particular reaction and that suggests experiments. E.g.
+            proton gradient over a membrane and would have to be stable
+            over mildly alkaline to mildly acidic conditions. "messy
+            mixtures" of early earth molecules might be more stable than
+            pure mixtures.*
+
+        4.  *Eventual goal is to find a single set of conditions that
+            will give all pathways.*
+
     c.  Have any researcher been able to form RNA or DNA in lab-made
         hydrothermal vents? If not, why not?
+
+        1.  *About 1 yr ago, steve benner succeeded in making RNA
+            molecules \~100 long starting with triphosphates in basalt
+            glass -- geological conditions (not necessarily vent). Done
+            in seawater as opposed to wet/dry cycles. Hard to do a
+            dehydration reaction in water. Biology does dehydration
+            reactions all the times by switching hydroxides and protons
+            (acid/base titration)*
+
+        2.  *Also, cell is a proteinaceous gel, not pure water. Polymers
+            structure water differently than charged monomers.*
 
 2.  *From vent-dependence to first cells.*
 
@@ -27,12 +66,63 @@
         did cells leave the vent? Or are there known vent-dependent
         lifeforms today?
 
+        1.  *With math modeling, they've shown with flow across a leaky
+            membrane to H+, can drive work.*
+
+        2.  *Change coupling ions allows for a gradient (e.g. Na+
+            gradient and H+ gradient-driven ATPase are closely related)
+            -- fatty acid permeable to H+ but not Na+ - need a pump.*
+
+        3.  *Modern membranes do not resemble ancient leaky membranes.*
+
+    <!-- -->
+
     b.  What were the biggest obstacles for protocells to start using
         their own gradients rather than relying on the energy gradients
         supplied by hydrothermal vents?
 
     c.  What other major energy sources in vents aside from chemiosmosis
         contributed to the origin of cells? How?
+
+        1.  *Major disequilibrium is between H+ and CO2 redox couple.
+            The proton gradient and potentially FeS clusters can
+            catalyze. Eventually can lead to thioacetate and/or
+            phosphorylation reactions. Biomass (making cells) is
+            entropically favored in the H+ / CO2 redox couple. Slightly
+            reducing conditions needed.*
+
+            1.  *pH gradients angstroms near a surface observed in
+                industrial CO2 reactors with Cu catalyst.*
+
+            2.  *So perhaps if ADP🡪ATP next to membrane then diffuses
+                away from the membrane in protocells, it hydrolyzes or
+                phosphorylate something else.*
+
+        2.  *Oxygen not needed in early earth and precludes H+ reacting
+            with CO2 (leads to toxic nitrate / nitrite reacting with H+
+            b/c not energetically favored). Don't want "too much
+            energy".*
+
+        3.  *Sulfate might work as well.*
+
+### Follow-up discussion with Dr. Lane
+
+Some discussion of the "lipid divide" and how the metabolism first hypothesis addresses this problem.
+*Difficult question because there is no general agreement about LUCA.
+Nick's favored view was that a good "leaky" membrane would have been
+best with fatty acids with a few isoprenes. Then archaea and bacteria split from each other 
+through evolutionary divergence.*
+
+How long was the time span between the first protocells and leaving the vent? Can we use atmospheric, fossil data, or other information?
+*Big evolutionary distance between prebiotic chemistry to evolutionary
+transition to the first cells. So we assume it will need 10s of millions
+of years. Moon crash was 4.4 BYA, then water shortly after that.
+3.9-4BYA time fossils suggest life -- is it an abiotic imprint or truly
+life (e.g. reduced carbon). Need simulated conditions to test this.*
+
+*Evolution can happen quickly by purifying selection for something that
+already exists.*
+
 
 ### 4:10-4:30 - Follow-up conversation, thoughts, and questions.
 ### 4:30-4:35 - Reminders and getting ready for next week
