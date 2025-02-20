@@ -14,8 +14,7 @@
 
     a.  How would we know when we\'ve uncovered the origin of life in a
         simulated vent? 
-
-          *The simulation is vastly oversimplified relative to the
+     * The simulation is vastly oversimplified relative to the
             size, pressure, catalysts of the early earth. But
             intellectual exercise is still worthwhile. Need to
             polymerization of protein / translation and RNA /
