@@ -21,11 +21,11 @@
             transcription in short order. Need to start this with
             catalysis._
 
-          *Need to build up the steps one by one. CO2 fixation of
-            ribosome won't happen any time soon.*
+          _Need to build up the steps of metabolism one by one, which is a difficult task to simulate_
 
     b.  What conditions need to be optimized to make the simulated vent
         reactor more accurately mimic life's origin?
+
      *_Doing different reactions with different conditions on
             microfluidic chip -- trying to use CO2 to make formate,
             acetate, amino acid synthesis (or start with formaldehyde.
