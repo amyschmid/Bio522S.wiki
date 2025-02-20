@@ -15,14 +15,14 @@
     a.  How would we know when we\'ve uncovered the origin of life in a
         simulated vent? 
 
-        1.  *The simulation is vastly oversimplified relative to the
+          *The simulation is vastly oversimplified relative to the
             size, pressure, catalysts of the early earth. But
             intellectual exercise is still worthwhile. Need to
             polymerization of protein / translation and RNA /
             transcription in short order. Need to start this with
             catalysis.*
 
-        2.  *Need to build up the steps one by one. CO2 fixation of
+          *Need to build up the steps one by one. CO2 fixation of
             ribosome won't happen any time soon.*
 
     b.  What conditions need to be optimized to make the simulated vent
