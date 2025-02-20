@@ -14,6 +14,7 @@
 
     a.  How would we know when we\'ve uncovered the origin of life in a
         simulated vent? 
+
      _The simulation is vastly oversimplified relative to the
             size, pressure, catalysts of the early earth. But
             intellectual exercise is still worthwhile. Need to
@@ -38,11 +39,13 @@
             over mildly alkaline to mildly acidic conditions. "messy
             mixtures" of early earth molecules might be more stable than
             pure mixtures._
+
      *_Eventual goal is to find a single set of conditions that
             will give all pathways._
 
     c.  Have any researcher been able to form RNA or DNA in lab-made
         hydrothermal vents? If not, why not?
+
       *_About 1 yr ago, Steve Benner and colleagues succeeded in making RNA
             molecules \~100 long starting with triphosphates in basalt
             glass -- geological conditions (not necessarily in a vent, [link to Benner article](https://www.liebertpub.com/doi/10.1089/ast.2022.0027). Experiment was done
@@ -50,7 +53,7 @@
             dehydration reaction in water. Biology does dehydration
             reactions all the times by switching hydroxides and protons
             (acid/base titration)_
- *_Also, cell is a proteinaceous gel, not pure water. Polymers
+      *_Also, cell is a proteinaceous gel, not pure water. Polymers
             structure water differently than charged monomers._
 
 2.  *From vent-dependence to first cells.*
