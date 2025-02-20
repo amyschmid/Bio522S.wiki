@@ -125,4 +125,3 @@ already exists.*
 ### 4:10-4:30 - Follow-up conversation, thoughts, and questions.
 ### 4:30-4:35 - Reminders and getting ready for next week
 
-## Discussion notes
