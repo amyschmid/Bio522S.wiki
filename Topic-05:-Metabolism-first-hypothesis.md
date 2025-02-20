@@ -19,9 +19,7 @@
             intellectual exercise is still worthwhile. Need to
             polymerization of protein / translation and RNA /
             transcription in short order. Need to start this with
-            catalysis._
-
-          _Need to build up the steps of metabolism one by one, which is a difficult task to simulate_
+            catalysis. In experiments, one would need to build up the steps of metabolism one by one, which is a difficult task_
 
     b.  What conditions need to be optimized to make the simulated vent
         reactor more accurately mimic life's origin?
