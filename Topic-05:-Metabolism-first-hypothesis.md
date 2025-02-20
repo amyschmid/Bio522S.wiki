@@ -14,65 +14,58 @@
 
     a.  How would we know when we\'ve uncovered the origin of life in a
         simulated vent? 
-     * The simulation is vastly oversimplified relative to the
+     _The simulation is vastly oversimplified relative to the
             size, pressure, catalysts of the early earth. But
             intellectual exercise is still worthwhile. Need to
             polymerization of protein / translation and RNA /
             transcription in short order. Need to start this with
-            catalysis.*
+            catalysis._
 
           *Need to build up the steps one by one. CO2 fixation of
             ribosome won't happen any time soon.*
 
     b.  What conditions need to be optimized to make the simulated vent
         reactor more accurately mimic life's origin?
-
-        1.  *Doing different reactions with different conditions on
+     *_Doing different reactions with different conditions on
             microfluidic chip -- trying to use CO2 to make formate,
             acetate, amino acid synthesis (or start with formaldehyde.
-            Can make glycine, serine, cysteine).*
+            Can make glycine, serine, cysteine)._
 
-        2.  *Can make uracil base starting with aspartate (PhD of a
-            student). Separate experiments, slow / time consuming.*
+     *_Can make uracil base starting with aspartate (PhD of a
+            student). Separate experiments, slow / time consuming._
 
-        3.  *Math modeling -- what kind of conditions can we predict for
+     *_Math modeling -- what kind of conditions can we predict for
             a particular reaction and that suggests experiments. E.g.
             proton gradient over a membrane and would have to be stable
             over mildly alkaline to mildly acidic conditions. "messy
             mixtures" of early earth molecules might be more stable than
-            pure mixtures.*
-
-        4.  *Eventual goal is to find a single set of conditions that
-            will give all pathways.*
+            pure mixtures._
+     *_Eventual goal is to find a single set of conditions that
+            will give all pathways._
 
     c.  Have any researcher been able to form RNA or DNA in lab-made
         hydrothermal vents? If not, why not?
-
-        1.  *About 1 yr ago, steve benner succeeded in making RNA
+      *_About 1 yr ago, Steve Benner and colleagues succeeded in making RNA
             molecules \~100 long starting with triphosphates in basalt
-            glass -- geological conditions (not necessarily vent). Done
+            glass -- geological conditions (not necessarily in a vent, [link to Benner article](https://www.liebertpub.com/doi/10.1089/ast.2022.0027). Experiment was done
             in seawater as opposed to wet/dry cycles. Hard to do a
             dehydration reaction in water. Biology does dehydration
             reactions all the times by switching hydroxides and protons
-            (acid/base titration)*
-
-        2.  *Also, cell is a proteinaceous gel, not pure water. Polymers
-            structure water differently than charged monomers.*
+            (acid/base titration)_
+ *_Also, cell is a proteinaceous gel, not pure water. Polymers
+            structure water differently than charged monomers._
 
 2.  *From vent-dependence to first cells.*
 
     a.  Why didn't vent dependence survive? In other words, why and how
         did cells leave the vent? Or are there known vent-dependent
         lifeforms today?
-
-        1.  *With math modeling, they've shown with flow across a leaky
-            membrane to H+, can drive work.*
-
-        2.  *Change coupling ions allows for a gradient (e.g. Na+
+     *_With math modeling, they've shown with flow across a leaky
+            membrane to H+, can drive work._
+     *_Change coupling ions allows for a gradient (e.g. Na+
             gradient and H+ gradient-driven ATPase are closely related)
-            -- fatty acid permeable to H+ but not Na+ - need a pump.*
-
-        3.  *Modern membranes do not resemble ancient leaky membranes.*
+            -- fatty acid permeable to H+ but not Na+ - need a pump._
+     *_Modern membranes do not resemble ancient leaky membranes._
 
     <!-- -->
 
