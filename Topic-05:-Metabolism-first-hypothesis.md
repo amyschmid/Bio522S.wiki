@@ -61,11 +61,14 @@
     a.  Why didn't vent dependence survive? In other words, why and how
         did cells leave the vent? Or are there known vent-dependent
         lifeforms today?
+
      *_With math modeling, they've shown with flow across a leaky
             membrane to H+, can drive work._
+
      *_Change coupling ions allows for a gradient (e.g. Na+
             gradient and H+ gradient-driven ATPase are closely related)
             -- fatty acid permeable to H+ but not Na+ - need a pump._
+
      *_Modern membranes do not resemble ancient leaky membranes._
 
     <!-- -->
@@ -77,36 +80,38 @@
     c.  What other major energy sources in vents aside from chemiosmosis
         contributed to the origin of cells? How?
 
-        1.  *Major disequilibrium is between H+ and CO2 redox couple.
+     *_Major disequilibrium is between H+ and CO2 redox couple.
             The proton gradient and potentially FeS clusters can
             catalyze. Eventually can lead to thioacetate and/or
             phosphorylation reactions. Biomass (making cells) is
             entropically favored in the H+ / CO2 redox couple. Slightly
-            reducing conditions needed.*
+            reducing conditions needed._
 
-            1.  *pH gradients angstroms near a surface observed in
-                industrial CO2 reactors with Cu catalyst.*
+     *_pH gradients angstroms near a surface observed in
+                industrial CO2 reactors with Cu catalyst._
 
-            2.  *So perhaps if ADP🡪ATP next to membrane then diffuses
-                away from the membrane in protocells, it hydrolyzes or
-                phosphorylate something else.*
+     *_So perhaps if ADP to ATP is in the proximity of the membrane (within a few angstroms), then diffuses
+                away from the membrane in protocells, it could hydrolyze or
+                phosphorylate something else, giving rise to phosphotransfer reactions._
 
-        2.  *Oxygen not needed in early earth and precludes H+ reacting
+      *_Oxygen not needed in early earth and precludes H+ reacting
             with CO2 (leads to toxic nitrate / nitrite reacting with H+
             b/c not energetically favored). Don't want "too much
-            energy".*
+            energy"._
 
-        3.  *Sulfate might work as well.*
+      *_Sulfate might work as well._
 
 ### Follow-up discussion with Dr. Lane
 
 Some discussion of the "lipid divide" and how the metabolism first hypothesis addresses this problem.
+
 *Difficult question because there is no general agreement about LUCA.
-Nick's favored view was that a good "leaky" membrane would have been
+Dr Lane's favored view was that a good "leaky" membrane would have been
 best with fatty acids with a few isoprenes. Then archaea and bacteria split from each other 
 through evolutionary divergence.*
 
 How long was the time span between the first protocells and leaving the vent? Can we use atmospheric, fossil data, or other information?
+
 *Big evolutionary distance between prebiotic chemistry to evolutionary
 transition to the first cells. So we assume it will need 10s of millions
 of years. Moon crash was 4.4 BYA, then water shortly after that.
