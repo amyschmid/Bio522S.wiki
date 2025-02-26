@@ -9,8 +9,12 @@
 
 ### 3:50-4:00 - short video about LUCA
 ### 4:00-4:45 - Split up into groups of 4, each group discussing the four questions in light of these supplemental papers:
-_Lane et al., 2010_
-_Catchpole et al., 
-_Sumi et al.,
-_Moody et al., 2024_
+* _Lane et al., 2010_
+* _Catchpole et al., 
+* _Sumi et al.,
+* _Moody et al., 2024_
+
+### 4:45-4:55 - break
+### 4:55 - 5:25 - Groups report back about the important findings and question responses from the papers
+### 5:25 - 5:35 - Conclusion
 
