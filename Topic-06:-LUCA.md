@@ -9,12 +9,13 @@
 * _LUCA’s environment_: How would lateral gene transfer impact what we can infer about LUCA’s environment? Given the data, what environment do you think LUCA most likely inhabited and why?
 
 ### 3:50-4:00 - short video about LUCA
-### 4:00-4:45 - Split up into groups of 4, each group discussing one of the four questions in light of these supplemental papers,
+### 4:00-4:45 - In-class research
+#### Split up into groups of 4. Read a supplemental paper and report back 2-3 new important points that your group found interesting about LUCA
 links to papers are on the [supplemental reading list](https://github.com/amyschmid/Spring2025-Bio522S/wiki/Supplemental-reading-list):
-* _Lane et al., 2010_
-* _Catchpole et al., 2019_
-* _Sumi et al., 2021_
-* _Moody et al., 2024_
+* Group 1 _Lane et al., 2010_
+* Group 2 _Catchpole et al., 2019_
+* Group 3 _Sumi et al., 2021_
+* Group 4 _Moody et al., 2024_
 
 ### 4:45-4:55 - break
 ### 4:55 - 5:25 - Groups report back about the important findings and question responses from the papers
