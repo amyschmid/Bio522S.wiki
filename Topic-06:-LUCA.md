@@ -1,6 +1,6 @@
 # Last Universal Common Ancestor (LUCA)
 ## Agenda - Arnav Barve and Vibhav Nandagiri discussion leaders
-### 3:05-3:30 - Introduce papers + cover key material
+### 3:05-3:30 - Introduce papers + cover key material [slides here](https://prodduke-my.sharepoint.com/:p:/g/personal/ab912_duke_edu/EcpTQsC7vuVGmhYfRT36gNcBjaxIXcqJfBt1OrvZ5AMFZw?e=mT9Z3O&CID=db4ef990-bcec-3611-3a7d-0bca75ad5ef1)
 ### 3:30-3:50 - Discuss Key Questions
 * _LUCA as "half-alive"_: How does LUCA's temporal relationship with the Darwinian transition strengthen/weaken the theory? Are genes or cells what gives LUCA its designation?​ 
 * _LUCA vs. FUCA (first universal common ancestor)_: What are some limitations of identifying the "last" common ancestor? Is it complete?
