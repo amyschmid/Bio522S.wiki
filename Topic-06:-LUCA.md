@@ -11,7 +11,7 @@
 ### 4:00-4:45 - Split up into groups of 4, each group discussing the four questions in light of these supplemental papers:
 * _Lane et al., 2010_
 * _Catchpole et al., 
-* _Sumi et al.,
+* _Sumi et al., 2021_
 * _Moody et al., 2024_
 
 ### 4:45-4:55 - break
