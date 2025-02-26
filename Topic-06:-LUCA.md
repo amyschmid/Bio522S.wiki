@@ -10,7 +10,7 @@
 ### 3:50-4:00 - short video about LUCA
 ### 4:00-4:45 - Split up into groups of 4, each group discussing the four questions in light of these supplemental papers:
 * _Lane et al., 2010_
-* _Catchpole et al., 
+* _Catchpole et al., 2019_
 * _Sumi et al., 2021_
 * _Moody et al., 2024_
 
