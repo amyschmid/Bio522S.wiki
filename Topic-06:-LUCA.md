@@ -3,7 +3,14 @@
 ### 3:05-3:30 - Introduce papers + cover key material
 ### 3:30-3:50 - Discuss Key Questions
 * _LUCA as "half-alive"_: How does LUCA's temporal relationship with the Darwinian transition strengthen/weaken the theory? Are genes or cells what gives LUCA its designation?​ 
-* LUCA vs. FUCA (first universal common ancestor)_: What are some limitations of identifying the "last" common ancestor? Is it complete?
-* Lateral gene transfer: Given what we read about lateral gene transfer in inferring LUCA’s genome, would you consider LUCA a singular organism or a consortium of organisms? What additional pieces of data would you need to determine if a gene was really part of LUCA’s genome or a product of lateral gene transfer?​ ​
-* LUCA’s environment: How would lateral gene transfer impact what we can infer about LUCA’s environment? Given the data, what environment do you think LUCA most likely inhabited and why?
+* _LUCA vs. FUCA (first universal common ancestor)_: What are some limitations of identifying the "last" common ancestor? Is it complete?
+* _Lateral gene transfer_: Given what we read about lateral gene transfer in inferring LUCA’s genome, would you consider LUCA a singular organism or a consortium of organisms? What additional pieces of data would you need to determine if a gene was really part of LUCA’s genome or a product of lateral gene transfer?​ ​
+* _LUCA’s environment_: How would lateral gene transfer impact what we can infer about LUCA’s environment? Given the data, what environment do you think LUCA most likely inhabited and why?
+
+### 3:50-4:00 - short video about LUCA
+### 4:00-4:45 - Split up into groups of 4, each group discussing the four questions in light of these supplemental papers:
+_Lane et al., 2010_
+_Catchpole et al., 
+_Sumi et al.,
+_Moody et al., 2024_
 
