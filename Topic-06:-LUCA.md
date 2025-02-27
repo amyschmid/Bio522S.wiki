@@ -23,4 +23,27 @@ links to papers are on the [supplemental reading list](https://github.com/amysch
 
 ## Discussion notes
 
+Report back
+Group 1 Lane 2010 – Luca’s environment
+* Primordial soup lacks a constant energy source
+* Even low energy like fermentation probably evolved later because of complex enzymes.
+* Proton gradients and ATP synthase are universal across life. LUCA used this gradient.
+* Hydrothermal vents were the most likely place. Chemiosmosis was in luca
+* Different membranes of archaea and bacteria was a natural result of leaving the vent separately (escape hypothesis).
+Group 2 – Catchpole et al., 2019 (reverse gyrase)
+* RG only protein found in all theromphiles but absent in mesophiles.
+* LUCA was a mesophile (not a thermophile like it said in Weiss paper). This group analyzed RG from 300 sequences.
+* Hyperthermophilicity evolved by RG HGT – paraphyletic (gene and species trees didn’t match)
+* But doesn’t rule out a protein that allows thermophilicity in luca that was lost or not yet known.
+
+Group 3 – metabolism of LUCA – Sumi et al., 2021
+* Two pathways from chemoautotrophs are ancient WL and rTCA – don’t coexist because WL leading into rTCA goes both directions
+* Luca didn’t have both pathways but could have had them sequentially or in a consortium luca.
+
+Group 4 – Moody et al., 2024
+* 2600 proteins, 57 phyl marker – ruled out LGT
+* Molecular clock – difficult to follow / not super convinced by this 4.2 BYA (error bars big).
+* Inferences about LUCA environments – hyperthermophilic vent or volcano (H2 used – volcano or vent is only one that can support this); potentially autotroph OR organoheterotroph (pathways from proteins put together - maybe a consortium); 
+* Lots of pathways were complete – glycolysis / glcn, some of rTCA, ATPsynthase, WLP
+
 
