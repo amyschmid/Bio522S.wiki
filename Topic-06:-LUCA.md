@@ -30,6 +30,7 @@ Group 1 Lane 2010 – Luca’s environment
 * Proton gradients and ATP synthase are universal across life. LUCA used this gradient.
 * Hydrothermal vents were the most likely place. Chemiosmosis was in luca
 * Different membranes of archaea and bacteria was a natural result of leaving the vent separately (escape hypothesis).
+
 Group 2 – Catchpole et al., 2019 (reverse gyrase)
 * RG only protein found in all theromphiles but absent in mesophiles.
 * LUCA was a mesophile (not a thermophile like it said in Weiss paper). This group analyzed RG from 300 sequences.
