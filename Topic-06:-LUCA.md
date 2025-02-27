@@ -63,4 +63,3 @@ o Tend to assume only one LUCA because Occam’s razor
 o Just looking for most likely path through everything that was happening
 o Limited to what we can see in extant organisms (once we correct for LGT)
 
-
