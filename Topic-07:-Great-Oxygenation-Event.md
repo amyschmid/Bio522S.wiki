@@ -2,7 +2,7 @@
 # Great Oxygenation Event
 ## Agenda - David Zhu and Amy Schmid discussion leaders
 ### 3:05-3:35: Introduction to atmospheric oxygenation, Great Oxidation Event, and the findings of primary research paper
-[click here for slides]()
+[click here for slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/GOE/Oxygenation%20Discussion%20New%20DZ%20Final.pptx)
 ### 3:35-4:00: “Food for thought” questions for class-wide discussion
 ### 4:00-4:45: Split into 4 groups – Each group will research one of the following papers. Make sure to address these 3 key points:
 * What is this paper saying?
