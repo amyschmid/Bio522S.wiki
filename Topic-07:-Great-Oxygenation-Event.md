@@ -8,6 +8,8 @@
 * What is this paper saying?
 * How does it connect to atmospheric oxygenation/GOE?
 * Finally, do you agree or disagree? How is it different from what we’ve learned?
+
+_paper PDFs are also uploaded to the supplementary material list_
 1. Origins of photosynthesis – Nishihara et al. https://doi.org/10.1073/pnas.2322120121
 2. Snowball earth – Kopp et al. https://doi.org/10.1073/pnas.0504878102
 3. Mass extinctions – Hodgskiss et al. https://doi.org/10.1073/pnas.1900325116
