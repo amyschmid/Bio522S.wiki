@@ -16,10 +16,7 @@
 4. Boring Billion – Mukherjee et al. https://doi.org/10.1038/s41598-018-22695-x
  
 ### 4:45-4:55: Break
- 
 ### 4:55-5:30: Group Reports
- 
 ### 5:30-5:35: Final remarks, questions, and looking forward
-
 ### Discussion notes
 
