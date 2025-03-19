@@ -19,7 +19,7 @@ _also posted on the supplementary reading page_
 3. Archaeal Genomic Diversity – Spang et al. (2017): https://doi.org/10.1126/science.aaf3883 
 
 ### 4:40-4:50 break
-###4:50-5:25: Jigsaw Activity
+### 4:50-5:25: Jigsaw Activity
 * One student from each paper joins to form new groups
 * Give a rundown of each paper, its findings/arguments, and any important methods used or discussed
 * As a group, compare and contrast the papers, noting commonalities in methods and how findings might build upon each other or contrast
