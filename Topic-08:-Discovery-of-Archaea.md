@@ -18,3 +18,11 @@ _also posted on the supplementary reading page_
 2. Evolution and Diversity of Archaea – Eme & Doolittle (2015): https://doi.org/10.1016/j.cub.2015.05.025 
 3. Archaeal Genomic Diversity – Spang et al. (2017): https://doi.org/10.1126/science.aaf3883 
 
+### 4:40-4:50 break
+###4:50-5:25: Jigsaw Activity
+* One student from each paper joins to form new groups
+* Give a rundown of each paper, its findings/arguments, and any important methods used or discussed
+* As a group, compare and contrast the papers, noting commonalities in methods and how findings might build upon each other or contrast
+* On the whiteboard, write what you came up with for connections between the papers (concept maps, bullet points) 
+
+
