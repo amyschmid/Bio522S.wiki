@@ -20,8 +20,9 @@
  5. Rebuttal/closing statements - 4 minutes each
 
 ## Debate source articles
+_also posted on the course wiki_
 ### 2-domain tree
-https://doi.org/10.1038/s41586-023-06186-2
+Eme et al., 2023 https://doi.org/10.1038/s41586-023-06186-2
 
 https://doi.org/10.1038/nature14447
 
