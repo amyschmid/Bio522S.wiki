@@ -32,11 +32,11 @@ Ettema and Guy, 2011 https://doi.org/10.1016/j.tim.2011.09.002
 
 Williams et al., 2020 https://www.nature.com/articles/s41559-019-1040-x
 
-https://www.sciencedirect.com/science/article/pii/S0960982220300105
+Doolittle, 2020 https://www.sciencedirect.com/science/article/pii/S0960982220300105
 
 
 ### 3-domain tree
-https://doi.org/10.1371/journal.pgen.1007215
+Cunha et al., 2018 https://doi.org/10.1371/journal.pgen.1007215
 
 https://doi.org/10.1186/s12862-017-1059-z
 
