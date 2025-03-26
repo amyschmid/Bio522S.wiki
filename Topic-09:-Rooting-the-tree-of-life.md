@@ -38,7 +38,7 @@ Doolittle, 2020 https://www.sciencedirect.com/science/article/pii/S0960982220300
 ### 3-domain tree
 Cunha et al., 2018 https://doi.org/10.1371/journal.pgen.1007215
 
-https://doi.org/10.1186/s12862-017-1059-z
+van der Gulik et al., 2017 https://doi.org/10.1186/s12862-017-1059-z
 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5165138/
 
