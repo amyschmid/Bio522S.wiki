@@ -22,11 +22,17 @@
 ## Debate source articles
 ### 2-domain tree
 https://doi.org/10.1038/s41586-023-06186-2
+
 https://doi.org/10.1038/nature14447
+
 10.1101/cshperspect.a016022
+
 https://doi.org/10.1016/j.tim.2011.09.002
+
 https://www.nature.com/articles/s41559-019-1040-x
+
 https://www.sciencedirect.com/science/article/pii/S0960982220300105
+
 
 ### 3-domain tree
 https://doi.org/10.1371/journal.pgen.1007215
