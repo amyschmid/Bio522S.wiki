@@ -24,7 +24,7 @@ _also posted on the course wiki_
 ### 2-domain tree
 Eme et al., 2023 https://doi.org/10.1038/s41586-023-06186-2
 
-https://doi.org/10.1038/nature14447
+Spang et al., 2015 https://doi.org/10.1038/nature14447
 
 10.1101/cshperspect.a016022
 
