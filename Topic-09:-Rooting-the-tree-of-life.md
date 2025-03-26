@@ -40,11 +40,11 @@ Cunha et al., 2018 https://doi.org/10.1371/journal.pgen.1007215
 
 van der Gulik et al., 2017 https://doi.org/10.1186/s12862-017-1059-z
 
-https://pmc.ncbi.nlm.nih.gov/articles/PMC5165138/
+Nasir et al., 2016 https://onlinelibrary.wiley.com/doi/10.1155/2016/1851865
 
-https://www.nature.com/scitable/topicpage/the-two-empires-and-three-domains-of-14432998/
+Koonin et al., 2020 https://www.nature.com/scitable/topicpage/the-two-empires-and-three-domains-of-14432998/
 
-https://pmc.ncbi.nlm.nih.gov/articles/PMC5493775/
+Staley, 2017 https://pmc.ncbi.nlm.nih.gov/articles/PMC5493775/
 
 
 
