@@ -35,7 +35,7 @@ _suggested papers are located on the supplementary reading page of the course wi
 
 ### 4:45-5:00 - groups synthesize their findings in response to their assigned discussion question on whiteboards
 
-5:00-5:25 - Groups report back about the important findings and question responses from the papers
+### 5:00-5:25 - Groups report back about the important findings and question responses from the papers
 
-5:25 - 5:35 - Conclusion
+### 5:25 - 5:35 - Conclusion
 
