@@ -39,4 +39,3 @@ _suggested papers are located on the supplementary reading page of the course wi
 
 5:25 - 5:35 - Conclusion
 
-## Key questions
