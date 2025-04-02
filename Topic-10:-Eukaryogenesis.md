@@ -5,7 +5,7 @@
 ### 3:30-3:35 - Introduce activity 
 
 ### 3:35-4:35 - In-class research including key questions: split up into 4 groups: each group focuses on a different type of evidence for eukaryogenesis: 
-_suggested papers are located on the supplementary reading page of the course wiki
+_suggested papers are located on the supplementary reading page of the course wiki_
 
 * Group 1: Genomic Evidence: analyze genomic data from Asgard archaea and eukaryotes, focusing on shared genes, gene families, and protein domains. Produce a summary of key genomic similarities and differences, highlighting genes relevant to eukaryotic features (cytoskeleton, membrane trafficking, etc.).
 
