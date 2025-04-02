@@ -29,7 +29,7 @@ _suggested papers are located on the supplementary reading page of the course wi
 
      * Questions to consider: Asgard archaea possess eukaryotic signature proteins (ESPs) and complex membrane protrusions, yet they lack the elaborate intracellular structures of eukaryotes. Was the evolution of a dynamic cytoskeleton a necessary precursor to endosymbiosis and organelle formation? 
 
-      * Sugested papers: Lane and Martin, O’Malley, Eme, Spang, Baum 2014, Baum 2023
+      * Sugested papers: Akil et al., 2020, Lane and Martin, O’Malley, Eme, Spang, Baum 2014, Baum 2023
 
 ### 4:35-4:45 - break
 
