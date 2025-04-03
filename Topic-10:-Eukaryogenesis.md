@@ -52,7 +52,7 @@ d. Info processing genes, protein folding, cytoskeleton like in euks.
 
 e. 640 genes shared, rRNA with asgard and euks. (ESPs). ~4000 shared proto-nuclear genes.
 
-f. Euks have longer genes, more complex genes with splicing (not like euks). 
+f. Euks have longer genes, more complex genes with splicing (not like archaea). 
 
 g. Defining LECA – euk complexity was developed and serve as a point for further diversification, including organelles and mitochondria. 
 Vesicle trafficking, meiosis, histone-based chromatin, intron/exons.
