@@ -86,6 +86,7 @@ e. Archaeal host probably did not phagocytose a bacterium because it is energeti
 f. All these theories depend on syntrophy. Physical proximity makes the syntrophy more efficient energetically.
 
 4. ESPs
+
 a. In asgard, ARP (actin-related proteins for regulating actin) are numerous and found in so many different types of asgards. Recent studies narrowed down the functions of ARPs that are important – gelsolin and profilin were critical of enabling the asgard cells for engulfing the bacterial mitochondrion
 
 b. Other esps = ubiquitin (E1, E2, E3 cascade), vesicle trafficking proteins, enabling blebbing and membrane scission that allowed the engulfment of the bacterial symbiont.
