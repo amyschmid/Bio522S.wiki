@@ -40,32 +40,54 @@ _suggested papers are located on the supplementary reading page of the course wi
 ### 5:25 - 5:35 - Conclusion
 
 ### Prof Schmid's discussion notes
-1. Genomic differences and similarities. 
+1. Genomic differences and similarities.
+ 
 a. Asgard – no endomembrane system
+
 b. Asgard – histones (like euks), circular chromosomes, euk transcription but also some archaeal-like machinery. 
+
 c. Endosymbiotic gene transfer in asgard
+
 d. Info processing genes, protein folding, cytoskeleton like in euks. 
+
 e. 640 genes shared, rRNA with asgard and euks. (ESPs). ~4000 shared proto-nuclear genes.
+
 f. Euks have longer genes, more complex genes with splicing (not like euks). 
-g. Defining LECA – euk complexity was developed and serve as a point for further diversification, including organelles and mitochondria. Vesicle trafficking, meiosis, histone-based chromatin, intron/exons.
+
+g. Defining LECA – euk complexity was developed and serve as a point for further diversification, including organelles and mitochondria. 
+Vesicle trafficking, meiosis, histone-based chromatin, intron/exons.
+
 h. Challenges of cultivating asgard – single cell metagenomics and metabolic reconstruction. Phylogenetic reconstruction. Simulation experiments to recreate endosymbiosis in the lab would provide more information about eukaryogenesis mechanisms. 
 
 2. Cell morphology 
+
 a. Phagocytosis not energetically favorable. Alternative theory for engulfment of mitochondrion – 
+
 i. One idea is that bacterium that became the mitochondrion was a predator on archaeal host.
+
 ii. Nuclear origins – syntrophy model proposed that nucleus came from deltaproteobacterial host cell.  Very complex hypothesis and strong phylogenetic evidence against it (well accepted that the host of the endosymbiotic event was an archaeon).
+
 iii. Inside out model – more gradual emergence of nucleus
+
 iv. Actin in asgard archaea – actin can change the direction of membrane projections that surround the bacterial syntrophic partner.
 
 3. Metabolic / environmental conditions
+
 a. Eukaryogenesis likely carried out in an anoxic environment. One theory says that methanogenic archaea that can consume H2 produced by a syntrophic bacterial partner. (hydrogen hypothesis).
+
 b. syntrophy hypothesis – invokes a bacterial host (deltaproteobacterium) that takes in archaeon. Archaeon is origin of the nucleus. Later, a third partner gets involved and becomes the mitochondrion eventually. Advantage – solves the lipid divide problem and accounts for the origin of the nucleus. Problem – overwhelming phylogenetic evidence that the host of the endosymbiotic event was an archaeon.
-c. Loki not known to be methanogens so questions the hydrogen hypothesis. Regardless, H2 is involved in the syntrophy that may have led to 
-d. One theory - Hydrogenosome evolved later from a facultatively aerobic mitochondrion that lost its aerobic respiratory capabilities.
+
+c. Loki not known to be methanogens so questions the hydrogen hypothesis. Regardless, H2 is involved in the syntrophy that may have led to engulfment.
+
+d. One theory says that the Hydrogenosome evolved later from a facultatively aerobic mitochondrion that lost its aerobic respiratory capabilities.
+
 e. Archaeal host probably did not phagocytose a bacterium because it is energetically costly from an ATP budget and membrane recycling standpoint. E3 model is therefore favorable.
+
 f. All these theories depend on syntrophy. Physical proximity makes the syntrophy more efficient energetically.
 
 4. ESPs
 a. In asgard, ARP (actin-related proteins for regulating actin) are numerous and found in so many different types of asgards. Recent studies narrowed down the functions of ARPs that are important – gelsolin and profilin were critical of enabling the asgard cells for engulfing the bacterial mitochondrion
+
 b. Other esps = ubiquitin (E1, E2, E3 cascade), vesicle trafficking proteins, enabling blebbing and membrane scission that allowed the engulfment of the bacterial symbiont.
+
 c. Current thinking is that Heimdallarchaea are the closest known relative of eukaryotes, so may have been the host of the endosymbiosis. Heimdall had many gene duplication events, requiring more energy, therefore selecting for association with mitochondrion.
