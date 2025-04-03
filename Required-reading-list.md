@@ -101,7 +101,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
         * [Caforio et al., 2018. PNAS. 115(14):3704-3709](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Caforio-colihybrid-2018-PNAS.pdf)
 
      * Review:
-        * [Lombard et al., 2012]()
+        * [Lombard et al., 2012. Nature Reviews Microbiology. 10:507–515]()
 
 * April 16. Extremophiles.
      * [Takai et al., 2008. Cell proliferation at 122C and isotopically heavy CH4 production by a hyperthermophilic methanogen under high-pressure cultivation](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Takai-2008-Mkandleri122.pdf) 
