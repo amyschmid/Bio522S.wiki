@@ -11,8 +11,9 @@
 
 ### 4:20-4:30 - Break
 ### 4:30-5:10 - In-class research 
+_paper links for in-class research are given below_
 * Group A = older theories
-     * A1: pre-cell hypothesisClassical pre-cell-like model 
+     * A1: Classical pre-cell-like model 
          * Foundational paper: Kandler, O. Cell wall biochemistry in archaea and its phylogenetic implications. J. Biol. Phys. 20, 165–169 (1994).
 [Cell wall biochemistry in Archaea and its phylogenetic implications | Journal of Biological Physics](https://link.springer.com/article/10.1007/BF00700433)
 
@@ -24,7 +25,7 @@
         * Foundational Paper: Russell, M.J. and Hall, A.J. (1997) The emergence of life from iron monosulphide bubbles at a submarine hydrothermal redox and pH front. J. Geol. Soc. (London) 154, 377–402. (No link but pdf from proquest available)
         * Other papers: Martin, W. & Russell, M. J. On the origins of cells: a hypothesis for the evolutionary transitions from abiotic geochemistry to chemoautotrophic prokaryotes, and from prokaryotes to nucleated cells. Phil. Trans. R. Soc. Lond. B 358, 59–83 (2003).
 [On the origins of cells: a hypothesis for the evolutionary transitions from abiotic geochemistry to chemoautotrophic prokaryotes, and from prokaryotes to nucleated cells - PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1693102/)
-* Group B = mixed membranes
+* Group B = Mixed membrane hypothesis
 
 ### 5:10-5:25 Present Findings
 ### 5:25-5:35 - Conclusion
