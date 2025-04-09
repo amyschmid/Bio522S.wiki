@@ -1,5 +1,7 @@
 ## Agenda
-### 3:05-3:15 - Quick Overview and Introduce Speaker [Slides can be found here](https://docs.google.com/presentation/d/1up-4LR5rvx3UyaM2-2IEITRt3g3TUV2hNN6DrCYviZA/edit?slide=id.g349617c774e_0_459#slide=id.g349617c774e_0_459)
+### 3:05-3:15 - Quick Overview and Introduce Speaker 
+
+[Slides can be found here](https://docs.google.com/presentation/d/1up-4LR5rvx3UyaM2-2IEITRt3g3TUV2hNN6DrCYviZA/edit?slide=id.g349617c774e_0_459#slide=id.g349617c774e_0_459)
 * Overview of lipid differences (8 min)
 * Introduce speaker (2 min)
 
