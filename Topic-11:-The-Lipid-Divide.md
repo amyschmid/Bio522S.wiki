@@ -11,7 +11,19 @@
 
 ### 4:20-4:30 - Break
 ### 4:30-5:10 - In-class research 
-* Group A = older theories (pre-cell + mineral)
+* Group A = older theories
+     * pre-cell hypothesisClassical pre-cell-like model 
+         * Foundational paper: Kandler, O. Cell wall biochemistry in archaea and its phylogenetic implications. J. Biol. Phys. 20, 165–169 (1994).
+[Cell wall biochemistry in Archaea and its phylogenetic implications | Journal of Biological Physics](https://link.springer.com/article/10.1007/BF00700433)
+Other: Wächtershäuser, G. From pre-cells to Eukarya – a tale of two lipids. Mol. Microbiol. 47, 13–22 (2003).
+[From pre-cells to Eukarya--a tale of two lipids - PubMed](https://pubmed.ncbi.nlm.nih.gov/12492850/)
+Other: Koga Y. Early evolution of membrane lipids: how did the lipid divide occur? J Mol Evol. 2011 Mar;72(3):274-82. doi: 10.1007/s00239-011-9428-5. Epub 2011 Jan 23. PMID: 21259003.
+[Early Evolution of Membrane Lipids: How did the Lipid Divide Occur? | Journal of Molecular Evolution](https://link.springer.com/article/10.1007/s00239-011-9428-5)
+Mineral-bounded cenancestral compartment (with fragmented membrane) 
+Foundational Paper: Russell, M.J. and Hall, A.J. (1997) The emergence of life from iron monosulphide bubbles at a submarine hydrothermal redox and pH front. J. Geol. Soc. (London) 154, 377–402
+No link but pdf from proquest available 
+Other: Martin, W. & Russell, M. J. On the origins of cells: a hypothesis for the evolutionary transitions from abiotic geochemistry to chemoautotrophic prokaryotes, and from prokaryotes to nucleated cells. Phil. Trans. R. Soc. Lond. B 358, 59–83 (2003).
+[On the origins of cells: a hypothesis for the evolutionary transitions from abiotic geochemistry to chemoautotrophic prokaryotes, and from prokaryotes to nucleated cells - PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1693102/)
 * Group B = mixed membranes
 ### 5:10-5:25 Present Findings
 ### 5:25-5:35 - Conclusion
