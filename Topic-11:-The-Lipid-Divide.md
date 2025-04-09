@@ -15,5 +15,8 @@
 * Group B = mixed membranes
 ### 5:10-5:25 Present Findings
 ### 5:25-5:35 - Conclusion
-* Broad questions (future implications) for the class
-* Any questions from the class
+* Broad questions and future implications
+    * Which theory for the lipid divide are you personally most convinced by? 
+    * What kind of membrane do you think LUCA had? 
+    * Do you have any unanswered questions or curiosities? 
+
