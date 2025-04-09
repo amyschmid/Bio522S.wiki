@@ -13,7 +13,7 @@
 ### 4:30-5:10 - In-class research
 #### Instructions: Using the assigned papers, each group will summarize their topic and create a figure outlining their theory/theories for the lipid divide. Each group should have some figure (timeline, phylogenetic tree, membrane, etc.) to present with their summary. 
 
-##### Questions to consider:
+#### Questions to consider:
  * What questions about the lipid divide does this hypothesis address and how does it answer why the membranes of archaea and bacteria diverged?
  * What are the characteristics of the earliest membrane look like according to this hypothesis? 
  * What are the limitations of the hypothesis?
