@@ -32,4 +32,4 @@ The texts can provide context for discussion, and suggest additional papers if y
 
 * April 16. [Extremophiles](https://github.com/amyschmid/Spring2023-Bio522S/tree/master/extremophiles)
 
-* April 23. [Astrobiology]()
+* April 23. [Astrobiology](https://github.com/amyschmid/Spring2025-Bio522S/tree/master/astrobiology)
