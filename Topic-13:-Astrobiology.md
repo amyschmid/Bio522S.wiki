@@ -15,6 +15,11 @@ _main papers available at links below and supplementary reading_
 * Group 2: [Isolation of Radiation-Resistant Bacteria from Mars Analog Antarctic Dry Valleys by Preselection, and the Correlation between Radiation and Desiccation Resistance](https://pmc.ncbi.nlm.nih.gov/articles/PMC4683558/) and [Low-Temperature Ionizing Radiation Resistance of](https://go-gale-com.proxy.lib.duke.edu/ps/i.do?p=AONE&u=duke_perkins&id=GALE%7CA245254937&v=2.1&it=r&sid=summon&aty=ip)
 [Deinococcus radiodurans and Antarctic Dry Valley Bacteria](https://go-gale-com.proxy.lib.duke.edu/ps/i.do?p=AONE&u=duke_perkins&id=GALE%7CA245254937&v=2.1&it=r&sid=summon&aty=ip)
 
+     * How do the authors Musilova et al. describe the relationship between radiation resistance and desiccation resistance? Do their experimental findings confirm this relationship? How?
+     * What other arguments are in support that UVR resistance was not specifically selected for? See (Mattimore & Battista, 1996). 
+     * How can temperature play a role in protection against radiation resistance? Do the experimental findings from Dartnell et al. (2010 support this relationship between temperature and radiation resistance? How does this relate to conditions on Mars? 
+
+
 #### Papers for research activity
 
 ### Share Out: (5:10 - 5:25)
