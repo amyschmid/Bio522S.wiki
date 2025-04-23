@@ -5,5 +5,8 @@
 ### Synthesis and Contextualization of Readings (4:00-4:30)
 ### Introducing Activity and Break: (4:30-4:40)
 ### Research/Activity: (4:40 - 5:10) 
+
+#### Papers for research activity
+
 ### Share Out: (5:10 - 5:25)
 ### Conclusions and Wrap-Up: (5:25 - 5:35) 
