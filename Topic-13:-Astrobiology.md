@@ -5,7 +5,7 @@
 ### Synthesis and Contextualization of Readings (4:00-4:30)
 ### Introducing Activity and Break: (4:30-4:40)
 ### Research/Activity: (4:40 - 5:10) 
-_main papers available at links below and supplementary reading_
+_main papers available at links below and additional papers are in supplementary reading_
 * Group 1: [Exobiology of the Venusian Clouds: New Insights into Habitability through Terrestrial Models and Methods of Detection](https://pmc.ncbi.nlm.nih.gov/articles/PMC9545807/#:~:text=The%20diversity%20of%20extreme%20microbial,for%20modeling%20and%20simulation%20experiments.)
      * What are the parallels between the environments of Venus and Earth? Do you see any clear differences? Do you think that these differences disqualify the comparison of life on Earth to potential life on Venus? 
      * What are examples of microbial resistance mechanisms that could be used by potential life on Venus? What are the shortcomings to these proposed mechanisms? 
