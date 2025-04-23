@@ -5,6 +5,10 @@
 ### Synthesis and Contextualization of Readings (4:00-4:30)
 ### Introducing Activity and Break: (4:30-4:40)
 ### Research/Activity: (4:40 - 5:10) 
+* Group 1: [Exobiology of the Venusian Clouds: New Insights into Habitability through Terrestrial Models and Methods of Detection](https://pmc.ncbi.nlm.nih.gov/articles/PMC9545807/#:~:text=The%20diversity%20of%20extreme%20microbial,for%20modeling%20and%20simulation%20experiments.)
+
+* Group 2: [Isolation of Radiation-Resistant Bacteria from Mars Analog Antarctic Dry Valleys by Preselection, and the Correlation between Radiation and Desiccation Resistance](https://pmc.ncbi.nlm.nih.gov/articles/PMC4683558/) and [Low-Temperature Ionizing Radiation Resistance of](https://go-gale-com.proxy.lib.duke.edu/ps/i.do?p=AONE&u=duke_perkins&id=GALE%7CA245254937&v=2.1&it=r&sid=summon&aty=ip)
+[Deinococcus radiodurans and Antarctic Dry Valley Bacteria](https://go-gale-com.proxy.lib.duke.edu/ps/i.do?p=AONE&u=duke_perkins&id=GALE%7CA245254937&v=2.1&it=r&sid=summon&aty=ip)
 
 #### Papers for research activity
 
