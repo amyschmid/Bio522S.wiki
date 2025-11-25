@@ -1,4 +1,4 @@
-## Bio 522S, Spring 2025: Origins of Cellular Life
+## Bio 522S, Spring 2026: Origins of Cellular Life
 
 The aim of this course is to investigate, explore, and evaluate the evidence for the origin of life on earth and the possibility of life on other planets.  Students will read primary literature, understand and discuss competing hypotheses in the field, and write a final review paper on the state-of-the-art evidence for how life began and evolved.
 
