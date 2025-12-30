@@ -36,7 +36,7 @@
 * February 02. RNA world and protocells.
      * Primary:
           * [Mizuuchi et al., 2022. Evolutionary transition from a single RNA replicator
-to a multiple replicator network. Nature Communications, 13:1460.]()
+to a multiple replicator network. Nature Communications, 13:1460.](https://github.com/amyschmid/Bio522S/blob/master/RNA_world/2022-Mizuuchi-RNAreplicator.pdf)
      * Review:
           * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
           * [Fine and Pearlman, 2023. On the origin of life: an RNA-focused synthesis
