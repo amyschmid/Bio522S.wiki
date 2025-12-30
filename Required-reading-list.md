@@ -35,14 +35,16 @@
 
 * February 02. RNA world and protocells.
      * Primary:
-          * [Attwater et al., 2018. Ribozyme-catalysed RNA synthesis using
-triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Attwater-2018-RNAsynth.pdf)
+          * [Mizuuchi et al., 2022. Evolutionary transition from a single RNA replicator
+to a multiple replicator network. Nature Communications, 13:1460.]()
      * Review:
           * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
           * [Fine and Pearlman, 2023. On the origin of life: an RNA-focused synthesis
 and narrative. RNA, 29:1085–1098.](https://github.com/amyschmid/Bio522S/blob/master/RNA_world/2023-Fine-Perlman-RNAworld-review.pdf)
 
 [//]: # "* [Mansey et al., 2008. Template-directed synthesis of a genetic polymer in a model protocell. Nature, 454:122-126](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mansy_nature07018.pdf)"
+[//]: #  "* [Attwater et al., 2018. Ribozyme-catalysed RNA synthesis using
+triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Attwater-2018-RNAsynth.pdf)"
          
 
 [//]: # "([Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf))"
