@@ -36,9 +36,8 @@
           * [Attwater et al., 2018. Ribozyme-catalysed RNA synthesis using
 triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Attwater-2018-RNAsynth.pdf)
      * Review:
-
-           * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
-           * [Fine and Perlman, 2023. On the origin of life: an RNA-focused synthesis
+          * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
+          * [Fine and Perlman, 2023. On the origin of life: an RNA-focused synthesis
 and narrative](https://github.com/amyschmid/Bio522S/blob/master/RNA_world/2023-Fine-Perlman-RNAworld-review.pdf)
 
 [//]: # "* [Mansey et al., 2008. Template-directed synthesis of a genetic polymer in a model protocell. Nature, 454:122-126](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mansy_nature07018.pdf)"
