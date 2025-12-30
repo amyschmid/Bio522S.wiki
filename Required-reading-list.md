@@ -49,8 +49,7 @@ triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2
 
 [//]: # "([Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf))"
 
-* February 19. Metabolism first hypothesis. 
-_Virtual class. 3:30-5:30pm_
+* February 16. Metabolism first hypothesis. 
      * Primary:
           * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
           * [Herschy et al., 2014. An origin-of-life reactor to simulate alkaline hydrothermal vents. J Mol Evol. 79:213-227](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/origin%20of%20life%20reactor.pdf)
