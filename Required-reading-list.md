@@ -62,6 +62,7 @@ _Virtual class. 3:30-5:30pm_
 
 * February 26. LUCA.
      * Primary:
+          * [Moody et al., 2024. The nature of the last universal common ancestor and its impact on the early Earth system. Nature Ecology and Evolution. 8:1654-1666.]()
           * [Weiss et al., 2016a. The physiology and habitat of the last universal common ancestor. Nature Micro, 1. DOI:10.1038/NMICROBIOL.201.116.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/phys_LUCA_martin_nmicrobiol2016116.pdf)
           * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
      * Review:
