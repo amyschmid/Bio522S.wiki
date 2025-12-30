@@ -18,9 +18,8 @@
      * Primary: 
         * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
         * [Parker et al., 2011. Primordial synthesis of amines and amino acids in a 1958 Miller H2S-rich spark discharge experiment. PNAS, 108(14):5526-5531.](https://github.com/amyschmid/Bio522S/blob/master/experimental_synth/2011-parker-H2S-spark.pdf)
-        * [Johnson et al., 2008. The Miller Volcanic Spark Discharge Experiment. ](https://github.com/amyschmid/Bio522S/blob/master/experimental_synth/2008-Johnson-revisiting-miller.pdf)
+        * [Johnson et al., 2008. The Miller Volcanic Spark Discharge Experiment. Science, 322:404.](https://github.com/amyschmid/Bio522S/blob/master/experimental_synth/2008-Johnson-revisiting-miller.pdf)
      * Review: 
-        * [Lane, Nick. The Vital Question. Energy, Evolution and the Origins of Complex Life. Norton Press. 2015. Chapter 3 pg 89-103.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/LaneVitalQ-ch3.pdf)
         * [Harold, Franklin. In Search of Cell History. University of Chicago Press. Chapter 10. pg. 164-175.](https://github.com/amyschmid/Spring2023-Bio522S/blob/master/HaroldCellHistoryCh10.pdf)
         
 
@@ -53,6 +52,7 @@ _Virtual class. 3:30-5:30pm_
           * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
           * [Herschy et al., 2014. An origin-of-life reactor to simulate alkaline hydrothermal vents. J Mol Evol. 79:213-227](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/origin%20of%20life%20reactor.pdf)
      * Review:
+          * [Lane, Nick. The Vital Question. Energy, Evolution and the Origins of Complex Life. Norton Press. 2015. Chapter 3 pg 89-103.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/LaneVitalQ-ch3.pdf)
           * [Lane and Martin, 2012. The origin of membrane bioenergetics. Cell, 151:1406-1416.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/The%20Origin%20of%20Membrane%20Bioenergetics.pdf)
           * [Lane online lecture](https://www.youtube.com/watch?v=gb7pZyks_HEhttps://www.youtube.com/watch?v=gb7pZyks_HE) 
 
