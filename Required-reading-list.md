@@ -20,7 +20,7 @@
         * [Parker et al., 2011. Primordial synthesis of amines and amino acids in a 1958 Miller H2S-rich spark discharge experiment. PNAS, 108(14):5526-5531.](https://github.com/amyschmid/Bio522S/blob/master/experimental_synth/2011-parker-H2S-spark.pdf)
         * [Johnson et al., 2008. The Miller Volcanic Spark Discharge Experiment. Science, 322:404.]
 (https://github.com/amyschmid/Bio522S/blob/master/experimental_synth/2008-Johnson-revisiting-miller.pdf)
-        * [Glavin et al., 2025. Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nature Astronomy, 9:199–210]()
+        * [Glavin et al., 2025. Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nature Astronomy, 9:199–210](https://github.com/amyschmid/Bio522S/blob/master/experimental_synth/2025-Glavin-Bennu-aminoacids.pdf)
      * Review: 
         * [Harold, Franklin. In Search of Cell History. University of Chicago Press. Chapter 10. pg. 164-175.](https://github.com/amyschmid/Spring2023-Bio522S/blob/master/HaroldCellHistoryCh10.pdf)
         
