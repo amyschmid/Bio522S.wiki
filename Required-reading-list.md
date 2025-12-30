@@ -94,11 +94,12 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
           * [Eme et al., 2017. Archaea and the origin of eukaryotes](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Eme-2017-nrmicro.2017.133.pdf)
 
 * April 2. Eukaryogenesis.
-   * Primar
+   * Primary
       * [Imachi et al., 2020. Nature. 577:519-525.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2020-imachi-asgard-cultivation.pdf)
-      * [Rodrigues-Oliveria et al., 2022. ](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2022-Rodrigues-Oliveira.pdf)
+      * [Rodrigues-Oliveria et al., 2022. Nature.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2022-Rodrigues-Oliveira.pdf)
+      * [Kay et al., 2025. Dated gene duplications elucidate the evolutionary assembly of eukaryotes. Nature.](https://www.nature.com/articles/s41586-025-09808-z)
    * Review:
-     * [Vosseberg et al., 2024. The emerging view on the origin and early evolution of eukaryotic cells. Nature, 633:295–305.]()
+     * [Vosseberg et al., 2024. The emerging view on the origin and early evolution of eukaryotic cells. Nature, 633:295–305.](https://github.com/amyschmid/Bio522S/blob/master/eukaryo/2024-Vosseberg-eukaryogenesis-review.pdf)
      * [Lopez-Garcia and Moiera, 2015. Open questions on the origin of eukaryotes. Trends in Ecology and Evolution. 30(11):697-708.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2015-Lopez-garcia-openQs-TrendsEcolEvol.pdf)
 
      * Supplemental:
