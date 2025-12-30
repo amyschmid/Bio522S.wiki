@@ -17,7 +17,7 @@
 * January 26. Prebiotic chemistry: Experimental synthesis.
      * Primary: 
         * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
-        * [Parker et al., 2011. Primordial synthesis of amines and amino acids in a 1958 Miller H2S-rich spark discharge experiment. PNAS, 108(14):5526-5531.]()
+        * [Parker et al., 2011. Primordial synthesis of amines and amino acids in a 1958 Miller H2S-rich spark discharge experiment. PNAS, 108(14):5526-5531.](https://github.com/amyschmid/Bio522S/blob/master/experimental_synth/2011-parker-H2S-spark.pdf)
      * Review: 
         * [Lane, Nick. The Vital Question. Energy, Evolution and the Origins of Complex Life. Norton Press. 2015. Chapter 3 pg 89-103.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/LaneVitalQ-ch3.pdf)
         * [Harold, Franklin. In Search of Cell History. University of Chicago Press. Chapter 10. pg. 164-175.](https://github.com/amyschmid/Spring2023-Bio522S/blob/master/HaroldCellHistoryCh10.pdf)
