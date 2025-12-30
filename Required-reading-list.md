@@ -62,9 +62,8 @@ _Virtual class. 3:30-5:30pm_
 
 * February 26. LUCA.
      * Primary:
-          * [Moody et al., 2024. The nature of the last universal common ancestor and its impact on the early Earth system. Nature Ecology and Evolution. 8:1654-1666.]()
+          * [Moody et al., 2024. The nature of the last universal common ancestor and its impact on the early Earth system. Nature Ecology and Evolution. 8:1654-1666.](https://github.com/amyschmid/Bio522S/blob/master/LUCA/2024-Moody-LUCA-acetogen.pdf)
           * [Weiss et al., 2016a. The physiology and habitat of the last universal common ancestor. Nature Micro, 1. DOI:10.1038/NMICROBIOL.201.116.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/phys_LUCA_martin_nmicrobiol2016116.pdf)
-          * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
      * Review:
          * [Martin et al., 2016. Physiology, phylogeny, and LUCA. Microbial Cell, 13(12):582-586.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/martin_microbialcell.pdf)
          * [Gogarten and Deamer, 2016. Is LUCA a thermophilic progenote? Nature Microbiology 1, DOI:10.1038/NMICROBIOL.2016.229](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gogarten_Deamer_progenoteargument_nmicrobiol2016229.pdf)
@@ -89,6 +88,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 * March 26. Rooting the tree of life.
      * Primary:
           * [Raymann et al., 2015. The two-domain tree of life is linked to a new root for the _Archaea_. PNAS, 112(21):6670-6675.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gribaldo_twodomaintree.pdf)
+          * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
      * Review:
           * [Williams et al., 2013. An archaeal origin of eukaryotes supports only two primary domains of life. Nature, 504:2312-236.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/williams-2-domaintree.pdf)
           * [Eme et al., 2017. Archaea and the origin of eukaryotes](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Eme-2017-nrmicro.2017.133.pdf)
