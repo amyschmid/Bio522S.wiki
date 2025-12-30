@@ -40,7 +40,7 @@ triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2
           * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
           * [Fine and Perlman, 2023. On the origin of life: an RNA-focused synthesis
 and narrative]()
-         [//]: # * [Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf)"
+[//]: # * [Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf)
 
 * February 19. Metabolism first hypothesis. 
 _Virtual class. 3:30-5:30pm_
