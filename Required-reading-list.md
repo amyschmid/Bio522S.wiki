@@ -1,10 +1,10 @@
 # These papers are required reading prior to each topic course period.
 
-* January 15. Defining life
+* January 07. Defining life
      * [Koshland 2002. "The seven pillars of life." Science Vol 295, pg. 2215-16](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Koshland_2002.pdf)
      * [Sagan, C. 2010. "Definitions of life". In The Nature of Life, ed. M.A. Bedau and C.E. Cleland. pg. 303-306. Cambridge University Press, Boston, MA.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Sagan_chapter.pdf)
 
-* January 22. Signs of life: from the early Earth to the first biosignatures.
+* January 12. Signs of life: from the early Earth to the first biosignatures.
  _Short virtual discussion 5:30-6pm_
      * Primary: 
           * [Oparin 1924. "The Origin of Life", translation by Anne Synge](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/AI-Oparin-1924The-Origin-of-Life.pdf)
@@ -14,7 +14,7 @@
           * [Young Sun, Early Earth, Chapter 3](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2011-Lopez-Garcia-book-chapter3.pdf)
           
 
-* January 29 . Prebiotic chemistry: Experimental synthesis.
+* January 26. Prebiotic chemistry: Experimental synthesis.
      * Primary: 
         * [Miller. 1953. Science, 117:528-529.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/miller_1953.pdf)
      * Review: 
@@ -30,16 +30,17 @@
         * [Blackmond. 2019. The origin of homochirality. Cold Spring Harbor Perspectives in Biology. 11:a032540](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2019-blackmond-homochirality.pdf)
         * [Hazen, Robert. 2005. Genesis: The Scientific Quest For Life's Origin. Chapter 13, pg 167-174.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/HazenGenesisCh13.pdf)"
 
-* _February 5. No class. Prof Schmid out in the field._
 
-* February 12. RNA world and protocells.
+* February 02. RNA world and protocells.
      * Primary:
           * [Attwater et al., 2018. Ribozyme-catalysed RNA synthesis using
 triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Attwater-2018-RNAsynth.pdf)
      * Review:
           * [Mansey et al., 2008. Template-directed synthesis of a genetic polymer in a model protocell. Nature, 454:122-126](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mansy_nature07018.pdf)
           * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
-          * [Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf)
+          * [Fine and Perlman, 2023. On the origin of life: an RNA-focused synthesis
+and narrative]()
+         #"* [Joyce, 2002. The antiquity of RNA-based evolution. Nature, 418:214-221.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Joyce_RNAworld_2002.pdf)"
 
 * February 19. Metabolism first hypothesis. 
 _Virtual class. 3:30-5:30pm_
