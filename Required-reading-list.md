@@ -94,11 +94,11 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
           * [Eme et al., 2017. Archaea and the origin of eukaryotes](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Eme-2017-nrmicro.2017.133.pdf)
 
 * April 2. Eukaryogenesis.
-   * Primary:
+   * Primar
       * [Imachi et al., 2020. Nature. 577:519-525.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2020-imachi-asgard-cultivation.pdf)
       * [Rodrigues-Oliveria et al., 2022. ](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2022-Rodrigues-Oliveira.pdf)
    * Review:
-     * [Poole and Gibraldo, 2014. Eukaryotic Origins: How and when was the mitochondrion acquired? Cold Spring Harbor Perspectives in Biology, 6(12):a015990](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Poole_Gibraldo_Cold%20Spring%20Harb%20Perspect%20Biol-2014-Poole-.pdf)
+     * [Vosseberg et al., 2024. The emerging view on the origin and early evolution of eukaryotic cells. Nature, 633:295–305.]()
      * [Lopez-Garcia and Moiera, 2015. Open questions on the origin of eukaryotes. Trends in Ecology and Evolution. 30(11):697-708.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2015-Lopez-garcia-openQs-TrendsEcolEvol.pdf)
 
      * Supplemental:
