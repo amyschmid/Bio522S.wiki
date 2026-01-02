@@ -122,7 +122,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
         * [Lombard et al., 2012. Nature Reviews Microbiology. 10:507–515](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/lipid_divide/2012-Lombard-lipid-review.pdf)
 
 * April 6. Extremophiles.
-     * [Belilla et al., 2019. Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat Ecol Evol. 3(11):1552-1561]()
+     * [Belilla et al., 2019. Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat Ecol Evol. 3(11):1552-1561](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/2019-belilla-polyextreme-dallol.pdf)
      * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
      * [Schmid et al., 2020. Cell Snapshot: Extremophiles](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2020-Schmid-Cell-snapshot.pdf)
 
