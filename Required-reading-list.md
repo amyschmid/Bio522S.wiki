@@ -104,7 +104,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
    * Review:
      * [Vosseberg et al., 2024. The emerging view on the origin and early evolution of eukaryotic cells. Nature, 633:295–305.](https://github.com/amyschmid/Bio522S/blob/master/eukaryo/2024-Vosseberg-eukaryogenesis-review.pdf)
      * [ScienceNews popular press article about the past decade on Asgard archaeal research](https://www.sciencenews.org/article/cells-origin-of-life-asgard-archaea)
-     * [Lopez-Garcia and Moiera, 2015. Open questions on the origin of eukaryotes. Trends in Ecology and Evolution. 30(11):697-708.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2015-Lopez-garcia-openQs-TrendsEcolEvol.pdf)
+[//]:  "* [Lopez-Garcia and Moiera, 2015. Open questions on the origin of eukaryotes. Trends in Ecology and Evolution. 30(11):697-708.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2015-Lopez-garcia-openQs-TrendsEcolEvol.pdf)"
 
      * Supplemental:
         * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
