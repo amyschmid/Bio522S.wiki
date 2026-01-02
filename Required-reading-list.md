@@ -104,12 +104,14 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
    * Review:
      * [Vosseberg et al., 2024. The emerging view on the origin and early evolution of eukaryotic cells. Nature, 633:295–305.](https://github.com/amyschmid/Bio522S/blob/master/eukaryo/2024-Vosseberg-eukaryogenesis-review.pdf)
      * [ScienceNews popular press article about the past decade on Asgard archaeal research](https://www.sciencenews.org/article/cells-origin-of-life-asgard-archaea)
-[//]: # "* [Lopez-Garcia and Moiera, 2015. Open questions on the origin of eukaryotes. Trends in Ecology and Evolution. 30(11):697-708.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2015-Lopez-garcia-openQs-TrendsEcolEvol.pdf)"
+     * [Lopez-Garcia and Moiera, 2015. Open questions on the origin of eukaryotes. Trends in Ecology and Evolution. 30(11):697-708.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2015-Lopez-garcia-openQs-TrendsEcolEvol.pdf)
+   
 
      * Supplemental:
         * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
         * [Gray, 2017. Lynn Margulis and the endosymbiont hypothesis: 50 years later. Mol Biol Cell, 28:1285-1287.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mol.%20Biol.%20Cell-2017-Gray-1285-7.pdf)
         * [Imachi et al preprint about culturing Hodarchaeales](https://www.biorxiv.org/content/10.1101/2025.02.26.640444v1)
+        * [Baum and Spang, 2023. On the origin of the nucleus]()
 
 * March 30. The problem of the "lipid divide".
      * Primary: 
