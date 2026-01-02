@@ -115,7 +115,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 
 * March 30. The problem of the "lipid divide".
      * Primary: 
-        * [Boukhtaber et al., 2025. Discovering Hidden Archaeal and Bacterial Lipid Producers in a Euxinic Marine System. Environ Micro. 27(3):e70054.](https://github.com/amyschmid/Bio522S/blob/master/lipid_divide/2025-Boukhchtaber-black-sea-lipids.pdf)
+        * [Boukchtaber et al., 2025. Discovering Hidden Archaeal and Bacterial Lipid Producers in a Euxinic Marine System. Environ Micro. 27(3):e70054.](https://github.com/amyschmid/Bio522S/blob/master/lipid_divide/2025-Boukhchtaber-black-sea-lipids.pdf)
         * [Villanueva et al., 2021. Bridging the membrane lipid divide: bacteria of the FCB group superphylum have the potential to synthesize archaeal ether lipids. ISME Journal. 15:168-182](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/2021-villanueva-bridging-divide.pdf)
         * [Caforio et al., 2018. PNAS. 115(14):3704-3709](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/Caforio-colihybrid-2018-PNAS.pdf)
      * Review:
