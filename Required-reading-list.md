@@ -111,7 +111,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
         * [Sagan, 1967. On the origin of mitosing cells. Journal of Theoretical Biology, 14:225-274.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/sagan_1967.pdf)
         * [Gray, 2017. Lynn Margulis and the endosymbiont hypothesis: 50 years later. Mol Biol Cell, 28:1285-1287.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mol.%20Biol.%20Cell-2017-Gray-1285-7.pdf)
         * [Imachi et al preprint about culturing Hodarchaeales](https://www.biorxiv.org/content/10.1101/2025.02.26.640444v1)
-        * [Baum and Spang, 2023. On the origin of the nucleus]()
+        * [Baum and Spang, 2023. On the origin of the nucleus. Micro and Mol Biol Rev. DOI:10.1128/mmbr.00186-21](https://github.com/amyschmid/Bio522S/blob/master/eukaryo/2023-Baum-nuclear-origin.pdf)
 
 * March 30. The problem of the "lipid divide".
      * Primary: 
