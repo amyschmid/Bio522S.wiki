@@ -131,8 +131,16 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 
 
 * April 13. Astrobiology.  
+   * Types of organisms that could inhabit Mars-like conditions:
      * [Schreder-Gomes et al., 2022. 830-million-year-old microorganisms in primary fluid inclusions
 in halite.](https://github.com/amyschmid/Bio522S/blob/master/astrobiology/2022-Schrader-Gomes-830MYA.pdf)
      * [Wood et al., 2024. Active microbiota persist in dry permafrost and active
 layer from Elephant Head, Antarctica. ISME J. 4(1):1–13](https://github.com/amyschmid/Bio522S/blob/master/astrobiology/2024-Wood-Antarctica-ElephantHead.pdf)
+   * Habitable zones in the universe
+     * Review: how do scientists look for habitable worlds? 
+        * [Lineweaver and Aditya, 2012. Ann. Rev. Earth and Planetary Sci. 40:597-623]()
+     * Case study: Signs of life? Detection of DMS on K-218-b.
+        * [Press announcement on BBC](https://www.youtube.com/watch?v=HjWwTw-zEIM) 
+        * [New data for DMS](https://arxiv.org/abs/2504.12267)
+        * [Astronomers are sketical](https://www.astronomy.com/science/k2-18-b-could-have-dimethyl-sulfide-in-its-air-but-is-it-a-sign-of-life/)
      
