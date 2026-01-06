@@ -129,7 +129,8 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 
 
 * April 13. Astrobiology.  
-     * [Vreeland et al., 2000. Isolation of a 250 million-year-old halotolerant bacterium from a primary salt crystal. Nature 407:897-900]()
+     * [Schreder-Gomes et al., 2022. 830-million-year-old microorganisms in primary fluid inclusions
+in halite.]()
      * [Wood et al., 2024. Active microbiota persist in dry permafrost and active
 layer from Elephant Head, Antarctica. ISME J. 4(1):1–13](https://github.com/amyschmid/Bio522S/blob/master/astrobiology/2024-Wood-Antarctica-ElephantHead.pdf)
      
