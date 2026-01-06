@@ -15,18 +15,14 @@
 * Take breaks when you need to
 * Pick one of the following discussion questions from your classmates (start with the suggested supplementary papers, and work from there...):
 
-1. What is known now about the atmosphere of the early earth? How do scientists know? How does this atmosphere compare with the one Miller and Urey used in their experiment? _Trail et al., 2011; Chyba, 2005; Tian et al., 2005_
-2. What do we know today about energy sources on the early earth (lightening, UV, etc?)? Were they frequent and powerful enough to fuel the production of organic molecules like in the Miller-Urey experiment (a whole week of continuous lightening?) _Johnson, 2008 and references therein_
-3. What molecules did the Miller-Urey experiment produce? How much? What were the chemical reactions? _Criado-Reyes et al., 2021; Parker et al., 2011_
-4. Lane contends that early life was wasteful with energy. What about today's life? Can they recycle nutrients or electrons ("syntrophy")? _Glass et al., 2023; Morris et al., 2013_
-5. There was no O2 in the early atmosphere. How did life survive? How does it survive today without oxygen? _Glass et al., 2023; Koshefi et al., 2001; Gwynne, 2013._
+
 
 ## 4:20-4:30 - break
 
 ## 4:30-5:00 - Report back.
 
-## 5:00 - 5:20 - Whole class discussion (Lane and Harold)
-* Both Lane and Harold present different scenarios for life's origins: Surface (clays or surface pools with UV or lightening) vs subsurface (hydrothermal vents), metabolism vs RNA. Based on today's readings, which is more convincing to you and why (or a combination of both)? What new information do you need to be convinced?
+## 5:00 - 5:20 - Whole class discussion (Harold)
+
 
 ## 5:20 - 5:35 wrap up, preview for next class
 
