@@ -128,7 +128,6 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
     * Review:
       * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
       * [Schmid et al., 2020. Cell Snapshot: Extremophiles](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/2020-Cell-shapshot.pdf)
-      * [Webb and DiRuggiero, 2013. Radiation Resistance in Extremophiles: Fending Off Multiple Attacks. In Polyextremophiles. Ed, Seckbach, Oren, Stan-Lotter. Springer Press, London.](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/Polyextremophiles_ebook.pdf)
       * [Popular press article about DiRuggiero's work in the Atacama Desert](https://massivesci.com/articles/microbes-desert-extremophiles-atacama-rocks-gypsum-mars/)
 
 
