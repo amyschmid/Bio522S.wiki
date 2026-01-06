@@ -11,9 +11,9 @@
 ## 3:05-3:35 - Short introductory presentation. [slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/ExperSynthIntroS25.pptx)
 
 ## 3:35 - 4:20 - Research with a partner, then report back to the group.
-* Split into teams of 2, with each team researching to find (a) more modern versions and follow-ups of the Miller-Urey experiment; (b) answers to questions about the Hazen and Lane readings. 
+* Split into teams of 2, with each team researching to find .....
 * Take breaks when you need to
-* Pick one of the following discussion questions from your classmates (start with the suggested supplementary papers, and work from there...):
+* Pick one of the following discussion questions from your classmates (start with supplementary papers, and work from there...):
 
 
 
