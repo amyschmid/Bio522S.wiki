@@ -125,7 +125,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
      * [Belilla et al., 2019. Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat Ecol Evol. 3(11):1552-1561](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/2019-belilla-polyextreme-dallol.pdf)
      * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
      * [Schmid et al., 2020. Cell Snapshot: Extremophiles](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/2020-Cell-shapshot.pdf)
-     * [Webb and DiRuggiero, 2013. Radiation Resistance in Extremophiles: Fending Off Multiple Attacks. In Polyextremophiles. Ed, Seckbach, Oren, Stan-Lotter. Springer Press, London.]()
+     * [Webb and DiRuggiero, 2013. Radiation Resistance in Extremophiles: Fending Off Multiple Attacks. In Polyextremophiles. Ed, Seckbach, Oren, Stan-Lotter. Springer Press, London.](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/Polyextremophiles_ebook.pdf)
 
 
 * April 13. Astrobiology.  
