@@ -34,13 +34,8 @@
 # Prof Schmid's notes
 (papers referenced below by author, date are provided in the supplementary reading list by date-author).
 ## Research in pairs
-* Q1. The early atmosphere was likely oxic, not reducing, rich in CO2 and SO2-. The evidence for this is in the oxidation state of chromium in ancient zircons from the late Hadeaeon era (Trail et al., 2011). The timing of the appearance of water and change in temperatures are inconsistent with a reducing atmosphere (Chyba 2011). A more recent paper suggested temporary reductions in the atmosphere by offgassing of H2 from volcanic activity and meteor bombardments (Zahnle et al., 2020). 
-
-* Q2. According to Lane (chapters from required reading for today), lightening was not frequent enough to provide energy for prebiotic chemical synthesis, and UV was too harmful to these newly formed molecules. Although HCN was present on early earth, it was too dilute on the surface to have made an effective contribution to prebiotic chemical synthesis. In contrast, Johnson (2008) suggests that lightening is more frequent and concentrated in volcanic eruptions. H2S, CH4, and increased local HCN concentrations could serve as precursors for prebiotic organic molecules. However, the success of this environment for generating organic molecules depends on a reducing atmosphere, which has been called into question (see Q1).
-
-* Q3. Archived original samples from the Miller-Urey experiment were analyzed by mass spectrometry and liquid chromatography (). They found 23 amino acids and 4 amine compounds, with an enrichment for glycine, alanine and homocysteine. Creyado-Reyes (2021) hypothesized that the borosilicate glass in the reaction vessel used for the Miller-Urey experiment could have contributed to the synthesis of organic molecules. They found that borosilicate containers promoted increased formation of amino acids and other prebiotic molecules compared to teflon control vessels. Because silica clay is common in the crust of earth, it could have contributed to prebiotic synthesis (or, alternatively, the borosilicate glass could have led to artefacts in the Miller-Urey experiment).
-
-* Q4. Life gradually evolved to conduct more efficient energy transfers over time. For example, the Q (quinone) pool may have changed its redox state as the anaerobic atmosphere changed upon oxygen buildup, allowing it to be used in funneling electrons to oxygen as a terminal electron acceptor (Glass et al., 2023). Syntrophy is another way to recycle electrons - a tight metabolic relationship between two organisms (for example, between sulfur reducing bacteria and methanogenic archaea) in which one uses the metabolic by products of the other as a nutrient source and vice versa (Morris, 2013). 
-
-* Q5. Microorganisms today can subsist anaerobically using various terminal electron acceptors such as metals (Fe, Kashefi et al., 2001). FeS clusters are often used as co-factors in anerobic respiratory complexes (Glass et al., 2023). Many proteins in the electron transport chain that funnels electrons to oxygen appear to have evolved from anaerobic respiratory complexes (Glass et al., 2023). 
-## Whole class discussion
+* Q1. 
+* Q2.
+* Q3.
+* Q4.
+* Q5.
