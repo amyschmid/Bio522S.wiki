@@ -1,4 +1,4 @@
-## On zoom today: https://duke.zoom.us/j/98765331248?pwd=0zKEquHzxPpGthOuo2JG26XgaxbsGf.1
+
 ## Big picture questions
 * What does the metabolism first hypothesis have to say about the origin of the first cells from simple organic building blocks?
 * How was a geothermal energy flow converted into biological energy and the first cells?
