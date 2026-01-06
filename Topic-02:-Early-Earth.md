@@ -1,5 +1,5 @@
 # Topic 02: Signs of life: from the early earth to the first biosignatures
-Zoom link: https://duke.zoom.us/j/98765331248?pwd=0zKEquHzxPpGthOuo2JG26XgaxbsGf.1
+
 
 ## Big-picture questions
 
