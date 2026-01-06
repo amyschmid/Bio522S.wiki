@@ -139,7 +139,7 @@ in halite.](https://github.com/amyschmid/Bio522S/blob/master/astrobiology/2022-S
 layer from Elephant Head, Antarctica. ISME J. 4(1):1–13](https://github.com/amyschmid/Bio522S/blob/master/astrobiology/2024-Wood-Antarctica-ElephantHead.pdf)
    * Habitable zones in the universe
      * Review: how do scientists look for habitable worlds? 
-        * [Lineweaver and Aditya, 2012. Ann. Rev. Earth and Planetary Sci. 40:597-623]()
+        * [PBS NOVA: Finding Life Beyond Earth](https://www.pbs.org/wgbh/nova/video/finding-life-beyond-earth/)
      * Case study: Signs of life? Detection of DMS on K-218-b.
         * [Press announcement on BBC](https://www.youtube.com/watch?v=HjWwTw-zEIM) 
         * [New data for DMS](https://arxiv.org/abs/2504.12267)
