@@ -124,7 +124,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 * April 6. Extremophiles.
     * Primary:
       * [Belilla et al., 2019. Hyperdiverse archaea near life limits at the polyextreme geothermal Dallol area. Nat Ecol Evol. 3(11):1552-1561](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/2019-belilla-polyextreme-dallol.pdf)
-      * [Huang et al., 2020. Mechanism of water extraction from gypsum rock bydesert colonizing microorganisms. PNAS. 117(20):10681–10687]()
+      * [Huang et al., 2020. Mechanism of water extraction from gypsum rock bydesert colonizing microorganisms. PNAS. 117(20):10681–10687](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/2020-huang-et-al-mechanism-of-water-extraction-from-gypsum-rock-by-desert-colonizing-microorganisms.pdf)
     * Review:
       * [Rothschild and Mancinelli, 2001. Life in extreme environments. Nature, 409:1092-1101.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Life%20Extreme%20Env%2C%20Rothschild%2C%20Nature%202001.pdf)
       * [Schmid et al., 2020. Cell Snapshot: Extremophiles](https://github.com/amyschmid/Bio522S/blob/master/extremophiles/2020-Cell-shapshot.pdf)
