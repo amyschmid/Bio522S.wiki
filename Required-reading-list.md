@@ -41,6 +41,7 @@ to a multiple replicator network. Nature Communications, 13:1460.](https://githu
           * [Gilbert, 1986. The RNA World. Nature, 319:618.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Gilbert_RNAworld.pdf)
           * [Fine and Pearlman, 2023. On the origin of life: an RNA-focused synthesis
 and narrative. RNA, 29:1085–1098.](https://github.com/amyschmid/Bio522S/blob/master/RNA_world/2023-Fine-Perlman-RNAworld-review.pdf)
+          * [Szostak iBiology lecture](https://www.youtube.com/watch?v=PqPGOhXoprU)
 
 [//]: # "* [Mansey et al., 2008. Template-directed synthesis of a genetic polymer in a model protocell. Nature, 454:122-126](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Mansy_nature07018.pdf)"
 [//]: #  "* [Attwater et al., 2018. Ribozyme-catalysed RNA synthesis using
