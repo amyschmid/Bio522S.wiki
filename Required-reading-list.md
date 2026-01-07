@@ -89,7 +89,7 @@ kingdoms. PNAS, 74(11):5088-5090.](https://github.com/amyschmid/Fall2019-Bio522S
 
 * March 16. Rooting the tree of life.
      * Primary:
-          * [Williams et al., 2020. Phylogenomics provides robust support for a two-domains tree of life. Nature Ecology and Evolution. 4, pages138–147]()
+          * [Williams et al., 2020. Phylogenomics provides robust support for a two-domains tree of life. Nature Ecology and Evolution. 4, pages138–147](https://github.com/amyschmid/Bio522S/blob/master/Rooting_tree/2020-Williams-phylogenomics-2tree.pdf)
           * [Zaremba-Niedzwiedzka, Caceres, Saw, et al., 2017. Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature. 541:353-358.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Zaremba-Niedzwiedzka_nature21031.pdf)
      * Review:
           * [Eme and Tamarit. 2024. Microbial Diversity and Open Questions about the Deep Tree of Life. Genome Biology and Evolution. 16:4.](https://github.com/amyschmid/Bio522S/blob/master/Rooting_tree/2024-Eme-Tamarit-ToL.pdf)
