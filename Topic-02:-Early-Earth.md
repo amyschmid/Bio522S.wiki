@@ -10,7 +10,7 @@
 
 
 ## Discussion agenda
-### 3:05-3:45 - Announcements, Introductory presentation (slides available [here](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/2025-earlyearth_intro.pptx))
+### 3:05-3:45 - Announcements, Introductory presentation (slides available [here](https://github.com/amyschmid/Bio522S/blob/master/2026-earlyearth_intro.pptx))
 ### 3:45 - 4:10 - Break into groups of 3. Briefly share and discuss about your thoughts and impressions on the papers you read.
 ### 4:10-4:20 - Break
 ### 4:20-5:10 - Just-in-time research
