@@ -25,6 +25,7 @@
 * Add to your paper 1-2 new questions your partner asked you that you hadn't thought of yet. 
 * Copy your notes and short paragraph into an email to Prof Schmid by 11:59pm tonight. That's ok if it's a rough draft. This paragraph will be part of your in-class discussion points.
 
-### 5:30-5:30 Wrap up and get ready for next week
+### 5:30-5:35 Wrap up and get ready for next week
 
-### If you have time on your own - Using the literature, try to answer your partner's follow-up question. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 5 points participation extra credit if you add a short (3-5 sentences) synopsis of what you found to your in-class paper.
+### Extra credit
+#### If you have time on your own - Using the literature, try to answer your partner's follow-up question. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 5 points participation extra credit if you add a short (3-5 sentences) synopsis of what you found to your in-class paper.
