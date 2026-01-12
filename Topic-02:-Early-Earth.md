@@ -18,13 +18,13 @@
 * What was your process (where did you look? what were your search terms?)
 * What papers / sites did you find? (paper doi number)
 * Briefly read the paper(s). Write (by hand or on the computer) a short paragraph synthesizing what you learned from these resources. Think about why you are convinced, or why not.
-* Copy your notes and short paragraph into an email to Prof Schmid (to include in "supplementary reading" to build the paper repository). That's ok if it's a rough draft. This paragraph will be part of your in-class discussion points.
 
 ### 5:10-5:30 - Teach a partner 
 * Find another student who picked a different question than you did. 
 * Teach them what you found, then trade (5 min for presentation, 5 minutes for follow-up questions each). Synthesize the main take-home message and provide evidence to support that message. 
 * Add to your paper 1-2 new questions your partner asked you that you hadn't thought of yet. 
+* Copy your notes and short paragraph into an email to Prof Schmid by 11:59pm tonight. That's ok if it's a rough draft. This paragraph will be part of your in-class discussion points.
 
 ### 5:30-5:30 Wrap up and get ready for next week
 
-### If you have time on your own - Choose one of your submitted discussion questions and try to use the literature to answer it. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 5 points participation extra credit if you send Prof Schmid an email with a short (3-5 sentence) synopsis of what you found by 6pm tonight.
+### If you have time on your own - Using the literature, try to answer your partner's follow-up question. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 5 points participation extra credit if you add a short (3-5 sentences) synopsis of what you found to your in-class paper.
