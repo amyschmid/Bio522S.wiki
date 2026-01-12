@@ -12,7 +12,7 @@
 ## Discussion agenda
 ### 3:05-3:45 - Announcements, Introductory presentation (slides available [here](https://github.com/amyschmid/Bio522S/blob/master/2026-earlyearth_intro.pptx))
 ### 3:45 - 4:00 - Q&A and Sharing
-#### Break into groups of 3. Briefly share and discuss about your thoughts and impressions on the papers you read. Any common questions / clarifications in your group that weren't covered in the intro presentation? Feel free to raise your hand to ask the group.
+#### Break into groups of 3. Briefly share and discuss about your thoughts and impressions on the papers you read. Any common questions / clarifications in your group that weren't covered in the intro presentation? Feel free to raise your hand to ask the instructor & larger group.
 ### 4:00-4:10 - Break
 ### 4:10-5:00 - Just-in-time research
 #### On your own, pick one of the big questions for today and try to answer it. Feel free to use the supplementary reading list and search in PubMed (or other reputable biomedical research database) for peer reviewed primary research papers.
