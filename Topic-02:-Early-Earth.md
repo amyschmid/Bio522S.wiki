@@ -11,22 +11,23 @@
 
 ## Discussion agenda
 ### 3:05-3:45 - Announcements, Introductory presentation (slides available [here](https://github.com/amyschmid/Bio522S/blob/master/2026-earlyearth_intro.pptx))
-### 3:45 - 4:10 - Break into groups of 3. Briefly share and discuss about your thoughts and impressions on the papers you read.
-### 4:10-4:20 - Break
-### 4:20-5:10 - Just-in-time research
+### 3:45 - 4:00 - Q&A and Sharing
+#### Break into groups of 3. Briefly share and discuss about your thoughts and impressions on the papers you read. Any common questions / clarifications in your group? Feel free to raise your hand to ask the group.
+### 4:00-4:10 - Break
+### 4:10-5:00 - Just-in-time research
 #### On your own, pick one of the big questions for today and try to answer it. Feel free to use the supplementary reading list and search in PubMed (or other reputable biomedical research database) for peer reviewed primary research papers.
 #### Jot down notes (there is no wrong answer!): 
 * What was your process (where did you look? what were your search terms?)
 * What papers / sites did you find? (paper doi number)
 * Briefly read the paper(s). Write (by hand or on the computer) a short paragraph synthesizing what you learned from these resources. Think about why you are convinced, or why not.
 
-### 5:10-5:30 - Teach a partner 
+### 5:00-5:25 - Teach a partner 
 * Find another student who picked a different question than you did. 
 * Teach them what you found, then trade (5 min for presentation, 5 minutes for follow-up questions each). Synthesize the main take-home message and provide evidence to support that message. 
 * Add to your paper 1-2 new questions your partner asked you that you hadn't thought of yet. 
 * Copy your notes and short paragraph into an email to Prof Schmid by 11:59pm tonight. That's ok if it's a rough draft. This paragraph will be part of your in-class discussion points.
 
-### 5:30-5:35 Wrap up and get ready for next week
+### 5:25-5:35 Wrap up and get ready for next week
 
 ### Extra credit
 #### If you have time on your own - Using the literature, try to answer your partner's follow-up question. If you can't answer it, what specific pieces of information or data would you need to know? How would you find that information? 5 points participation extra credit if you add a short (3-5 sentences) synopsis of what you found to your in-class paper.
