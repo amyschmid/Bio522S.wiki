@@ -13,26 +13,13 @@
 
 ## 3:05-3:30 - Short introductory presentation. [slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/ExperSynthIntroS25.pptx)
 
-## 3:30 - 4:00 - Research with a partner, then report back to the group.
-* Split into teams of 2, with each team researching to find .....
-* Take breaks when you need to
-* Pick one of the following discussion questions from your classmates (start with supplementary papers, and work from there...):
+## 3:30 - 4:00 - Whole class discussion.
 
+## 4:00-4:05 - wrap up
 
+## Homework (or make-up if you missed due to power outage):
+* Pick one of the following discussion questions from your classmates, conduct research in the primary literature, and write a 1/2-pg response. Be sure to cite your sources in [APA style](https://apastyle.apa.org/style-grammar-guidelines/references/examples/journal-article-references):
 
-## 4:20-4:30 - break
-
-## 4:30-5:00 - Report back.
-
-## 5:00 - 5:20 - Whole class discussion (Harold)
-
-
-## 5:20 - 5:35 wrap up, preview for next class
-
-
-# Prof Schmid's notes
-(papers referenced below by author, date are provided in the supplementary reading list by date-author).
-## Research in pairs
 * Q1. 
 * Q2.
 * Q3.
