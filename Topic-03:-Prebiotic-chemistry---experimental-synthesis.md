@@ -1,7 +1,6 @@
 # Discussion agenda
 ## Announcements
-[//]: #
-"* Discussion leadership assignments have been posted on syllabus
+<!--* Discussion leadership assignments have been posted on syllabus-->
 * Let Prof Schmid know by end of class if this topic will also be your paper topic, or if you'll choose a different topic."
 
 ## Big picture questions
