@@ -11,7 +11,7 @@
 * What is the theoretical construct(s) for how life progressed from its simplest chemical building blocks?
 * What is the origin of the chiral bias of life's building blocks? 
 
-## 3:05-3:30 - Short introductory presentation. [slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/ExperSynthIntroS25.pptx)
+## 3:05-3:30 - Short introductory presentation. [slides]()
 
 ## 3:30 - 4:00 - Whole class discussion.
 
