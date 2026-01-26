@@ -26,3 +26,6 @@
 How does the current understanding of the composition of the early Earth affect your evaluation of the validity of the Miller-Urey experiment?
 
 * Q3. Dig deeper into the chemistry: what are the plausible prebiotic reactions that lead to amino acids from inorganic compounds, ions, and minerals? How do the starting materials affect the prebiotic output (nitrogen-rich vs sulfur-rich, etc)?
+
+* Q4: What was the overall contribution of volcanic activity (and compounds enriched in volcanoes such as HCN) to prebiotic chemistry? Was this sufficient (and consistent) energy input to support the first cells?
+
