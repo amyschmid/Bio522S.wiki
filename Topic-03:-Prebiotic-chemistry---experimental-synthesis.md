@@ -20,8 +20,9 @@
 ## Homework (or make-up if you missed due to power outage):
 * Pick one of the following discussion questions from your classmates, conduct research in the primary literature, and write a 1/2-pg response. Be sure to cite your sources in [APA style](https://apastyle.apa.org/style-grammar-guidelines/references/examples/journal-article-references):
 
-* Q1. 
-* Q2.
-* Q3.
-* Q4.
-* Q5.
+* Q1. Explain the currently favored (plausible) hypotheses for how biological molecules acquired their chiral bias (see slides from today for a list of hypotheses). Which of these are supported or refuted by recent discoveries (such as Asteroid Bennu and others)? Why?
+
+* Q2. What is the current hypothesis regarding the composition of the early Earth's atmosphere? What tools do scientists use to deduce this?
+How does the current understanding of the composition of the early Earth affect your evaluation of the validity of the Miller-Urey experiment?
+
+* Q3. Dig deeper into the chemistry: what are the plausible prebiotic reactions that lead to amino acids from inorganic compounds, ions, and minerals? How do the starting materials affect the prebiotic output (nitrogen-rich vs sulfur-rich, etc)?
