@@ -5,16 +5,17 @@
 
 ## Discussion agenda
 ### 3:05-3:15 - Reminders, clarifications about the draft due next week, Q&A
-### 3:15-3:40 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane. [link to slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/metabolism_first/2025-Metabolism%20First%20-%20Wiki.pptx)
-### 3:40-4:10 - Zoom with Dr. Nick Lane
+### 3:15-3:30 - Brief presentation about the tenets of metabolism first, Q&A to prepare to talk with Dr. Lane. [link to slides](https://github.com/amyschmid/Spring2025-Bio522S/blob/master/metabolism_first/2025-Metabolism%20First%20-%20Wiki.pptx)
+### 3:30-3:55 - Research on a question of your choice.
+    * Pick one of the ``big questions'' listed above, organized into groups of 3
+    * Look up papers in the Supplementary Reading and online to begin to engage with the question.
+### 3:55-4:05 - Break _please return promptly from break so we can begin the zoom on time!_
+### 4:10-4:40 - Zoom with Dr. Nick Lane
+### 4:40-5:00 - Discuss thoughts on the zoom call with your group, especially with respect to what relates to your chosen question. Continue research in pairs.
+### Regroup and share your findings with the class - choose one member to report out from the group.
+    * What did your group find in the literature that addressed the question?
+    * Reflect on how Dr Lane's talk and explanations related to the question.
+    * What additional questions does your group have? 
 
-#### Questions for today from student submitted questions - with Dr. Lane's answers in italicized text.
-
-### Follow-up discussion with Dr. Lane
-
-### 4:10-4:30 - Follow-up conversation, thoughts, and questions.
-#### Get into groups of 5 to discuss your thoughts from the discussion with Dr. Lane. Write 2-3 additional questions common amongst your group members.
-#### Regroup and discuss with the whole class - choose one member to state the common question(s).
-
-### 4:30-4:35 - Reminders and getting ready for next week
+### 5:30-5:35 - Prep for next week
 
