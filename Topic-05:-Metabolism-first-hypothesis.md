@@ -1,10 +1,10 @@
 
 ## Big picture questions
-* How does fluid flow through alkaline vents (serpentinization) result in their mineral composition, and how does this fluid flow provide continuous energy without dissipation?
+* What is serpentinization? In other words, what are the mechanisms by which fluid flow through alkaline vents result in their mineral composition, and how does this fluid flow provide continuous energy without dissipation?
 
-* How did such a leaky membrane support life and how did a less leaky membrane evolve to allow cells to leave the vent? What was the selective pressure? Related: Why do archaea have two different membrane chemistries if they evolved out of the same vent? 
+* How did such a leaky membrane support life and how did a less leaky membrane evolve to allow cells to leave the vent? What was the selective pressure? Related: Why do archaea vs bacteria have two different membrane chemistries if they evolved out of the same vent? 
 
-* Chemosynthesis and RNA have been posited as playing a role in the early origins in life, and both have evidence for arising naturally from abiotic means. Therefore, why does the literature seem to suggest a dichotomy between RNA world or metabolism first hypotheses? I find a combination of both processes developing simultaneously and complementarily more likely. And if their combination is likely, how did RNA and the other first biopolymers arise in the vent?
+* Chemosynthesis and RNA have been posited as playing a role in the early origins of life, and both have evidence for arising naturally from abiotic means. Therefore, why does the literature seem to suggest a dichotomy between RNA world or metabolism first hypotheses? A combination of both processes developing simultaneously and complementarily seems more likely. And if their combination is likely, how did RNA and the other first biopolymers arise in the vent?
 
 * What is the strongest evidence for the plausibility of the subsurface origin at hydrothermal vents vs a surface origin (at volcanoes or other surface sites)?
 
