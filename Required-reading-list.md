@@ -53,7 +53,7 @@ triplet building blocks. Elife 2018:7:e35255](https://github.com/amyschmid/Fall2
 * February 9. Metabolism first hypothesis. 
      * Primary:
           * [Kelley et al., 2001. An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 308 degrees N. Nature, 412:145-149.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/Kelley_2001_lostcity.pdf)
-          * [Herschy et al., 2014. An origin-of-life reactor to simulate alkaline hydrothermal vents. J Mol Evol. 79:213-227](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/origin%20of%20life%20reactor.pdf)
+          * [Herschy et al., 2014. An origin-of-life reactor to simulate alkaline hydrothermal vents. J Mol Evol. 79:213-227](https://github.com/amyschmid/Bio522S/blob/master/metabolism_first/origin%20of%20life%20reactor.pdf)
      * Review:
           * [Lane, Nick. The Vital Question. Energy, Evolution and the Origins of Complex Life. Norton Press. 2015. Chapter 3 pg 89-103.](https://github.com/amyschmid/Spring2023-Bio522S/raw/master/LaneVitalQ-ch3.pdf)
           * [Lane and Martin, 2012. The origin of membrane bioenergetics. Cell, 151:1406-1416.](https://github.com/amyschmid/Fall2019-Bio522S/raw/master/The%20Origin%20of%20Membrane%20Bioenergetics.pdf)
