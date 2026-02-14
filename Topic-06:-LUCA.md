@@ -1,7 +1,7 @@
 # Last Universal Common Ancestor (LUCA)
 ## Agenda
 ### 3:05-3:40 - Introduce papers + cover key material 
-[slides here](https://prodduke-my.sharepoint.com/:p:/g/personal/ab912_duke_edu/EcpTQsC7vuVGmhYfRT36gNcBjaxIXcqJfBt1OrvZ5AMFZw?e=mT9Z3O&CID=db4ef990-bcec-3611-3a7d-0bca75ad5ef1)
+[slides here](https://github.com/amyschmid/Bio522S/blob/master/2026-02-14-LUCA-slides.pptx)
 ### 3:40-3:45 - Introduce Discuss Key Questions for today
 * _LUCA as "half-alive"_: What is the evidence to support LUCA as a progenote dependent on its environment vs a complete prokaryote-like cell? 
 * Would you consider LUCA a singular organism or a consortium of organisms? What evidence supports one or the other? ​
