@@ -1,5 +1,5 @@
 # Last Universal Common Ancestor (LUCA)
-## Agenda - Arnav Barve and Vibhav Nandagiri discussion leaders
+## Agenda
 ### 3:05-3:30 - Introduce papers + cover key material 
 [slides here](https://prodduke-my.sharepoint.com/:p:/g/personal/ab912_duke_edu/EcpTQsC7vuVGmhYfRT36gNcBjaxIXcqJfBt1OrvZ5AMFZw?e=mT9Z3O&CID=db4ef990-bcec-3611-3a7d-0bca75ad5ef1)
 ### 3:30-3:50 - Discuss Key Questions
