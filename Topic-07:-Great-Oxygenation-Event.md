@@ -7,8 +7,8 @@ _slides [here](https://docs.google.com/presentation/d/1dwS4X8IOkXzmV8r7TPCimBQWs
 ### 3:45-4:00 - Presentation Q&A, Discussion Questions. Any extra time before break can go toward explaining the debate, starting in-class research
 ### 4:00-4:15 - break
 ### 4:15-4:55 In-class research
- * Side A: The rise in oxygen is the primary driving force for biological complexity/multicellularity
- * Side B: Other factors besides oxygen rise was the driving force for multicellularity
+ * Side A: Complex cells could have evolved without oxygen.
+ * Side B: Rising oxygen levels were the driving force for the evolution of cellular complexity
 ### 4:55-5:30 - Debate
  * Format
      * 5 minutes each opening arguments
