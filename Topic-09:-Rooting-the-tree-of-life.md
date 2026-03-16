@@ -1,6 +1,5 @@
-## Agenda
-### Introductory presentation: 3:05 - 3:30. 
-### Agenda - Stefan Golas and Kareena Sukhnanan as discussion leaders
+## Agenda - Stefan Golas and Kareena Sukhnanan as discussion leaders
+#### Introductory presentation: 3:05 - 3:30. 
 #### 3:05–3:40 — Introduction: Rooting the Tree of Life
  * 2-domain vs 3-domain debate, metagenomic assembly, phylogenetic methods (PhyML,
 IQ-TREE, RAxML), substitution models, long-branch attraction
@@ -27,30 +26,31 @@ Presentation Format (3 Slides Only)
      * Where does this organism sit in the archaeal tree of life?
  * Time: 5 minutes per group and 1-2 minutes for questions
  #### 5:20–5:35 — Wrap-up and Future Directions
-Papers
-Williams, T.A., Cox, C.J., Foster, P.G., Szöllősi, G.J. & Embley, T.M. (2020). Phylogenomics provides
+
+ ##### Papers for your research
+ * Williams, T.A., Cox, C.J., Foster, P.G., Szöllősi, G.J. & Embley, T.M. (2020). Phylogenomics provides
 robust support for a two-domains tree of life. Nature Ecology & Evolution, 4, 138–147.
 https://doi.org/10.1038/s41559-019-1040-x
-Zaremba-Niedzwiedzka, K., Caceres, E.F., Saw, J.H., Bäckström, D., Juzokaite, L., Vancaester, E., Seitz,
+ * Zaremba-Niedzwiedzka, K., Caceres, E.F., Saw, J.H., Bäckström, D., Juzokaite, L., Vancaester, E., Seitz,
 K.W., Anantharaman, K., Starnawski, P., Kjeldsen, K.U., Stott, M.B., Nunoura, T., Banfield, J.F., Schramm,
 A., Baker, B.J., Spang, A. & Ettema, T.J.G. (2017). Asgard archaea illuminate the origin of eukaryotic
 cellular complexity. Nature, 541, 353–358.
 https://doi.org/10.1038/nature21031
-Eme, L. & Tamarit, D. (2024). Microbial Diversity and Open Questions about the Deep Tree of Life.
+ * Eme, L. & Tamarit, D. (2024). Microbial Diversity and Open Questions about the Deep Tree of Life.
 Genome Biology and Evolution, 16(4), evae053.
 https://doi.org/10.1093/gbe/evae053
-Williams, T.A., Foster, P.G., Cox, C.J. & Embley, T.M. (2013). An archaeal origin of eukaryotes supports
+ * Williams, T.A., Foster, P.G., Cox, C.J. & Embley, T.M. (2013). An archaeal origin of eukaryotes supports
 only two primary domains of life. Nature, 504, 231–236.
 https://doi.org/10.1038/nature12779
-Sun, J., Evans, P.N., Gagen, E.J., Woodcroft, B.J., Hedlund, B.P., Rinke, C., Hugenholtz, P. & Zhou, Z.
+ * Sun, J., Evans, P.N., Gagen, E.J., Woodcroft, B.J., Hedlund, B.P., Rinke, C., Hugenholtz, P. & Zhou, Z.
 (2025). Deep origin of eukaryotes outside Heimdallarchaeia within Asgardarchaeota. Nature.
 https://www.nature.com/articles/s41586-025-08955-7
-Appler, K.E., Lingford, J.P., Gong, X., Panagiotou, K., Leão, P., Langwig, M.V., Greening, C., Ettema,
+ * Appler, K.E., Lingford, J.P., Gong, X., Panagiotou, K., Leão, P., Langwig, M.V., Greening, C., Ettema,
 T.J.G., De Anda, V. & Baker, B.J. (2026). Oxygen metabolism in descendants of the archaeal-eukaryotic
 ancestor. Nature.
 https://www.nature.com/articles/s41586-026-10128-z
 
-## Key questions for discussion with Prof Eme
+#### Key questions for discussion with Prof Eme
 1. What complications do you foresee with the 2-domain tree? 3-domain?
 2. What are the advantages for 2 vs 3 domain tree?
 3. What biases in analysis approach may lead to 2 vs 3 domain tree?
