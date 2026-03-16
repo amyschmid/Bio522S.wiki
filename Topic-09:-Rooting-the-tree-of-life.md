@@ -8,6 +8,12 @@ IQ-TREE, RAxML), substitution models, long-branch attraction
 #### 3:40–3:50 — Class Questions and Discussion
 #### 3:50–4:00 — Break
 #### 4:00-4:30 — Zoom Call with Prof. Laura Eme
+##### Key questions for discussion
+ * If phylogenomic analyses depend so much on which genes and models are used, how do we decide which signals reflect true evolutionary history versus methodological artifacts?
+ * How does the root of the tree of life change/impact our views on LUCA?
+ * If horizontal gene transfer is so common in microbes, does it even make sense to talk about a single Tree of Life or should we think of it more like a network?
+ * Do you think future discoveries of new archaeal or bacterial lineages are more likely to clarify the tree of life or make it even more complicated?
+
 #### 4:30–5:00 — Structural Comparison Activity
  * Pick an Asgard archaeal protein and its eukaryotic homologue from the table
  * Download structures from PDB, run structural alignment with US-align and other
@@ -50,10 +56,7 @@ T.J.G., De Anda, V. & Baker, B.J. (2026). Oxygen metabolism in descendants of th
 ancestor. Nature.
 https://www.nature.com/articles/s41586-026-10128-z
 
-#### Key questions for discussion with Prof Eme
-1. What complications do you foresee with the 2-domain tree? 3-domain?
-2. What are the advantages for 2 vs 3 domain tree?
-3. What biases in analysis approach may lead to 2 vs 3 domain tree?
+
 
 
 
