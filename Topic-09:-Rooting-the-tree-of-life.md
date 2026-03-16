@@ -3,7 +3,7 @@
 #### 3:05–3:40 — Introduction: Rooting the Tree of Life
  * 2-domain vs 3-domain debate, metagenomic assembly, phylogenetic methods (PhyML,
 IQ-TREE, RAxML), substitution models, long-branch attraction
- * Slides here []()
+ * [Slides here](https://github.com/amyschmid/Bio522S/blob/master/Slides-Rooting%20the%20Tree%20of%20Life.pdf)
  * Papers are available below and in the slides
 #### 3:40–3:50 — Class Questions and Discussion
 #### 3:50–4:00 — Break
