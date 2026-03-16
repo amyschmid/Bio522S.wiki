@@ -1,50 +1,61 @@
- ## Agenda
- ### Introductory presentation: 3:05 - 3:30. [Slides can be found here](https://docs.google.com/presentation/d/1jnmoWVHtpESPJcqRGpAvMg4HLaRUwpqCt2yCt-3ips8/edit?slide=id.g3428a0a5af5_0_71#slide=id.g3428a0a5af5_0_71)
- ### Debate Intro: 3:30 - 3:45
- ### Debate Prep: 3:45 - 4:30
- ### Break: 4:30 - 4:40
- ### Debate: 4:40 - 5:20
- ### 5 minute buffer period: 5:20 - 5:25
- ### Closing thoughts/Q&A: 5:25 - 5:35
+## Agenda
+### Introductory presentation: 3:05 - 3:30. 
+### Agenda - Stefan Golas and Kareena Sukhnanan as discussion leaders
+#### 3:05–3:40 — Introduction: Rooting the Tree of Life
+ * 2-domain vs 3-domain debate, metagenomic assembly, phylogenetic methods (PhyML,
+IQ-TREE, RAxML), substitution models, long-branch attraction
+ * Slides here []()
+ * Papers are available below and in the slides
+#### 3:40–3:50 — Class Questions and Discussion
+#### 3:50–4:00 — Break
+#### 4:00-4:30 — Zoom Call with Prof. Laura Eme
+#### 4:30–5:00 — Structural Comparison Activity
+ * Pick an Asgard archaeal protein and its eukaryotic homologue from the table
+ * Download structures from PDB, run structural alignment with US-align and other
+comparison tools
+ * Prepare a 3-slide mini presentation
+#### 5:00–5:20 — Presentations: Protein Homology Comparison
+Presentation Format (3 Slides Only)
+ * Slide 1: Structure Comparison
+     * What protein did you compare? Show the structural alignment.
+     * TM-score, RMSD, sequence identity — how similar are they?
+ * Slide 2: Functional Role
+     * What does this protein do in eukaryotes?
+     * What can we infer about its function in the Asgard archaeon?
+ * Slide 3: Evolutionary Significance
+     * What does this homology tell us about eukaryogenesis?
+     * Where does this organism sit in the archaeal tree of life?
+ * Time: 5 minutes per group and 1-2 minutes for questions
+ #### 5:20–5:35 — Wrap-up and Future Directions
+Papers
+Williams, T.A., Cox, C.J., Foster, P.G., Szöllősi, G.J. & Embley, T.M. (2020). Phylogenomics provides
+robust support for a two-domains tree of life. Nature Ecology & Evolution, 4, 138–147.
+https://doi.org/10.1038/s41559-019-1040-x
+Zaremba-Niedzwiedzka, K., Caceres, E.F., Saw, J.H., Bäckström, D., Juzokaite, L., Vancaester, E., Seitz,
+K.W., Anantharaman, K., Starnawski, P., Kjeldsen, K.U., Stott, M.B., Nunoura, T., Banfield, J.F., Schramm,
+A., Baker, B.J., Spang, A. & Ettema, T.J.G. (2017). Asgard archaea illuminate the origin of eukaryotic
+cellular complexity. Nature, 541, 353–358.
+https://doi.org/10.1038/nature21031
+Eme, L. & Tamarit, D. (2024). Microbial Diversity and Open Questions about the Deep Tree of Life.
+Genome Biology and Evolution, 16(4), evae053.
+https://doi.org/10.1093/gbe/evae053
+Williams, T.A., Foster, P.G., Cox, C.J. & Embley, T.M. (2013). An archaeal origin of eukaryotes supports
+only two primary domains of life. Nature, 504, 231–236.
+https://doi.org/10.1038/nature12779
+Sun, J., Evans, P.N., Gagen, E.J., Woodcroft, B.J., Hedlund, B.P., Rinke, C., Hugenholtz, P. & Zhou, Z.
+(2025). Deep origin of eukaryotes outside Heimdallarchaeia within Asgardarchaeota. Nature.
+https://www.nature.com/articles/s41586-025-08955-7
+Appler, K.E., Lingford, J.P., Gong, X., Panagiotou, K., Leão, P., Langwig, M.V., Greening, C., Ettema,
+T.J.G., De Anda, V. & Baker, B.J. (2026). Oxygen metabolism in descendants of the archaeal-eukaryotic
+ancestor. Nature.
+https://www.nature.com/articles/s41586-026-10128-z
 
-## Key questions for the debate
+## Key questions for discussion with Prof Eme
 1. What complications do you foresee with the 2-domain tree? 3-domain?
 2. What are the advantages for 2 vs 3 domain tree?
 3. What biases in analysis approach may lead to 2 vs 3 domain tree?
 
-## Debate structure 
- 1. Opening arguments - 7 minutes each
- 2. 3 minute break to prepare counterarguments
- 3. Counterarguments - 4 minutes each
- 4. 3 minute final statement preparation
- 5. Rebuttal/closing statements - 4 minutes each
 
-## Debate source articles
-_also posted on the course wiki_
-### 2-domain tree
-Eme et al., 2023 https://doi.org/10.1038/s41586-023-06186-2
-
-Spang et al., 2015 https://doi.org/10.1038/nature14447
-
-Guy et al., 21014 10.1101/cshperspect.a016022
-
-Ettema and Guy, 2011 https://doi.org/10.1016/j.tim.2011.09.002
-
-Williams et al., 2020 https://www.nature.com/articles/s41559-019-1040-x
-
-Doolittle, 2020 https://www.sciencedirect.com/science/article/pii/S0960982220300105
-
-
-### 3-domain tree
-Cunha et al., 2018 https://doi.org/10.1371/journal.pgen.1007215
-
-van der Gulik et al., 2017 https://doi.org/10.1186/s12862-017-1059-z
-
-Nasir et al., 2016 https://onlinelibrary.wiley.com/doi/10.1155/2016/1851865
-
-Koonin et al., 2020 https://www.nature.com/scitable/topicpage/the-two-empires-and-three-domains-of-14432998/
-
-Staley, 2017 https://pmc.ncbi.nlm.nih.gov/articles/PMC5493775/
 
 
 
