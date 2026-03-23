@@ -1,6 +1,12 @@
 ## Agenda - Eukaryogenesis
 ### Discussion leaders Husna Khan and Alec Vazquez-Kanhere
 
+### Big picture questions for today
+1.What is cellular complexity, and when did it begin in the evolution of eukaryotes?
+2. Did mitochondria create cellular complexity, or build on complexity that already existed?
+3.How did an archaeal cell transition into a compartmentalized eukaryotic cell (nucleus, membranes, organization)?
+4.Why did eukaryogenesis occur only once, despite widespread microbial interactions and symbiosis?
+
 #### 3:10-3:40-Zoom w/ Dr Lopez Garcia
 #### 3:40-3:50-Break
 #### 3:50-4:25-Eukaryogenesis introduction. [slides linked here](https://docs.google.com/presentation/d/1xLVMDL7y9VSs6OUQMV5P4_7_JOyit6rm3XHfV-Vcads/edit?slide=id.g3d1adcf55b8_0_530#slide=id.g3d1adcf55b8_0_530)
