@@ -13,7 +13,11 @@
 #### 4:25-4:30-Introduce Debate & split into teams
 #### 4:30-5:00-Research
 ##### Additional papers linked in the slides but also available in Supplementary Reading list
-#### 5:00-5:20-Class debates
-#### 5:20-5:35-Wrap up & prepare for next week
+#### 5:00-5:20-Research
+#### 5:20-5:35 - debate
+ * 2 min opening arguments
+ * 1 min rebuttals
+ * 2 min closing arguments
+#### 5:35-Wrap up & prepare for next week
 
 
