@@ -1,1 +1,13 @@
-## Agenda
+## Agenda - Eukaryogenesis
+### Discussion leaders Husna Khan and Alec Vazquez-Kanhere
+
+#### 3:10-3:40-Zoom w/ Dr Lopez Garcia
+#### 3:40-3:50-Break
+#### 3:50-4:25-Eukaryogenesis introduction (slides)[https://docs.google.com/presentation/d/1xLVMDL7y9VSs6OUQMV5P4_7_JOyit6rm3XHfV-Vcads/edit?slide=id.g3d1adcf55b8_0_530#slide=id.g3d1adcf55b8_0_530]
+#### 4:25-4:30-Introduce Debate & split into teams
+#### 4:30-5:00-Research
+##### Additional papers linked in the slides but also available in Supplementary Reading list
+#### 5:00-5:20-Class debates
+#### 5:20-5:35-Wrap up & prepare for next week
+
+
