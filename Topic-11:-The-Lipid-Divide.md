@@ -18,3 +18,5 @@ Explain your drawing, the hypothesis it represents, the evidence supporting it, 
      * Draw how you understand the relationship between Bacteria and Archaea membranes. Include any known exceptions (e.g., mixed-membrane organisms, engineered systems).
      * Based on current hypotheses, draw at least two competing models of early cellular membranes (e.g., no membrane, mixed membrane, or archaeal/bacterial-like membrane).
 
+### 5:15-5:35 - wrap up, prepare for next week
+
