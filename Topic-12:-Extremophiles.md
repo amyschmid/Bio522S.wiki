@@ -1,21 +1,17 @@
- ## Agenda
-### Introductory presentation: 3:05 - 3:30. [Slides can be found here](https://docs.google.com/presentation/d/1YFcxkfNhD2OlldjFtmdaMoSqcmfkwUoAraMiBOW9d7U/edit?slide=id.g34bba7bba5c_0_10#slide=id.g34bba7bba5c_0_10)
-### 3:05-3:25: Introductory Discussion + Paper Discussion
+ ## Agenda: Extremophiles
+### 3:05-3:45 – Intro Presentation
+ * Link to slides [here](https://docs.google.com/presentation/d/1G7-Jnj2tulohKeD4c6yMoYuWmsOIUuhxX-ZI89NAlc0/edit?slide=id.g3d3bf9ced0a_0_0#slide=id.g3d3bf9ced0a_0_0)
+### 3:45-3:55 – Break
+### 3:55-4:30 – Dr. Schmid expert talk and Q&A
+ * Are the limits of life (like extreme heat, acidity, or dryness) truly fixed by chemistry, or are they just the limits of what life on Earth has evolved to survive so far?
+ * What kinds of environmental pressures drove extremophiles to adapt to such extreme/toxic environments, and why might diversity actually be higher near the limits of habitability rather than lower?
+ * If microorganisms can access structurally bound water in minerals, does this fundamentally redefine what we mean by bioavailable water and what we consider "habitable" environments on other planets?
+ * Do polyextremophiles rely on separate adaptations for each stress, or a smaller set of general strategies that protect them against multiple extremes at once?
 
-### 3:25-3:55: Questions + Discussion (with Dr. Schmid) 
 
-### 3:55-4:00: Introducing group activity 
+### 4:30-5:10 – Research in groups: “Build your own Extremophile”
+ * Groups of 3-4 design a new organism that lives in a polyextreme environment of their choice, and diagram the mechanisms of adaptations their extremophile must have to survive in this environment.
+### 5:10-5:35 – Present polyextremophiles + their mechanisms to the class
 
-### 4:00-4:15 break (please fill out the course survey)
 
-### 4:15-5:00 research + preparation 
-_paper links below, also posted on the course wiki supplementental reading_
- * Life in the Atmosphere: Šantl-Temkiv. (2022) doi: 10.1093 https://doi.org/10.1093/femsre/fuac009
- * Life in Freezing Oceans: Dickinson (2016) doi: 10.3390 [Extremophiles in an Antarctic Marine Ecosystem - PubMed](https://pubmed.ncbi.nlm.nih.gov/27681902/)
- * Life in a Copper Mine: (Kohler, 2025) doi:10.3390 [Bacterial Communities from the Copper Mine of Wettelrode (Germany) - PubMed](https://pubmed.ncbi.nlm.nih.gov/40003612/)
- * Life in Radioactive Waste: (Butterfield, 2023) doi:10.1007 [10.1007/s00792-023-01312-4](https://doi.org/10.1007/s00792-023-01312-4)
- * Life in a Cave: Aerts (2023) doi: 10.3390 [Microbial Ecosystems in Movile Cave: An Environment of Extreme Life - Vrije Universiteit Amsterdam](https://research.vu.nl/en/publications/microbial-ecosystems-in-movile-cave-an-environment-of-extreme-lif)
- * Life in Solid Rock: Suzuki (2024) doi: 10.1007[Subsurface Microbial Colonization at Mineral-Filled Veins in 2-Billion-Year-Old Mafic Rock from the Bushveld Igneous Complex, South Africa | Microbial Ecology](https://link.springer.com/article/10.1007/s00248-024-02434-8)
-
-### 5:00-5:30 debate+discussion - Which extremophile is most extreme?
 
