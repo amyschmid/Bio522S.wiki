@@ -10,8 +10,10 @@
 
 
 ### 4:30-5:10 – Research in groups: “Build your own Extremophile”
- * Groups of 3-4 design a new organism that lives in a polyextreme environment of their choice, and diagram the mechanisms of adaptations their extremophile must have to survive in this environment.
-### 5:10-5:35 – Present polyextremophiles + their mechanisms to the class
+ * Groups of 3-4 design a new organism that lives in a polyextreme environment of their choice, and diagram the mechanisms of adaptations their extremophile must have to survive in this environment. See slides for details
+### 5:10-5:30 – Presentations on polyextremophiles
+ * 5 minutes per group
+### 5:30-5:35 - wrap up and prepare for next week.
 
 
 
