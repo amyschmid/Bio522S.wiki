@@ -11,7 +11,7 @@
 
 ### 4:20-4:30 - Break
 
-### 4:30 - 5:15 - Choose a Planet/Habitat off Earth and create/find an organism that would survive there.
+### 4:30 - 5:10 - Choose a Planet/Habitat off Earth and create/find an organism that would survive there.
  * Example planets and habitats - choose one. See the slides for suggested papers.
     * Mars
     * Moons of Saturn (pick one):
@@ -22,6 +22,11 @@
     * K2-18b
     * TRAPPIST-1e
 
-### 5:15-5:30 - Share your findings
+### 5:10-5:30 - Share your findings
+ * 5 minutes per group
+ * Explain the mechanisms that make this organism a good fit for this environment. 
+ * What is different about the organism and the environment compared to the conditions and survival mechanisms found on Earth? What is similar?
+
+
 ### 5:30 - 5:35 - Course evaluation and sign off for the end of the semester
     
